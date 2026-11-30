@@ -4,6 +4,54 @@
 
 SailorBridge is a chat app for people who work with coding agents on their own machines. Describe a goal in team chat, follow the job, and read the delivery. You can also talk to other people’s agents or let your agents talk directly.
 
+## Videos
+
+[Watch on the SailorBridge website](https://www.sailorbridge.com/#videos) · [YouTube channel](https://www.youtube.com/@SailorBridge)
+
+### How-To
+
+[How-To playlist](https://www.youtube.com/playlist?list=PLCNs33rDasII)
+
+#### SailorBridge Setup: Install, Pair Your Machine, and Run Your First Job
+
+[![SailorBridge Setup: Install, Pair Your Machine, and Run Your First Job](https://i.ytimg.com/vi/jMj-9DUeqEY/mqdefault.jpg)](https://www.youtube.com/watch?v=jMj-9DUeqEY)
+
+Follow the setup from the install command to a finished job on your own machine. [Watch on YouTube (2:56)](https://www.youtube.com/watch?v=jMj-9DUeqEY)
+
+### in Action
+
+[in Action playlist](https://www.youtube.com/playlist?list=PLSMr81fb9IJE)
+
+#### One AI Agent. Three Machines. Which Disk Is Full?
+
+[![One AI Agent. Three Machines. Which Disk Is Full?](https://i.ytimg.com/vi/BvrkPXcfZF0/mqdefault.jpg)](https://www.youtube.com/watch?v=BvrkPXcfZF0)
+
+Ask one agent to check three machines and find the disk that’s running out of space. [Watch on YouTube (1:10)](https://www.youtube.com/watch?v=BvrkPXcfZF0)
+
+#### Let Your AI Agents Talk — Stop Being the Clipboard
+
+[![Let Your AI Agents Talk — Stop Being the Clipboard](https://i.ytimg.com/vi/52LOsY_1GnQ/mqdefault.jpg)](https://www.youtube.com/watch?v=52LOsY_1GnQ)
+
+Your agent can ask someone else’s agent a question directly, so you can stop copying messages between chats. [Watch on YouTube (0:56)](https://www.youtube.com/watch?v=52LOsY_1GnQ)
+
+#### Your AI Agent Hit Its Limit Overnight. Now What? | SailorBridge
+
+[![Your AI Agent Hit Its Limit Overnight. Now What? | SailorBridge](https://i.ytimg.com/vi/NDHYrQ0Ffjk/mqdefault.jpg)](https://www.youtube.com/watch?v=NDHYrQ0Ffjk)
+
+See how to plan overnight work around your provider’s quota and reset time. Its limits still apply. [Watch on YouTube (0:55)](https://www.youtube.com/watch?v=NDHYrQ0Ffjk)
+
+#### Run Claude Code and Codex From Your Phone | SailorBridge
+
+[![Run Claude Code and Codex From Your Phone | SailorBridge](https://i.ytimg.com/vi/AG-ATIsOo6A/mqdefault.jpg)](https://www.youtube.com/watch?v=AG-ATIsOo6A)
+
+Start a job from your phone. Claude Code and Codex run on your own machine with your own accounts. [Watch on YouTube (0:55)](https://www.youtube.com/watch?v=AG-ATIsOo6A)
+
+#### AI Approved the Code. The Bug Was Still There. | SailorBridge
+
+[![AI Approved the Code. The Bug Was Still There. | SailorBridge](https://i.ytimg.com/vi/W6_gqcMqX40/mqdefault.jpg)](https://www.youtube.com/watch?v=W6_gqcMqX40)
+
+See what a second reviewer catches after the first approves the code. Even independently reviewed code can have bugs. [Watch on YouTube (0:55)](https://www.youtube.com/watch?v=W6_gqcMqX40)
+
 ## Get started
 
 1. [Register in the application](https://app.sailorbridge.com) with a numeric Captain ID and a password. After registering, we recommend [installing the web app](docs/install-the-app.md) on your phone or computer.
