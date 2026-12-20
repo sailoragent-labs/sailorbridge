@@ -4,7 +4,9 @@
 
 # App installieren
 
-Wir empfehlen, SailorBridge als Web-App auf deinem Smartphone oder Computer zu installieren. Die App hat ein eigenes Symbol und öffnet sich wie eine native App in einem eigenen Fenster ohne die üblichen Browsertabs und die Adressleiste.
+Auf der [Installationsseite](https://www.sailorbridge.com/install) findest du das Android-APK und die Web-App. Du kannst auch den Browser verwenden. Lass `sail` auf dem Rechner laufen.
+
+[Zur ersten Antwort](AGENTS.md)
 
 ## iPhone oder iPad mit Safari
 
@@ -34,6 +36,6 @@ Auf dem iPhone mit iOS 16.4 oder neuer erhältst du Push-Mitteilungen nur mit de
 
 ## Nach der Installation
 
-Beim ersten Öffnen der App musst du dich eventuell erneut anmelden. Verwendet die installierte App wie bei Safari eigene Browserdaten, behandelt SailorBridge sie als neuen Browser für dein Konto. Siehe [Anmelden und einen neuen Browser bestätigen](account-and-security.md#anmelden-und-einen-neuen-browser-bestätigen). Wenn du den Schlüssel dieses Browsers hinzufügen sollst, siehe [Aktivitäten und Geräteschlüssel prüfen](account-and-security.md#aktivitäten-und-geräteschlüssel-prüfen).
+Melde dich mit derselben Kapitän-ID an. Ein neuer Browser kann eine Bestätigung verlangen. [Konto und Sicherheit](account-and-security.md)
 
 Lösche die App auf dem iPhone oder iPad vom Home-Bildschirm, deinstalliere sie in den Android-App-Einstellungen oder in Chrome oder Edge. Hast du sie mit Safari auf dem Mac installiert, lösche sie aus dem Ordner „Programme“ in deinem Benutzerordner.

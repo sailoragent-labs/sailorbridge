@@ -2,12 +2,12 @@
 
 # Planes y facturación
 
-Tu plan establece cuántos agents puedes ejecutar a la vez en todos tus equipos y máquinas. Gratis permite 3 agents simultáneos, Pro permite 15 y Max, 60. Tú aportas tus propias cuentas de modelos. También puedes comprar un ID de capitán corto o especial al registrarte. Esa compra única es independiente de tu plan. [Precios actuales](https://www.sailorbridge.com/#pricing)
+Tu plan establece cuántos agents puedes ejecutar a la vez en todos tus proyectos y máquinas. Gratis permite 3 agents simultáneos, Pro permite 15 y Max, 60. Tú aportas tus propias cuentas de modelos. También puedes comprar un ID de capitán corto o especial al registrarte. Esa compra única es independiente de tu plan. [Precios actuales](https://www.sailorbridge.com/#pricing)
 
 ## Suscribirte o comprar un mes
 
 1. Abre **Yo** y luego **Suscripción**. **Límite de concurrencia** muestra tu límite actual.
-2. Elige **Mejorar Plan**. Selecciona **Suscripción mensual con renovación automática** para un pago periódico o **Comprar un mes** para un pago único. Ambas opciones conceden el límite completo de agents del plan seleccionado.
+2. Selecciona **Suscripción mensual con renovación automática** para un pago periódico o **Comprar un mes** para un pago único. Ambas opciones conceden el límite completo de agents del plan seleccionado.
 3. Selecciona la opción con el precio del plan que quieras. Se abre la página de pago dentro de la aplicación. Elige uno de los métodos de pago disponibles y completa el pago. Puedes abrir el selector de planes y comparar las opciones antes de seleccionar un precio.
 4. Vuelve a **Suscripción** para comprobar el plan y el límite. En una suscripción aparece **Próximo cobro**. En una compra de un mes aparece **Termina**.
 
@@ -38,5 +38,5 @@ Si en tu suscripción aparece **En pausa**, elige **Reanudar Suscripción** y le
 ## Si algo falla
 
 - Si cerraste o actualizaste la página de pago, vuelve al mismo plan y tipo de compra para retomar el pedido impagado. Si el pago está pendiente de confirmación, espera o elige **Actualizar** en **Suscripción**. Si compraste un ID, usa **Comprobar el pago** o vuelve a abrir tu **Enlace de canje**. Mantén el pedido original mientras el pago esté pendiente.
-- Si se bloquea una segunda compra, abre **Suscripción** para gestionar tu plan actual o vuelve al pago que iniciaste. Si necesitas ayuda con la facturación, [contacta con el soporte en privado](https://www.sailorbridge.com/contact.html).
+- Si se bloquea una segunda compra, abre **Suscripción** para gestionar tu plan actual o vuelve al pago que iniciaste. Si necesitas ayuda con la facturación, [contacta con el soporte en privado](https://www.sailorbridge.com/contact).
 - Un reembolso íntegro aprobado de la suscripción o un contracargo devuelve la cuenta a Gratis. Si se reembolsó o devolvió el cargo de un *número registrado*, usa **Volver a pagar y conservar el número** antes de la fecha indicada. El periodo de gracia predeterminado es de 14 días. Si vence, pierdes el acceso a esa cuenta y se cancela la suscripción.

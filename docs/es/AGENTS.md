@@ -1,48 +1,34 @@
+# Recibe la primera respuesta en el móvil
+
+[SailorBridge](README.md) · [Instalar en el móvil](install-the-app.md) · [Si algo falla](troubleshooting.md)
+
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](../de/AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](AGENTS.md) · [Português (BR)](../pt-BR/AGENTS.md) · [Bahasa Indonesia](../id/AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
 
-# Guía de configuración de SailorBridge
+## Conectar una máquina
 
-## 1. Preparar la máquina
+1. Usa un Mac o equipo Linux que controles y que tenga Git. Al [registrarte](https://app.sailorbridge.com/register), elige un ID de capitán numérico gratuito y disponible. Antes de salir, inicia sesión también en el móvil con ese ID.
+2. Abre la [página de vinculación](https://app.sailorbridge.com/hosts/pairing) en el ordenador. Copia el comando de instalación y ejecútalo en su terminal. Introduce en la página los ocho caracteres que aparecen y pulsa **Vincular**.
+3. Comprueba el nombre y el sistema. Lee el aviso. Los asistentes pueden modificar archivos con los permisos del usuario que ejecuta `sail`. Si todo coincide y estás de acuerdo, pulsa **Aprobar máquina**. Espera a que se conecte el cliente y comprueba el estado **En línea** en **Máquinas**.
 
-Utiliza una máquina que controles con Linux x64 o macOS en arm64 o x64. Instala Git y uno de estos motores, Claude Code o Codex. Inicia sesión en el motor con tu propia cuenta y elige el directorio del proyecto en el que trabajará el equipo.
+Mantén el equipo conectado, sin suspenderlo y con `sail` en ejecución.
 
-**Comprobación** — Tanto `git --version` como `claude --version` o `codex --version`, según el motor, muestran una versión. Si el motor está instalado pero no has iniciado sesión, ejecuta `claude login` o `codex login` en esa máquina. Puedes vincularla antes de iniciar sesión en el motor. Inicia sesión antes de chatear o ejecutar una tarea.
+## Iniciar un proyecto
 
-## 2. Registrarse en el navegador
+Pulsa **Iniciar un proyecto** y elige una de estas opciones para ese equipo.
 
-Abre la [aplicación](https://app.sailorbridge.com) y elige **Registrarse**. Para seguir esta guía, introduce un ID de capitán numérico que aparezca como disponible y gratuito, establece una contraseña, confirma tu edad y acepta los términos de servicio.
+- ¿Ya usas tmux? Elige la ventana donde se ejecuta tu asistente y verifica la carpeta. Para una sesión nueva, ejecuta `tmux new -s shop` en la carpeta del proyecto, inicia dentro una herramienta como OpenCode y actualiza la lista.
+- Para conectarte directamente, elige **Empezar con una carpeta** con una cuenta de Claude Code, Codex o Antigravity CLI (AGY) que ya tenga la sesión iniciada en ese equipo. Elige una carpeta reciente o introduce la ruta completa que muestra `pwd` en esa carpeta.
 
-**Comprobación** — Se abre la aplicación y puedes entrar en **Máquinas**.
+## Primera respuesta
 
-## 3. Ejecutar el comando de instalación
+Comprueba el nombre del proyecto y pulsa **Empezar a chatear**. En el móvil, abre el proyecto en **Chats** y envía un mensaje normal.
 
-En **Máquinas**, abre **Vincular una nueva máquina**. Copia el único comando de instalación que aparece y ejecútalo en la máquina del paso 1. El comando instala `sail` e inicia la vinculación automáticamente.
+> ¿En qué equipo y carpeta del proyecto estás trabajando? No cambies archivos.
 
-**Comprobación** — El terminal muestra un código de emparejamiento de ocho caracteres y el tiempo restante. Si caduca, ejecuta `sail login` para obtener otro.
+Comprueba el equipo y la carpeta en la respuesta del mismo chat. La primera respuesta confirma la conexión con tmux. Si tarda, mira en **En vivo** si falta algún permiso. Aprueba solo acciones que entiendas.
 
-- **¿Ya está vinculada a esta dirección?** Ejecuta `sail host status`. Si está conectada, pasa al paso 5. Para restablecer el servicio en la misma dirección, ejecuta `sail login`. El servicio se reinicia con las credenciales existentes.
-- **¿Dirección incorrecta (`origin_mismatch`)?** Para cambiarla, ejecuta `sail uninstall`. Después, copia el comando de instalación de la página Máquinas de la aplicación a la que quieres conectarte y ejecútalo. La desinstalación elimina los datos locales de SailorBridge, incluidas sus copias de trabajo.
+## Si algo falla
 
-## 4. Aprobar la máquina
+¿Caducó el código? Ejecuta `sail login`. Si el equipo está desconectado, compruébalo allí con `sail host status`.
 
-Introduce el código de emparejamiento en la página de vinculación del navegador y selecciona **Vincular**. Comprueba el nombre y los detalles de la máquina que aparece. En la primera vinculación, lee y acepta el aviso sobre los permisos del usuario que ejecuta `sail` y elige **Aprobar máquina**.
-
-**Comprobación** — Espera a que la máquina aparezca **En línea** en **Máquinas**. El terminal también confirma que está vinculada y en línea.
-
-## 5. Crear un equipo
-
-Elige **Crear un Equipo**. Ponle un nombre al equipo, selecciona la máquina en línea y escribe en **Directorio del proyecto** la ruta absoluta en esa máquina. Si el directorio no existe, SailorBridge lo crea la primera vez que se usa. En **Destino**, mantén la opción predeterminada **Autofusión** para fusionar los cambios en la rama principal remota, o elige **Rama** para subir cada tarea a su propia rama para revisión. Crea el equipo.
-
-**Comprobación** — El nuevo equipo muestra la máquina seleccionada con el estado **En línea**.
-
-## 6. Enviar el primer mensaje
-
-Abre el **Chat** del equipo y pregunta «¿En qué directorio del proyecto estamos trabajando?».
-
-**Comprobación** — El **Líder** responde en el mismo chat.
-
-## 7. Completar la primera tarea
-
-Envía `/agent Cuenta los archivos que hay en la raíz del proyecto y dime cuántos son.` en el chat del equipo. Abre **⋯ → Lista de tareas** para seguir la tarea.
-
-**Comprobación** — La tarea muestra el estado **Hecha**. Abre el **Informe de entrega** para ver el número de archivos.
+[Máquinas](machines.md) · [Chats · tmux](chat.md) · [Solución de problemas](troubleshooting.md)

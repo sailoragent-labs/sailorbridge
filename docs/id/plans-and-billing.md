@@ -2,12 +2,12 @@
 
 # Paket dan penagihan
 
-Paket menentukan jumlah agent yang bisa Anda jalankan secara bersamaan di semua tim dan mesin. Paket Gratis mengizinkan 3 agent sekaligus, Pro mengizinkan 15, dan Max mengizinkan 60. Anda menyediakan akun model sendiri. Anda juga dapat membeli ID Kapten pendek atau khusus saat mendaftar. Pembelian sekali bayar itu terpisah dari paket. [Harga saat ini](https://www.sailorbridge.com/#pricing)
+Paket menentukan jumlah agent yang bisa Anda jalankan secara bersamaan di semua proyek dan mesin. Paket Gratis mengizinkan 3 agent sekaligus, Pro mengizinkan 15, dan Max mengizinkan 60. Anda menyediakan akun model sendiri. Anda juga dapat membeli ID Kapten pendek atau khusus saat mendaftar. Pembelian sekali bayar itu terpisah dari paket. [Harga saat ini](https://www.sailorbridge.com/#pricing)
 
 ## Berlangganan atau beli satu bulan
 
 1. Buka **Saya**, lalu **Langganan**. **Batas paralel** menampilkan jatah saat ini.
-2. Pilih **Tingkatkan**. Pilih **Langganan bulanan dengan perpanjangan otomatis** untuk pembayaran berulang atau **Beli satu bulan** untuk sekali bayar. Keduanya memberi batas agent penuh untuk paket pilihan.
+2. Pilih **Langganan bulanan dengan perpanjangan otomatis** untuk pembayaran berulang atau **Beli satu bulan** untuk sekali bayar. Keduanya memberi batas agent penuh untuk paket pilihan.
 3. Pilih opsi yang mencantumkan harga paket yang Anda inginkan. Halaman pembayaran terbuka di dalam aplikasi. Pilih salah satu metode yang ditawarkan dan selesaikan pembayaran. Anda bisa membuka pemilih paket dan membandingkan opsi sebelum memilih salah satu yang mencantumkan harga.
 4. Kembali ke **Langganan** untuk memeriksa paket dan batas. Langganan menampilkan **Tagihan berikutnya**. Pembelian satu bulan menampilkan **Berakhir**.
 
@@ -38,5 +38,5 @@ Jika langganan menampilkan **Dijeda**, pilih **Lanjutkan Langganan** dan baca ko
 ## Jika ada masalah
 
 - Jika halaman pembayaran ditutup atau dimuat ulang, kembali ke paket dan jenis pembelian yang sama untuk melanjutkan pesanan yang belum dibayar. Jika pembayaran sedang dikonfirmasi, tunggu atau pilih **Muat ulang** di **Langganan**. Untuk pembelian ID, gunakan **Periksa Status Pembayaran** atau buka kembali **Tautan penukaran**. Tetap gunakan pesanan awal selama pembayaran tertunda.
-- Jika pembelian kedua diblokir, buka **Langganan** untuk mengelola paket yang ada atau kembali ke pembayaran yang sudah dimulai. Untuk meminta bantuan terkait penagihan, [hubungi dukungan secara privat](https://www.sailorbridge.com/contact.html).
+- Jika pembelian kedua diblokir, buka **Langganan** untuk mengelola paket yang ada atau kembali ke pembayaran yang sudah dimulai. Untuk meminta bantuan terkait penagihan, [hubungi dukungan secara privat](https://www.sailorbridge.com/contact).
 - Pengembalian dana langganan penuh yang disetujui atau pembalikan pembayaran mengembalikan akun ke paket Gratis. Untuk *nomor yang sudah terdaftar* dengan pengembalian dana atau pembalikan pembayaran, gunakan **Bayar lagi agar nomor tetap milik Anda** sebelum tenggat yang ditampilkan. Masa tenggang bawaan adalah 14 hari. Jika terlewati, Anda kehilangan akses ke akun dan langganannya dibatalkan.

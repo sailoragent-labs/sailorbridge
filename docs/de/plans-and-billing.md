@@ -2,12 +2,12 @@
 
 # Tarife und Abrechnung
 
-Dein Tarif legt fest, wie viele Agents gleichzeitig in deinen Teams auf deinen Rechnern laufen können. Der Tarif Kostenlos erlaubt 3 gleichzeitige Agents, Pro 15 und Max 60. Du stellst deine eigenen Modellkonten bereit. Bei der Registrierung kannst du auch eine kurze oder besondere Kapitän-ID kaufen. Dieser Einmalkauf ist unabhängig von deinem Tarif. [Aktuelle Preise](https://www.sailorbridge.com/#pricing)
+Dein Tarif legt fest, wie viele Agents gleichzeitig in deinen Projekten auf deinen Rechnern laufen können. Der Tarif Kostenlos erlaubt 3 gleichzeitige Agents, Pro 15 und Max 60. Du stellst deine eigenen Modellkonten bereit. Bei der Registrierung kannst du auch eine kurze oder besondere Kapitän-ID kaufen. Dieser Einmalkauf ist unabhängig von deinem Tarif. [Aktuelle Preise](https://www.sailorbridge.com/#pricing)
 
 ## Abonnieren oder einen Monat kaufen
 
 1. Öffne **Ich** und dann **Abonnement**. Unter **Parallel-Limit** siehst du dein aktuelles Limit.
-2. Wähle **Upgrade**. Wähle **Monatsabo mit automatischer Verlängerung** für eine wiederkehrende Zahlung oder **Einen Monat kaufen** für eine einmalige Zahlung. Beide geben dir das volle Agent-Limit des gewählten Tarifs.
+2. Wähle **Monatsabo mit automatischer Verlängerung** für eine wiederkehrende Zahlung oder **Einen Monat kaufen** für eine einmalige Zahlung. Beide geben dir das volle Agent-Limit des gewählten Tarifs.
 3. Wähle den Eintrag mit dem Preis für den gewünschten Tarif. Damit öffnet sich die Kasse in der App. Wähle eine angebotene Zahlungsmethode und schließe die Zahlung ab. Vor der Auswahl eines Preiseintrags kannst du die Tarifauswahl öffnen und die Optionen vergleichen.
 4. Prüfe Tarif und Limit wieder unter **Abonnement**. Bei einem Abonnement siehst du **Nächste Abbuchung**, bei einem Einmalkauf für einen Monat **Endet**.
 
@@ -38,5 +38,5 @@ Zeigt dein Abonnement **Pausiert**, wähle **Abonnement Fortsetzen** und lies di
 ## Wenn es nicht funktioniert
 
 - Wenn du die Kasse geschlossen oder neu geladen hast, kehre zum selben Tarif und zur selben Kaufart zurück, um die unbezahlte Bestellung fortzusetzen. Wird die Zahlung noch bestätigt, warte oder wähle **Aktualisieren** unter **Abonnement**. Beim Kauf einer ID verwende **Zahlungsstatus prüfen** oder öffne erneut deinen **Einlöse-Link**. Bleib bei der ursprünglichen Bestellung, solange die Zahlung aussteht.
-- Ist ein zweiter Kauf gesperrt, öffne **Abonnement**, um deinen Tarif zu verwalten, oder kehre zum begonnenen Bezahlvorgang zurück. Brauchst du Hilfe bei der Abrechnung, [wende dich privat an den Support](https://www.sailorbridge.com/contact.html).
+- Ist ein zweiter Kauf gesperrt, öffne **Abonnement**, um deinen Tarif zu verwalten, oder kehre zum begonnenen Bezahlvorgang zurück. Brauchst du Hilfe bei der Abrechnung, [wende dich privat an den Support](https://www.sailorbridge.com/contact).
 - Eine genehmigte volle Rückerstattung oder Rückbuchung eines Abonnements setzt das Konto auf den kostenlosen Tarif zurück. Bei einer erstatteten oder zurückgebuchten *registrierten Nummer* nutze **Erneut zahlen und Nummer behalten** vor der angezeigten Frist. Die Nachfrist beträgt standardmäßig 14 Tage. Läuft sie ab, verlierst du den Kontozugriff und das Abonnement wird gekündigt.

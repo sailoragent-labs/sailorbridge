@@ -2,12 +2,12 @@
 
 # Planos e cobrança
 
-Seu plano define quantos agents podem ser executados ao mesmo tempo em todas as suas equipes e máquinas. O Grátis permite 3 agents simultâneos, o Pro permite 15 e o Max permite 60. Você fornece as próprias contas de modelos. Também pode comprar um ID do capitão curto ou especial no cadastro. Essa compra única é separada do plano. [Preços atuais](https://www.sailorbridge.com/#pricing)
+Seu plano define quantos agents podem ser executados ao mesmo tempo em todos os seus projetos e máquinas. O Grátis permite 3 agents simultâneos, o Pro permite 15 e o Max permite 60. Você fornece as próprias contas de modelos. Também pode comprar um ID do capitão curto ou especial no cadastro. Essa compra única é separada do plano. [Preços atuais](https://www.sailorbridge.com/#pricing)
 
 ## Assine ou compre um mês
 
 1. Abra **Eu** e depois **Assinatura**. A opção **Limite de simultaneidade** mostra seu limite atual.
-2. Selecione **Melhorar Plano**. Escolha **Assinatura mensal com renovação automática** para pagamento recorrente ou **Comprar um mês** para pagamento único. As duas opções dão acesso ao limite total de agents do plano escolhido.
+2. Escolha **Assinatura mensal com renovação automática** para pagamento recorrente ou **Comprar um mês** para pagamento único. As duas opções dão acesso ao limite total de agents do plano escolhido.
 3. Selecione a opção com o preço do plano desejado. Isso abre a página de pagamento no aplicativo. Escolha uma das formas de pagamento oferecidas e conclua o pagamento. Você pode abrir o seletor de planos e comparar as opções antes de selecionar uma com preço.
 4. Volte a **Assinatura** para conferir o plano e o limite. Uma assinatura mostra **Próxima cobrança**. Uma compra de um mês mostra **Termina**.
 
@@ -38,5 +38,5 @@ Se sua assinatura mostrar **Pausada**, selecione **Retomar Assinatura** e leia a
 ## Se algo der errado
 
 - Se você fechou ou atualizou a página de pagamento, volte ao mesmo plano e tipo de compra para retomar o pedido não pago. Se o pagamento estiver em confirmação, aguarde ou selecione **Atualizar** em **Assinatura**. Para a compra de um ID, use **Verificar pagamento** ou reabra o **Link de resgate**. Use o pedido original enquanto o pagamento estiver pendente.
-- Se uma segunda compra for bloqueada, abra **Assinatura** para gerenciar o plano existente ou volte ao pagamento que iniciou. Se precisar de ajuda com uma cobrança, [fale com o suporte em particular](https://www.sailorbridge.com/contact.html).
+- Se uma segunda compra for bloqueada, abra **Assinatura** para gerenciar o plano existente ou volte ao pagamento que iniciou. Se precisar de ajuda com uma cobrança, [fale com o suporte em particular](https://www.sailorbridge.com/contact).
 - Com um reembolso integral de assinatura aprovado ou um estorno, a conta volta ao Grátis. Para um *número já cadastrado* que teve reembolso ou estorno, use **Pagar de novo e manter este número** antes do prazo exibido. O prazo de tolerância padrão é de 14 dias. Se ele expirar, você perde o acesso à conta e a assinatura é cancelada.

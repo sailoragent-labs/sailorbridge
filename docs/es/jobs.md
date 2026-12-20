@@ -2,24 +2,20 @@
 
 # Tareas
 
-Una tarea es una ejecución de un flujo. Cada equipo tiene una cola que comparten sus máquinas. Puedes encargar una tarea al equipo en el chat, seguir su progreso por número y abrir su entrega para ver qué produjo y qué requiere aún tu atención.
-
-## Poner trabajo en cola
-
-En el chat del equipo, envía el nombre de un flujo y un encargo, por ejemplo `/agent Count the files at the top level of this project and report the count.` La tarea entra en cola y una máquina apta la recoge cuando tiene capacidad. Esa máquina ejecuta la tarea en su propia copia de trabajo.
+Abre la tarea desde el icono de lista en la parte superior del chat. El informe indica los cambios, las comprobaciones y lo pendiente. Las respuestas sencillas quedan en el chat.
 
 Si el **Líder** propone un trabajo en la conversación, lee la propuesta y elige **Sí, Hazlo** para ponerlo en cola. En un plan con varias tareas, lee la lista antes de elegir **Poner Todas en Cola**. **Revisar Plan** te permite describir un cambio. **Ahora No** deja el lote fuera de la cola. Tras la aceptación, cada tarea recibe su propio número. [Elegir un flujo](flows-and-scheduled-events.md)
 
 ## Buscar una tarea y consultar su estado
 
-Abre el menú ⋯ en el chat del equipo y elige **Lista de tareas**, o elige **Ver detalles** en la tarea del chat. La lista muestra primero **Activa** y después recuerda tu último filtro en ese navegador. Elige **Todas** para incluir las tareas finalizadas. Busca por el texto de la tarea o el nombre del flujo, o escribe el número completo con su almohadilla, como `#6`, para encontrarlo con cualquier filtro.
+**Tareas** → **Informe de entrega**
 
 | Qué ves | Qué significa |
 | --- | --- |
 | **Cola** | La tarea está a la espera de que la recoja una máquina. La línea inferior indica el motivo. Si se menciona un número de tarea, identifica un requisito previo. |
 | **Activa** | Una máquina ha recogido la tarea. Ábrela para ver la etapa actual y la máquina. |
 | **Esperando al líder** o **Esperándote** | El líder se ocupa de las preguntas que puede responder. Si necesita que decidas, elige **Responder** y responde en el chat. El filtro **Tú** muestra las tareas que esperan tu respuesta. |
-| **Hecha** | El flujo entregó su resultado. **Terminado, comprobaciones fallidas** indica que hay una entrega con una comprobación fallida. Lee la comprobación antes de usar el resultado. |
+| **Hecha** | El flujo entregó su resultado. **Comprobación fallida** indica que hay una entrega con una comprobación fallida. Lee la comprobación antes de usar el resultado. |
 | **Incompleto** | El flujo terminó antes de entregar todo lo pedido. Consulta dónde se detuvo y qué falta. Se conserva el trabajo ya producido. |
 | **Fallida** | Un error terminó la ejecución. Abre el informe y **Nota de la máquina** para ver el motivo. |
 | **Cancelada** | La tarea se detuvo. Su registro permanece en la lista. |
@@ -43,8 +39,10 @@ Abre **Uso** y despliega **Por ronda** para ver el recuento de tokens y los mode
 
 ## Si algo falla
 
-- Si el reparto está en pausa para todo el equipo, elige **Reanudar el reparto** para que las máquinas tomen tareas nuevas. Si el equipo o tu cuenta alcanzó el límite de concurrencia, la tarea empieza cuando se libera una plaza. [Ajustes de reparto del equipo](teams.md)
+- Si el reparto está en pausa para todo el proyecto, elige **Reanudar el reparto** para que las máquinas tomen tareas nuevas. Si el proyecto o tu cuenta alcanzó el límite de concurrencia, la tarea empieza cuando se libera una plaza. [Ajustes de reparto del proyecto](teams.md)
 - Si una tarea espera tu respuesta, puedes contestar incluso después de los primeros cinco minutos. A los cinco minutos, la máquina libera la plaza. Tras tu respuesta, la misma máquina reanuda en cuanto queda libre.
-- Si una tarea necesita quien escriba o revise, elige **Ir a cuentas**. Una sola máquina debe tener las cuentas necesarias para toda la tarea. Si todas las máquinas candidatas la rechazaron, la tarea falla y sus notas indican los motivos. Si la espera se debe a la cuota o al ritmo, consulta el tiempo estimado. El trabajo se reanuda cuando hay cuota o capacidad disponible. [Cuentas de motores y ritmo](engine-accounts-and-pacing.md)
-- Si una máquina pierde el contacto, puede reanudar cuando se reconecte. Tras 30 minutos sin renovar la toma de la tarea, otra máquina del equipo puede recogerla y empezar desde el principio. Tres pérdidas de contacto de la misma tarea la terminan con **Fallida**. Comprueba la máquina antes de continuar o repetir. [Comprobar la máquina](machines.md)
+- Para pedir una revisión independiente, abre **Escribir y revisar** en el chat. Elige a quien escribe y a otro revisor que cumpla los requisitos, por ejemplo otra ventana o familia de modelos. Guarda si se solicita. Los roles se aplican al proyecto entero, incluso en distintos equipos.
+- Si una máquina pierde el contacto, puede reanudar cuando se reconecte. Tras 30 minutos sin renovar la toma de la tarea, otra máquina del proyecto puede recogerla y empezar desde el principio. Tres pérdidas de contacto de la misma tarea la terminan con **Fallida**. Comprueba la máquina antes de continuar o repetir. [Comprobar la máquina](machines.md)
 - Un fallo recuperable del sistema permite continuar automáticamente hasta 10 veces durante la vida de una tarea. Si sigue finalizada, lee su último informe, corrige la causa y usa **Continuar** si se ofrece.
+
+[Otro equipo](teams.md) · [Cuota y cuentas](engine-accounts-and-pacing.md)

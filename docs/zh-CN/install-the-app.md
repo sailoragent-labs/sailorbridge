@@ -4,7 +4,9 @@
 
 # 安装应用
 
-建议在手机或电脑上将 SailorBridge 安装为网页应用。它有独立图标，像原生应用一样在自己的窗口中打开，没有浏览器常用的标签栏和地址栏。
+[安装页](https://www.sailorbridge.com/install)提供 Android 安装包（APK）和网页应用。也可以直接用浏览器。电脑上的 `sail` 仍要保持运行。
+
+[收到第一条回复](AGENTS.md)
 
 ## iPhone 或 iPad 上的 Safari 浏览器
 
@@ -34,6 +36,6 @@
 
 ## 安装后
 
-首次打开应用时，可能需要重新登录。使用 Safari 浏览器安装的网页应用有独立的浏览器数据。应用使用独立数据时，SailorBridge 会把它视为此账号的新浏览器。参见[登录并确认新浏览器](account-and-security.md#登录并确认新浏览器)。如果系统提示添加这个浏览器的钥匙，参见[查看活动和设备密钥](account-and-security.md#查看活动和设备密钥)。
+用同一个船长号登录。首次在新浏览器登录时，按提示确认是本人。[账号与安全](account-and-security.md)
 
 要移除应用，在 iPhone 或 iPad 的主屏幕上删除，在 Android 的应用设置或 Chrome、Edge 中卸载，使用 Mac 上的 Safari 安装时则从个人文件夹下的“应用程序”文件夹中删除。

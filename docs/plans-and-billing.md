@@ -2,12 +2,12 @@
 
 # Plans and billing
 
-Your plan sets the number of agents you can run at the same time across your teams and machines. Free allows 3 concurrent agents, Pro allows 15, and Max allows 60. You supply your own model accounts. You can also buy a short or special Captain ID at registration. That one-time purchase is separate from your plan. [Current prices](https://www.sailorbridge.com/#pricing)
+Your plan sets the number of agents you can run at the same time across your projects and machines. Free allows 3 concurrent agents, Pro allows 15, and Max allows 60. You supply your own model accounts. You can also buy a short or special Captain ID at registration. That one-time purchase is separate from your plan. [Current prices](https://www.sailorbridge.com/#pricing)
 
 ## Subscribe or buy one month
 
 1. Open **Me**, then **Subscription**. **Concurrency Limit** shows your current allowance.
-2. Choose **Upgrade**. Select **Auto-Renewing Monthly Subscription** for a recurring payment or **Buy One Month** for a single payment. Both give the selected plan’s full agent limit.
+2. Select **Auto-Renewing Monthly Subscription** for a recurring payment or **Buy One Month** for a single payment. Both give the selected plan’s full agent limit.
 3. Select the priced entry for the plan you want. This opens checkout inside the app. Choose one of the payment methods offered there and complete payment. You can open the plan selector and compare options before selecting a priced entry.
 4. Return to **Subscription** to check the plan and limit. A subscription shows **Next Charge**. A one-month purchase shows **Ends**.
 
@@ -38,5 +38,5 @@ If your subscription shows **Paused**, choose **Resume Subscription** and read t
 ## When it does not work
 
 - If you closed or refreshed checkout, return to the same plan and purchase type to resume the unpaid order. If payment is being confirmed, wait or choose **Refresh** on **Subscription**. For an ID purchase, use **Check Payment Status** or reopen your **Redeem link**. Keep to the original order while payment is pending.
-- If a second purchase is blocked, open **Subscription** to manage your existing plan or return to the checkout you started. For a billing issue that needs help, [contact support privately](https://www.sailorbridge.com/contact.html).
+- If a second purchase is blocked, open **Subscription** to manage your existing plan or return to the checkout you started. For a billing issue that needs help, [contact support privately](https://www.sailorbridge.com/contact).
 - An approved full subscription refund or chargeback takes the account back to Free. For a refunded or charged-back *registered number*, use **Pay Again to Keep This Number** before the deadline shown. The default grace period is 14 days. If it expires, you lose access to that account and its subscription is cancelled.

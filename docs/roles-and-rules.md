@@ -2,24 +2,28 @@
 
 # Roles and rules
 
-Each team has a **Leader**. You talk to it in team chat. It answers questions, runs short commands, and hands longer work to a flow. A worker runs a step of that flow on a team machine. You give the engine standing instructions in the project repository. A role editor and rules library are not available.
+Ordinary messages go to the **Leader**. Tap that button by the message box to switch to an available account or registered window. You can chat without assigning a writer or reviewer.
 
-## Give the right work to the team
+## Write & Review
 
-Open **Chat** for your team. Ask “Which branch are we on?” The **Leader** can check the team directory and reply in the conversation. For a quick check on another machine in the team, type `@`, select the machine, and say what to check. You get a summary of the result.
+For an independent check, open **Write & Review** in chat. Choose a writer and a separate eligible reviewer, such as a different window or model family. Save if prompted. These roles apply to the whole project, even across computers.
 
-For work you want delivered and reviewed, send a request such as “Update the setup instructions and have them reviewed.” When the **Leader** proposes a background flow, read the task on the card. Choose **Yes, Do It** to queue it or **Not Like That** to explain what should change. Open **Job List** to follow the workers’ steps. If a worker needs a decision, the **Leader** checks what the team already knows and asks you in chat when it needs your answer.
+> Fix the broken link in the README and check that it opens the setup guide.
+
+Check the destination, tap **Prepare Request**, then read the request before sending. Sending can authorize work right away.
+
+For independent review, set the maximum rounds above zero in **Customize**. Zero selects Solo.
+
+## Project Roles
+
+**Details** → **Customize Project** → **Project Roles**
+
+Roles apply to the whole project. Tap a checked row to remove that role immediately.
+
+Open the checklist icon at the top of chat, select the job and read its report for changes, checks and anything still pending. A simple answer stays in chat.
+
+[Jobs](jobs.md) · [Another computer](teams.md) · [Quota & Accounts](engine-accounts-and-pacing.md)
 
 ## Give the engine a standing instruction
 
-Put project-wide instructions in the repository’s `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code. For example, write down which command to run before handing over a change. The engine reads its instruction file when it works in that repository. For a fact the team should remember across jobs, you can also ask it to remember the fact in chat. [Team memory](team-memory.md)
-
-## Continue a conversation after a break
-
-Send your next message in the same team chat. The **Leader** can start a fresh engine session after a long pause, an engine change, or a move to another machine. It picks up the team’s saved summary, recent messages, team memory, and unfinished jobs. If you see **Tidying up the conversation…**, you can still send your message. The **Leader** answers after it finishes summarizing.
-
-## When it does not work
-
-- If an old detail is missing, give the job number, the decision, or the relevant file in your next message. A fresh session gets the most recent 20 messages and a summary when one is available.
-- If a mistaken instruction from an earlier conversation keeps carrying over, choose **Clear Chat**, check the team name, and confirm. Your earlier messages leave the chat view and the next session starts without the old summary. If the instruction came from a repository file or team memory, correct it there.
-- If the **Leader** runs out of time, ask again in smaller steps or send the longer task as a job. [Commands](commands.md)
+Put project-wide instructions in the repository’s `AGENTS.md` for Codex or `CLAUDE.md` for Claude Code. For example, write down which command to run before handing over a change. The engine reads its instruction file when it works in that repository. For a fact the project should remember across jobs, you can also ask it to remember the fact in chat. [Project memory](team-memory.md)

@@ -2,24 +2,20 @@
 
 # Tugas
 
-Satu tugas adalah satu pelaksanaan alur. Setiap tim memiliki satu antrean bersama untuk semua mesinnya. Anda dapat memberikan tugas kepada tim melalui obrolan, memeriksa kemajuannya dengan nomor, dan membuka laporan serah terima untuk melihat hasilnya dan hal yang masih membutuhkan perhatian Anda.
-
-## Masukkan pekerjaan ke antrean
-
-Di obrolan tim, kirim nama alur dan tugas, misalnya `/agent Count the files at the top level of this project and report the count.` Tugas masuk ke antrean dan diambil oleh mesin yang memenuhi syarat ketika memiliki kapasitas. Mesin itu menjalankan tugas di salinan kerjanya sendiri.
+Ketuk ikon daftar di atas obrolan lalu buka tugas. Laporan berisi perubahan, hasil pemeriksaan, dan sisa pekerjaan. Jawaban biasa tetap di obrolan.
 
 Jika **Pemimpin** mengusulkan pekerjaan dalam percakapan, baca usulan dan pilih **Ya, Kerjakan** untuk memasukkannya ke antrean. Untuk rencana dengan beberapa tugas, baca daftar sebelum memilih **Antrekan Semua Tugas**. **Ubah Rencana** memungkinkan Anda menjelaskan perubahan. **Nanti Saja** membuat kelompok tugas tetap di luar antrean. Setelah diterima, setiap tugas mendapat nomor sendiri. [Pilih alur](flows-and-scheduled-events.md)
 
 ## Temukan tugas dan baca statusnya
 
-Buka menu ⋯ di obrolan tim dan pilih **Daftar tugas**, atau pilih **Lihat detail** pada tugas di obrolan. Daftar mula-mula menampilkan **Jalan**, lalu mengingat filter terakhir Anda di browser ini. Pilih **Semua** untuk menyertakan tugas yang sudah berakhir. Cari berdasarkan teks tugas atau nama alur, atau masukkan nomor lengkap dengan tanda pagar, seperti `#6`, untuk menemukannya di semua filter.
+**Tugas** → **Laporan serah terima**
 
 | Yang terlihat | Artinya |
 | --- | --- |
 | **Antre** | Tugas menunggu diambil. Baris di bawahnya menunjukkan alasannya. Nomor tugas yang disebutkan mengidentifikasi prasyarat yang sedang ditunggu. |
 | **Jalan** | Mesin telah mengambil tugas. Buka untuk melihat tahap dan mesin saat ini. |
 | **Menunggu pemimpin** atau **Menunggu Anda** | Pemimpin menangani pertanyaan yang dapat dijawabnya. Jika keputusan Anda diperlukan, pilih **Jawab** dan balas di obrolan. Filter **Anda** menampilkan tugas yang menunggu Anda. |
-| **Selesai** | Alur telah menyerahkan hasilnya. **Selesai, pemeriksaan gagal** berarti ada hasil dengan pemeriksaan gagal. Baca pemeriksaan sebelum memakai hasilnya. |
+| **Selesai** | Alur telah menyerahkan hasilnya. **Pemeriksaan Gagal** berarti ada hasil dengan pemeriksaan gagal. Baca pemeriksaan sebelum memakai hasilnya. |
 | **Belum Selesai** | Alur berhenti sebelum menyerahkan semua yang diminta. Baca di mana alur berhenti dan apa yang kurang. Pekerjaan yang telah dihasilkan tetap disimpan. |
 | **Gagal** | Kesalahan mengakhiri proses. Buka laporan dan **Catatan mesin** untuk melihat alasannya. |
 | **Batal** | Tugas dihentikan. Entri tetap tersedia dalam daftar. |
@@ -43,8 +39,10 @@ Buka **Penggunaan** dan perluas **Per Putaran** untuk melihat jumlah token dan m
 
 ## Jika ada masalah
 
-- Jika pengiriman tugas dijeda untuk seluruh tim, pilih **Lanjutkan pembagian** saat ingin mesin kembali mengambil tugas baru. Jika tim atau akun Anda mencapai batas jumlah tugas atau agent yang bisa berjalan bersamaan, tugas dimulai saat slot tersedia. [Pengaturan pengiriman tugas tim](teams.md)
+- Jika pengiriman tugas dijeda untuk seluruh proyek, pilih **Lanjutkan pembagian** saat ingin mesin kembali mengambil tugas baru. Jika proyek atau akun Anda mencapai batas jumlah tugas atau agent yang bisa berjalan bersamaan, tugas dimulai saat slot tersedia. [Pengaturan pengiriman tugas proyek](teams.md)
 - Jika tugas menunggu jawaban Anda, Anda bisa membalas setelah lima menit pertama. Setelah lima menit, mesin melepaskan slot. Setelah Anda menjawab, mesin yang sama melanjutkan segera setelah kosong.
-- Jika tugas membutuhkan penulis atau peninjau, pilih **Ke akun**. Satu mesin harus memiliki akun yang dibutuhkan untuk seluruh tugas. Jika semua mesin kandidat menolak, tugas gagal dan catatannya menunjukkan alasan setiap mesin. Jika tugas menunggu kuota atau laju, periksa perkiraan waktunya. Pekerjaan dilanjutkan saat kuota atau kapasitas tersedia. [Akun mesin AI dan laju kerja](engine-accounts-and-pacing.md)
-- Jika mesin kehilangan kontak, mesin dapat melanjutkan setelah tersambung kembali. Setelah 30 menit tanpa memperpanjang klaim, mesin tim lain dapat mengambil tugas dan memulai dari awal. Tiga kali kehilangan kontak pada tugas yang sama mengakhirinya dengan status **Gagal**. Periksa mesin sebelum melanjutkan atau mengulang tugas. [Periksa mesin](machines.md)
+- Untuk tinjauan independen, buka **Tulis & Tinjau** di obrolan. Pilih penulis dan peninjau terpisah yang memenuhi syarat, misalnya jendela atau keluarga model lain. Simpan jika diminta. Peran berlaku untuk seluruh proyek, termasuk di komputer berbeda.
+- Jika mesin kehilangan kontak, mesin dapat melanjutkan setelah tersambung kembali. Setelah 30 menit tanpa memperpanjang klaim, mesin proyek lain dapat mengambil tugas dan memulai dari awal. Tiga kali kehilangan kontak pada tugas yang sama mengakhirinya dengan status **Gagal**. Periksa mesin sebelum melanjutkan atau mengulang tugas. [Periksa mesin](machines.md)
 - Kegagalan sistem yang dapat dipulihkan bisa dilanjutkan otomatis hingga 10 kali selama masa tugas. Jika tugas tetap berakhir, baca laporan terakhir, tangani penyebabnya, dan gunakan **Lanjutkan** jika tersedia.
+
+[Komputer kedua](teams.md) · [Kuota dan Akun](engine-accounts-and-pacing.md)

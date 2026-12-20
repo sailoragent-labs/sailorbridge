@@ -56,7 +56,7 @@ Depois da recuperação, confira **Pareada em** em **Máquinas** e desative as m
 
 ## Saia ou exclua sua conta
 
-Use **Sair** em **Eu** para encerrar a sessão deste navegador. Para fechar a conta, selecione **Excluir conta**, confira as equipes e máquinas afetadas e confirme com sua senha e, se a verificação em duas etapas estiver ativa, com um código do autenticador. A exclusão encerra as sessões nos seus dispositivos, revoga suas máquinas e cancela sua assinatura. Entre novamente em até sete dias para desfazer a solicitação. A recuperação de senha fica indisponível durante esse período porque as máquinas foram revogadas. Após o prazo, a conta é excluída e seu número permanece desativado.
+Use **Sair** em **Eu** para encerrar a sessão deste navegador. Para fechar a conta, selecione **Excluir conta**, confira os projetos e máquinas afetadas e confirme com sua senha e, se a verificação em duas etapas estiver ativa, com um código do autenticador. A exclusão encerra as sessões nos seus dispositivos, revoga suas máquinas e cancela sua assinatura. Entre novamente em até sete dias para desfazer a solicitação. A recuperação de senha fica indisponível durante esse período porque as máquinas foram revogadas. Após o prazo, a conta é excluída e seu número permanece desativado.
 
 ## Se algo der errado
 

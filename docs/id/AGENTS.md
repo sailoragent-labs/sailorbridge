@@ -1,48 +1,34 @@
+# Menerima balasan pertama di ponsel
+
+[SailorBridge](README.md) · [Pasang di ponsel](install-the-app.md) · [Jika macet](troubleshooting.md)
+
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](../de/AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](../es/AGENTS.md) · [Português (BR)](../pt-BR/AGENTS.md) · [Bahasa Indonesia](AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
 
-# Panduan penyiapan SailorBridge
+## Hubungkan mesin
 
-## 1. Siapkan komputer
+1. Gunakan Mac atau komputer Linux yang Anda kendalikan dan sudah dipasangi Git. Saat [mendaftar](https://app.sailorbridge.com/register), pilih ID Kapten berupa angka yang tersedia gratis. Masuk juga di ponsel dengan ID yang sama sebelum pergi.
+2. Buka [halaman pemasangan](https://app.sailorbridge.com/hosts/pairing) di komputer. Salin perintah instalasi dan jalankan di terminal komputer itu. Masukkan delapan karakter yang muncul ke halaman tadi, lalu ketuk **Pasangkan**.
+3. Periksa nama dan sistem operasi. Baca pemberitahuannya. Asisten bisa mengubah berkas dengan izin pengguna yang menjalankan `sail`. Jika cocok dan Anda setuju, ketuk **Setujui mesin**. Tunggu klien terhubung dan periksa status **Online** di **Mesin**.
 
-Gunakan komputer yang Anda kendalikan dengan Linux x64 atau macOS pada arm64 atau x64. Pasang Git dan salah satu dari Claude Code atau Codex. Masuk dengan akun Anda sendiri dan tentukan direktori proyek tempat tim akan bekerja.
+Pastikan komputer tetap aktif dan terhubung ke jaringan, serta `sail` tetap berjalan.
 
-**Periksa** — `git --version` dan salah satu dari `claude --version` atau `codex --version` menampilkan versi masing-masing. Jika Claude Code atau Codex sudah terpasang tetapi Anda belum masuk, jalankan `claude login` atau `codex login` di komputer itu. Komputer bisa disandingkan lebih dulu. Masuklah sebelum memulai obrolan atau tugas.
+## Mulai proyek
 
-## 2. Daftar di browser
+Ketuk **Mulai proyek** dan pilih salah satu cara berikut di komputer itu.
 
-Buka [aplikasi](https://app.sailorbridge.com) dan pilih **Daftar**. Untuk panduan ini, masukkan ID Kapten berupa angka yang masih tersedia dan ditampilkan sebagai gratis, buat kata sandi, konfirmasi usia, dan setujui ketentuan layanan.
+- Sudah memakai tmux? Pilih jendela yang menjalankan asisten dan periksa foldernya. Untuk sesi baru, jalankan `tmux new -s shop` di folder proyek, buka OpenCode atau alat lain di dalamnya, lalu segarkan daftar.
+- Untuk akses langsung, pilih **Mulai dari folder** dengan akun Claude Code, Codex, atau Antigravity CLI (AGY) yang sudah masuk di komputer tersebut. Pilih folder yang baru dipakai atau masukkan jalur lengkap yang ditampilkan `pwd` di folder itu.
 
-**Periksa** — Aplikasi terbuka dan Anda dapat mengakses **Mesin**.
+## Balasan pertama
 
-## 3. Jalankan perintah pemasangan
+Periksa nama proyek dan ketuk **Mulai mengobrol**. Di ponsel, buka proyek di **Obrolan** dan kirim pesan biasa.
 
-Buka **Mesin**, lalu **Pasangkan mesin baru**. Salin satu perintah pemasangan yang terlihat dan jalankan di komputer dari langkah 1. Perintah itu memasang `sail` dan otomatis memulai penyandingan.
+> Komputer dan folder proyek mana yang sedang kamu gunakan? Jangan ubah berkas apa pun.
 
-**Periksa** — Terminal menampilkan kode penyandingan delapan karakter dan sisa waktu berlakunya. Jika kode kedaluwarsa, jalankan `sail login` untuk mendapat kode baru.
+Periksa komputer dan folder dalam balasan di obrolan yang sama. Balasan pertama menandakan jendela tmux terhubung. Jika belum ada balasan, periksa permintaan izin di **Langsung**. Setujui hanya tindakan yang Anda pahami.
 
-- **Sudah disandingkan dengan alamat ini?** Jalankan `sail host status`. Jika sudah terhubung, lanjutkan ke langkah 5. Untuk memulihkan layanan di alamat yang sama, jalankan `sail login`. Layanan akan dimulai ulang dengan kredensial yang ada.
-- **Alamat salah (`origin_mismatch`)?** Untuk pindah alamat, jalankan `sail uninstall`, lalu salin dan jalankan perintah pemasangan dari halaman Mesin di aplikasi yang dituju. Pencopotan menghapus data lokal SailorBridge, termasuk salinan kerjanya.
+## Jika macet
 
-## 4. Setujui mesin
+Kode kedaluwarsa? Jalankan `sail login`. Jika komputer luring, periksa koneksinya dengan `sail host status`.
 
-Masukkan kode penyandingan di halaman penyandingan pada browser, lalu pilih **Pasangkan**. Periksa nama dan detail mesin yang ditampilkan. Saat pertama kali menyandingkan mesin, baca dan setujui pemberitahuan tentang izin pengguna yang menjalankan `sail`, lalu pilih **Setujui mesin**.
-
-**Periksa** — Tunggu hingga status **Daring** muncul di **Mesin**. Terminal juga mengonfirmasi bahwa mesin sudah disandingkan dan daring.
-
-## 5. Buat tim
-
-Pilih **Buat Tim**. Beri nama tim, pilih mesin yang daring, dan masukkan jalur absolut pada mesin itu di kolom **Direktori proyek**. Jika direktori belum ada, SailorBridge membuatnya saat pertama kali digunakan. Di bagian **Tujuan**, biarkan **Gabung otomatis** terpilih untuk menggabungkan perubahan ke cabang utama di repositori jarak jauh. Pilih **Cabang** jika setiap tugas perlu dikirim ke cabang tersendiri untuk ditinjau. Lalu buat tim.
-
-**Periksa** — Mesin yang dipilih muncul di tim baru dengan status **Daring**.
-
-## 6. Kirim pesan pertama
-
-Buka **Obrolan** tim dan tanyakan “Direktori proyek mana yang kita gunakan?”
-
-**Periksa** — **Pemimpin** menjawab dalam obrolan yang sama.
-
-## 7. Selesaikan tugas pertama
-
-Kirim `/agent Hitung berkas yang berada langsung di direktori proyek dan laporkan jumlahnya.` di obrolan tim. Buka **⋯ → Daftar tugas** untuk mengikuti perkembangannya.
-
-**Periksa** — Tugas berstatus **Selesai**. Buka laporan serah terima dan baca jumlah berkasnya.
+[Mesin](machines.md) · [Obrolan · tmux](chat.md) · [Pemecahan masalah](troubleshooting.md)

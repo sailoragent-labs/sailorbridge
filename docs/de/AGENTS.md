@@ -1,48 +1,34 @@
+# Die erste Antwort auf dem Handy
+
+[SailorBridge](README.md) · [Auf dem Handy installieren](install-the-app.md) · [Wenn es hakt](troubleshooting.md)
+
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](../es/AGENTS.md) · [Português (BR)](../pt-BR/AGENTS.md) · [Bahasa Indonesia](../id/AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
 
-# SailorBridge einrichten
+## Maschine verbinden
 
-## 1. Rechner vorbereiten
+1. Nimm einen eigenen Mac oder Linux-Rechner mit Git. Wähle bei der [Registrierung](https://app.sailorbridge.com/register) eine verfügbare kostenlose numerische Kapitän-ID. Melde dich vor dem Losgehen auch am Handy damit an.
+2. Öffne am Rechner die [Kopplungsseite](https://app.sailorbridge.com/hosts/pairing). Kopiere den Installationsbefehl ins Terminal und führe ihn aus. Gib die acht Zeichen auf der Seite ein und wähle **Koppeln**.
+3. Prüfe Name und Betriebssystem. Lies den Hinweis. Assistenten können mit den Rechten des Benutzers von `sail` Dateien ändern. Wenn alles stimmt und du einverstanden bist, wähle **Rechner genehmigen**. Warte, bis sich der Client meldet. Prüfe unter **Rechner** den Status **Online**.
 
-Verwende einen eigenen Rechner mit Linux x64 oder macOS auf arm64 oder x64. Installiere Git und entweder Claude Code oder Codex. Melde dich mit deinem eigenen Konto beim Motor an und wähle das Projektverzeichnis für dein Team.
+Lass den Rechner wach und online und den Client `sail` laufen.
 
-**Prüfung** — `git --version` und je nach Motor `claude --version` oder `codex --version` geben jeweils eine Version aus. Ist der Motor installiert, aber noch nicht angemeldet, führe auf diesem Rechner `claude login` oder `codex login` aus. Du kannst den Rechner schon vorher koppeln. Melde dich vor dem ersten Chat oder Auftrag beim Motor an.
+## Projekt starten
 
-## 2. Im Browser registrieren
+Wähle **Projekt starten** und auf diesem Rechner eine der beiden Möglichkeiten.
 
-Öffne die [App](https://app.sailorbridge.com) und wähle **Registrieren**. Gib für diesen Einstieg eine verfügbare numerische Kapitän-ID ein, die als kostenlos angezeigt wird, lege ein Passwort fest, bestätige dein Alter und akzeptiere die Nutzungsbedingungen.
+- Du nutzt schon tmux? Wähle das Fenster deines Assistenten und prüfe den Ordner. Für eine neue Sitzung führe im Projektordner `tmux new -s shop` aus, starte darin etwa OpenCode und aktualisiere die Liste.
+- Für den direkten Zugriff wähle **Mit einem Ordner starten** beim angemeldeten Konto für Claude Code, Codex oder Antigravity CLI (AGY) auf diesem Rechner. Wähle einen zuletzt verwendeten Ordner oder gib den vollständigen Pfad ein, den `pwd` dort ausgibt.
 
-**Prüfung** — Die App öffnet sich und du kannst **Rechner** aufrufen.
+## Zur ersten Antwort
 
-## 3. Installationsbefehl ausführen
+Prüfe den Projektnamen und tippe auf **Chat starten**. Öffne am Handy unter **Chats** das Projekt und sende eine normale Nachricht.
 
-Öffne unter **Rechner** die Seite **Neuen Rechner koppeln**. Kopiere den dort angezeigten Installationsbefehl und führe ihn auf dem Rechner aus Schritt 1 aus. Er installiert `sail` und startet die Kopplung automatisch.
+> Auf welchem Rechner und in welchem Projektordner arbeitest du? Bitte ändere nichts.
 
-**Prüfung** — Im Terminal siehst du einen achtstelligen Pairing-Code und die verbleibende Zeit. Läuft der Code ab, erhältst du mit `sail login` einen neuen.
+Prüfe Rechner und Ordner in der Antwort im selben Chat. Die erste Antwort bestätigt die Verbindung zum tmux-Fenster. Sieh bei einer Verzögerung unter **Live-Terminal** nach, ob eine Freigabe fehlt. Erlaube nur Aktionen, die du verstehst.
 
-- **Schon mit dieser Adresse gekoppelt?** Prüfe die Verbindung mit `sail host status`. Besteht sie, fahre mit Schritt 5 fort. Um den Dienst an derselben Adresse wiederherzustellen, führe `sail login` aus. Der Dienst startet mit den vorhandenen Zugangsdaten neu.
-- **Falsche Adresse (`origin_mismatch`)?** Zum Wechseln führe `sail uninstall` aus. Kopiere dann den Installationsbefehl von der Rechnerseite der gewünschten App und führe ihn aus. Die Deinstallation löscht die lokalen Daten von SailorBridge einschließlich seiner Arbeitskopien.
+## Wenn es hakt
 
-## 4. Rechner genehmigen
+Code abgelaufen? Nutze `sail login`. Prüfe bei Verbindungsproblemen am Rechner `sail host status`.
 
-Gib den Pairing-Code auf der Kopplungsseite im Browser ein und wähle **Koppeln**. Prüfe den angezeigten Rechnernamen und die Details. Lies und bestätige beim ersten Koppeln den Hinweis zu den Rechten des Benutzers, der `sail` ausführt. Wähle dann **Rechner genehmigen**.
-
-**Prüfung** — Warte, bis unter **Rechner** der Status **Online** erscheint. Auch das Terminal bestätigt, dass der Rechner gekoppelt und online ist.
-
-## 5. Team erstellen
-
-Wähle **Team Erstellen**. Gib dem Team einen Namen, wähle den verbundenen Rechner und trage unter **Projektverzeichnis** den absoluten Pfad auf diesem Rechner ein. Fehlt das Verzeichnis, legt SailorBridge es bei der ersten Verwendung an. Wähle unter **Ziel** den Standard **Auto-Merge**, um Änderungen in den Hauptbranch des Remotes zu übernehmen, oder **Branch**, um jeden Auftrag zur Prüfung in einen eigenen Branch zu pushen. Erstelle das Team.
-
-**Prüfung** — Der gewählte Rechner wird im neuen Team als **Online** angezeigt.
-
-## 6. Erste Nachricht senden
-
-Öffne den **Chat** des Teams und frage „In welchem Projektverzeichnis arbeiten wir?“
-
-**Prüfung** — Der **Leiter** antwortet im selben Chat.
-
-## 7. Ersten Auftrag abschließen
-
-Sende im Teamchat `/agent Zähle die Dateien direkt im Projektverzeichnis und nenne mir die Anzahl.` Öffne **⋯ → Auftragsliste**, um den Auftrag zu verfolgen.
-
-**Prüfung** — Beim Auftrag steht **Fertig**. Öffne den **Lieferbericht** und lies die Anzahl der Dateien.
+[Rechner](machines.md) · [Chats · tmux](chat.md) · [Fehlerbehebung](troubleshooting.md)

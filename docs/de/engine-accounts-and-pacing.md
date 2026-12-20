@@ -2,15 +2,19 @@
 
 # Motorkonten und Tempo
 
-Deine Agents verwenden Motorkonten, die auf deinen Rechnern angemeldet sind. Du kannst sehen, welche Konten ein Team nutzen kann, wie viel Kontingent übrig ist und wann die Arbeit weitergeht. Dein SailorBridge-Tarif legt fest, wie viele Agents gleichzeitig laufen können. Modellzugriff und Kontingente kommen vom Anbieter des Motors.
+**Chats** → **Limits**
+
+Prüfe Konto, Rechner, kurzfristiges und wöchentliches Kontingent sowie Messzeit und nächste Zurücksetzung. Auch ein aktiviertes Konto kann sein Limit erreicht haben.
 
 ## Ein Konto finden oder hinzufügen
 
-1. Melde dich bei Claude Code oder Codex auf dem Rechner an, auf dem der Motor laufen soll. Führe `sail account list` aus. Eine Standardanmeldung wird automatisch erkannt. Ihr Name besteht in der Regel aus dem Motornamen, gefolgt von `@` und dem Rechnernamen.
-2. Für eine weitere Anmeldung melde dich beim Motor in einem separaten Kontoverzeichnis an. Führe `sail account add <name> <directory>` mit diesem Verzeichnis und einem auf diesem Rechner eindeutigen Namen mit 1–64 Zeichen ohne Leerzeichen oder Schrägstriche aus. Liegt deine zweite Anmeldung zum Beispiel am folgenden Ort, führe `sail account add work "$HOME/codex-work"` aus. Die nächste Kontingentabfrage erkennt das Konto ohne Neustart.
-3. Öffne **Ressourcen** und dann **Konten**. Wähle das Konto, um seine Rechner, das Kontingent und die verfügbaren Modelle zu sehen. Konten, die auf verschiedenen Rechnern unter demselben Namen vom selben Motor gemeldet werden, erscheinen in einer Zeile. Anmeldeverzeichnis, E-Mail-Adresse und Zugangsdaten bleiben auf dem Rechner.
+Assistent fehlt? Melde dich auf dem Rechner an und prüfe `sail account list`. Starte OpenCode in tmux und aktualisiere die Fensterliste.
 
-Codex verwendet eine Anmeldung per Abonnement. Claude Code verwendet eine Anmeldung per Abonnement oder einen API-Schlüssel. Für Gemini CLI, Copilot CLI, OpenCode, Qwen Code und Pi stehen nur Kontoregistrierung und lokale Prüfungen zur Verfügung. Von diesen fünf erkennen Gemini CLI und OpenCode separate benannte Verzeichnisse.
+- Claude Code — `claude --version` · `claude auth login`
+- Codex — `codex --version` · `codex login`
+- Antigravity CLI (AGY) — `agy login`
+
+Für eine weitere Anmeldung melde dich beim Motor in einem separaten Kontoverzeichnis an. Führe `sail account add <name> <directory>` mit diesem Verzeichnis und einem auf diesem Rechner eindeutigen Namen mit 1–64 Zeichen ohne Leerzeichen oder Schrägstriche aus. Liegt deine zweite Anmeldung zum Beispiel am folgenden Ort, führe `sail account add work "$HOME/codex-work"` aus. Die nächste Kontingentabfrage erkennt das Konto ohne Neustart.
 
 ## Einen Claude-kompatiblen Endpunkt verwenden
 
@@ -28,31 +32,6 @@ Führe zum Einrichten von GLM den folgenden Befehl auf dem Rechner aus, auf dem 
 sail account create glm
 ```
 
-Der Befehl gibt drei Zeilen aus. Dabei steht `~` für dein Benutzerverzeichnis.
-
-```text
-Modellvorschlag (Opus/Fable, Sonnet, Haiku/Subagent): glm-5.3, glm-5.2, glm-5.3-flash.
-Drei verschiedene Modell-IDs. Sonnet ist die vorgeschlagene mittlere Stufe.
-In ~/.sailorbridge/account-templates/glm/settings.json den Platzhalter durch den eigenen API-Schlüssel ersetzen und dann sail account add <name> ~/.sailorbridge/account-templates/glm ausführen.
-```
-
-Die erzeugte Datei `settings.json` enthält diese Vorlage.
-
-```json
-{
-  "env": {
-    "ANTHROPIC_AUTH_TOKEN": "REPLACE_WITH_YOUR_API_KEY",
-    "ANTHROPIC_BASE_URL": "https://api.z.ai/api/anthropic",
-    "ANTHROPIC_MODEL": "glm-5.3",
-    "ANTHROPIC_DEFAULT_OPUS_MODEL": "glm-5.3",
-    "ANTHROPIC_DEFAULT_SONNET_MODEL": "glm-5.2",
-    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "glm-5.3-flash",
-    "ANTHROPIC_DEFAULT_FABLE_MODEL": "glm-5.3",
-    "CLAUDE_CODE_SUBAGENT_MODEL": "glm-5.3-flash"
-  }
-}
-```
-
 Öffne die Datei in einem Texteditor wie `nano`.
 
 ```sh
@@ -65,8 +44,6 @@ Ersetze `REPLACE_WITH_YOUR_API_KEY` durch deinen eigenen GLM-Schlüssel, behalte
 sail account add glm ~/.sailorbridge/account-templates/glm
 sail account list
 ```
-
-Suche in der Terminalliste nach `glm`. Sobald der Rechner das Konto meldet, öffne in der App **Ressourcen** und dann **Konten**. Wähle `glm`, um seine **Verfügbare Modelle** zu sehen.
 
 Beginne für DeepSeek oder Kimi mit dem Befehl für deinen Anbieter. Öffne die Datei `settings.json` am ausgegebenen Pfad und ersetze den Platzhalter durch den Schlüssel deines Anbieters. Verwende den ausgegebenen Befehl `sail account add` mit deinem gewählten Namen und prüfe dann `sail account list`.
 
@@ -81,26 +58,26 @@ MiniMax verlangt `--region international` oder `--region china`. GLM, DeepSeek u
 
 Öffne das Konto unter **Konten**. Prüfe **Kontingent**, **Reset** und **Gemessen** gemeinsam. Eine Abfrage eines Abonnements kann ein Fünf-Stunden-Fenster, ein Wochenfenster oder ein Wochenkontingent für ein bestimmtes Modell anzeigen. Codex meldet seinen regulären Wochenpool. Die Kontingentabfrage verbraucht keine Modell-Tokens. Schlägt eine neue Abfrage fehl, kann ein bis zu einer Stunde alter erfolgreicher Wert angezeigt und als alt gekennzeichnet werden. Fehlt ein Wert, wird der Grund angegeben. Das Konto kann trotzdem für Aufträge infrage kommen.
 
-- **Nutzbar** steuert neue Zuweisungen an dieses Konto in all deinen Teams. Beim Ausschalten kann laufende Arbeit zu Ende gehen.
+- **Nutzbar** steuert neue Zuweisungen an dieses Konto in all deinen Projekten. Beim Ausschalten kann laufende Arbeit zu Ende gehen.
 - **Reserveschwelle** reserviert einen Prozentsatz für dich. Stelle ihn von 0% bis 100% in Schritten von 5 ein. Bleibt in einem Fenster von mehr als einem Tag höchstens dieser Prozentsatz übrig, verwenden weder Worker noch der **Leiter** das Konto weiter. Kurze Fenster nutzen ihr volles Kontingent.
 - Wird ein Konto nach Ausgaben gemessen, setze **Monatslimit** auf den Höchstbetrag, den dieser Rechner in einem Kalendermonat verbrauchen darf. Das gilt zum Beispiel für DeepSeek. GLM liefert einen eigenen Kontingentwert. Ist das Limit erreicht, wartet neue Arbeit bis Mitternacht UTC am ersten Tag des Folgemonats, sofern du das Limit nicht erhöhst. Ein laufender Schritt kann oberhalb des Limits enden. Registrierst du dasselbe Konto auf mehreren Rechnern, misst jeder seine eigenen Ausgaben. Bei **Kosten nicht verfügbar** siehst du die Tokenzahl und das Limit greift nicht.
 - Unter **Reset-Guthaben** erscheinen die Guthaben, die Claude oder Codex meldet. Öffne ein Guthaben, prüfe, was es zurücksetzt und wann es verfällt, wähle dann **Einlösen** und bestätige. **Reset einlösen** in der Kontoliste verwendet das passende Guthaben, das zuerst verfällt. Der Rechner mit dem Konto führt das Zurücksetzen aus. Prüfe das Ergebnis, bevor du ein weiteres Guthaben einlöst.
 
-## Konten und Modelle für ein Team auswählen
+## Projektrollen
 
-Öffne **Kontenliste** im Teamchat-Menü. Konten auf den Rechnern des Teams sind standardmäßig enthalten. Setze **Rolle** auf **Beides**, **Nur schreiben** oder **Nur prüfen**, um festzulegen, welche Worker-Schritte das Konto verwenden dürfen. Verwende **Nur Leiter**, um das Konto für den Chat in diesem Team zu reservieren. **Aus Team entfernen** und **Konto zum Team hinzufügen** ändern seine Verfügbarkeit für dieses Team.
+**Details** → **Projekt anpassen** → **Projektrollen**
 
-Öffne unter **Teamdetails** die Einstellungen für die Auftragsverteilung. Wähle unter **Leiter-Modell** ein nutzbares Konto auf einem Teamrechner, dann eines seiner erkannten Modelle und, falls angeboten, eine Aufwandsstufe. Die Wahl eines Kontos auf einem anderen Rechner verlegt den **Leiter** für die nächste Nachricht dorthin. Wenn das gewählte Konto nicht laufen kann, nennt die Antwort Ausweichmotor und Modell.
+Normale Nachrichten gehen an den **Leiter**. Über diese Taste neben dem Eingabefeld wechselst du zu einem verfügbaren Konto oder registrierten Fenster. Zum Chatten musst du keine Rollen verteilen.
 
-Lege für Worker in den Modelleinstellungen des Teams je Schwierigkeitsstufe und Motor bevorzugtes Modell und Aufwand fest. Die Schreib- und Prüfoptionen eines Ablaufs bestimmen den Motor. Bei automatischer Prüfung meidet der Prüfer nach Möglichkeit die tatsächlich verwendete Modellfamilie des Schreibers. Verlangt ein Ablauf einen Motor, für den das Team in dieser Rolle kein Konto hat, kann der Auftrag für diese Ausführung die automatische Auswahl nutzen. Die Auftragsdetails erklären die Änderung.
-
-Ein Auftrag braucht einen Rechner, der alle Schritte ausführen kann. Dort nutzt jeder Schritt ein nutzbares Konto, das für seinen Motor und seine Rolle zugelassen ist. Unter den geeigneten Konten hat eine Anmeldung, die erneuert werden muss, Vorrang. Danach folgen Konten, deren Kontingent innerhalb eines Tages zurückgesetzt wird, das früheste zuerst. Bei späterem Zurücksetzen zählen nutzbares Kontingent, Tarifkapazität und verbleibende Zeit. Konten ohne Messwert kommen zuletzt. Eine Nachprüfung oder erste Prüfung von höchstens 120 geänderten Zeilen bevorzugt einen kleineren Tarif mit freiem Kontingent.
+[Schreiben & Prüfen](roles-and-rules.md)
 
 ## Das Tempo neuer Arbeit einstellen
 
-Öffne **Ressourcen** und dann **Tempomodus**. Die Standardeinstellung **Nach Kontingent** verteilt Arbeit über das Kontingentfenster. Ein Konto ist dem vorgesehenen Tempo voraus, wenn der verbrauchte Prozentsatz um mehr als 100/7 Prozentpunkte (etwa 14,3) über dem Anteil der vergangenen Zeit liegt und noch mehr als ein Siebtel des Fensters übrig ist. Sind alle geeigneten Konten voraus, wartet der Rechner vor der Annahme eines neuen Auftrags. Ein laufender Auftrag kann weiterlaufen. Auch der Chat mit dem **Leiter** kann weitergehen.
+**Ich** → **Tempomodus**
 
-Wähle **Unbegrenzt**, damit alle deine Teams neue Aufträge ohne Warten auf diese Tempogrenze annehmen können. Reserven und ausgeschöpfte Kontingentfenster gelten weiterhin. Ist ein Konto in einem deiner Teams für den **Leiter** ausgewählt und sind weniger als 10% eines kontoweiten Fensters übrig, lassen die Worker es für den Chat frei. Du kannst auf derselben Seite zu **Nach Kontingent** zurückwechseln.
+**Nach Kontingent** — Wartet, wenn ein Konto seine Tempogrenze erreicht.
+
+Wähle **Unbegrenzt**, damit alle deine Projekte neue Aufträge ohne Warten auf diese Tempogrenze annehmen können. Reserven und ausgeschöpfte Kontingentfenster gelten weiterhin. Ist ein Konto in einem deiner Projekte für den **Leiter** ausgewählt und sind weniger als 10% eines kontoweiten Fensters übrig, lassen die Worker es für den Chat frei. Du kannst auf derselben Seite zu **Nach Kontingent** zurückwechseln.
 
 ## Wenn es nicht funktioniert
 
@@ -109,5 +86,4 @@ Wähle **Unbegrenzt**, damit alle deine Teams neue Aufträge ohne Warten auf die
 - `sail uninstall` entfernt `~/.sailorbridge/` einschließlich dieser Einstellungsdateien. Bewahre deshalb eine Kopie deines Schlüssels an einem anderen Ort auf.
 - Schlägt die Registrierung fehl, folge dem Anmeldebefehl, den das Terminal für dein Verzeichnis ausgibt. Das Verzeichnis muss genau einem Motor zugeordnet sein. Prüfe den Namen mit `sail account list`. Um eine Registrierung zu entfernen oder eine Standardanmeldung zu ignorieren, führe `sail account remove <name>` aus. Die lokalen Zugangsdaten bleiben erhalten. Um eine Standardanmeldung wieder zu erkennen, führe `sail account restore claude` oder `sail account restore codex` aus oder öffne **Ignorierte Anmeldungen** des Rechners und wähle **Wiederherstellen**.
 - Melde dich bei **Anmeldung abgelaufen** erneut auf dem genannten Rechner an. Bei **Anmeldung erneuern** versucht der Rechner, die Anmeldung zu erneuern. Prüfe bei **Netzwerk nicht verfügbar** die Verbindung dieses Rechners. Ist der Anbieter nicht verfügbar oder begrenzt er die Anfragen, folgt nach einer Pause ein neuer Versuch. Zeigt das Konto in der Modellauswahl **Modelle Noch Nicht Gelesen**, warte auf eine Abfrage oder wähle ein Konto mit einem erkannten Modell.
-- Kann ein Team das Konto seines **Leiter** nicht entfernen, wähle zuerst ein anderes Konto unter **Leiter-Modell**. Fehlt einem Auftrag ein Schreiber oder Prüfer, wähle in seinen Details **Zu den Konten** und aktiviere die fehlende Rolle auf einem Rechner, der den ganzen Auftrag ausführen kann.
-- Öffne **Auftragsliste** und lies **Warum er nicht läuft**. Bei einer Wartezeit wegen des Tempos erscheint eine Zeitschätzung. Du kannst warten oder **Auf unbegrenzt wechseln** für alle Teams bestätigen. Ein Auftrag, der die nutzbaren Konten ausgeschöpft hat, wartet auf demselben Rechner und prüft zur angezeigten Zeit erneut. Eine Anmeldung oder neues Kontingent lässt ihn automatisch weiterlaufen.
+- Öffne **Auftragsliste** und lies **Warum er nicht läuft**. Bei einer Wartezeit wegen des Tempos erscheint eine Zeitschätzung. Du kannst warten oder **Auf unbegrenzt wechseln** für alle Projekte bestätigen. Ein Auftrag, der die nutzbaren Konten ausgeschöpft hat, wartet auf demselben Rechner und prüft zur angezeigten Zeit erneut. Eine Anmeldung oder neues Kontingent lässt ihn automatisch weiterlaufen.

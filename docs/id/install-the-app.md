@@ -4,7 +4,9 @@
 
 # Instal aplikasi
 
-Sebaiknya instal SailorBridge sebagai aplikasi web di ponsel atau komputer Anda. Aplikasi ini punya ikon sendiri dan terbuka seperti aplikasi biasa, di jendela tersendiri tanpa tab dan kolom alamat browser yang biasa Anda lihat.
+[Halaman instalasi](https://www.sailorbridge.com/install) menyediakan APK Android dan aplikasi web. Anda juga bisa memakai peramban. Biarkan `sail` tetap berjalan di komputer.
+
+[Balasan pertama](AGENTS.md)
 
 ## iPhone atau iPad dengan Safari
 
@@ -34,6 +36,6 @@ Di iPhone dengan iOS 16.4 atau lebih baru, Anda hanya dapat menerima notifikasi 
 
 ## Setelah menginstal
 
-Anda mungkin perlu masuk lagi saat pertama kali membuka aplikasi. Jika aplikasi yang terpasang memakai data browser tersendiri, seperti saat dipasang lewat Safari, SailorBridge memperlakukannya sebagai browser baru untuk akun Anda. Lihat [Masuk dan konfirmasikan browser baru](account-and-security.md#masuk-dan-konfirmasikan-browser-baru). Jika diminta menambahkan kunci browser ini, lihat [Periksa aktivitas dan kunci perangkat](account-and-security.md#periksa-aktivitas-dan-kunci-perangkat).
+Masuk dengan ID Kapten yang sama. Peramban baru mungkin meminta konfirmasi. [Akun dan keamanan](account-and-security.md)
 
 Untuk menghapus aplikasi, hapus dari Layar Utama di iPhone atau iPad, atau uninstal melalui setelan aplikasi Android, Chrome, atau Edge. Jika dipasang melalui Safari di Mac, hapus aplikasi dari folder Aplikasi di folder utama Anda.

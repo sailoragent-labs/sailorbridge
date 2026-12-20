@@ -56,7 +56,7 @@ Setelah pemulihan, periksa **Dipasangkan pada** di **Mesin** dan keluarkan mesin
 
 ## Keluar atau hapus akun
 
-Gunakan **Keluar** di **Saya** untuk mengakhiri sesi browser ini. Untuk menutup akun, pilih **Hapus akun**, periksa tim dan mesin yang terdampak, lalu konfirmasikan dengan kata sandi dan kode autentikator jika diaktifkan. Penghapusan mengakhiri sesi di perangkat Anda, mencabut akses mesin, dan membatalkan langganan. Masuk dalam tujuh hari untuk membatalkan permintaan. Selama periode itu, pemulihan kata sandi tidak tersedia karena akses mesin telah dicabut. Setelah tenggat, akun dihapus dan nomornya tidak dapat digunakan lagi.
+Gunakan **Keluar** di **Saya** untuk mengakhiri sesi browser ini. Untuk menutup akun, pilih **Hapus akun**, periksa proyek dan mesin yang terdampak, lalu konfirmasikan dengan kata sandi dan kode autentikator jika diaktifkan. Penghapusan mengakhiri sesi di perangkat Anda, mencabut akses mesin, dan membatalkan langganan. Masuk dalam tujuh hari untuk membatalkan permintaan. Selama periode itu, pemulihan kata sandi tidak tersedia karena akses mesin telah dicabut. Setelah tenggat, akun dihapus dan nomornya tidak dapat digunakan lagi.
 
 ## Jika ada masalah
 

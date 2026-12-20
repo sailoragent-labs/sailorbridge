@@ -2,24 +2,20 @@
 
 # Jobs
 
-A job is one run of a flow. Each team has one queue shared by its machines. You can give the team a job in chat, look up its progress by number and open its delivery to see what it produced and what still needs your attention.
-
-## Put work in the queue
-
-In team chat, send a flow name and a task, for example `/agent Count the files at the top level of this project and report the count.` The job enters the queue and an eligible machine takes it when it has room. That machine runs the job in its own working copy.
+Open the checklist icon at the top of chat, select the job and read its report for changes, checks and anything still pending. A simple answer stays in chat.
 
 If the **Leader** proposes work in conversation, read the proposal and choose **Yes, Do It** to queue it. For a plan with several tasks, read the list before choosing **Queue All Tasks**. **Revise Plan** lets you describe a change. **Not Now** leaves the batch out of the queue. Once accepted, each task has its own job number. [Choose a flow](flows-and-scheduled-events.md)
 
 ## Find a job and read its status
 
-Open the ⋯ menu in team chat and choose **Job List**, or choose **Details** on the job in chat. The list initially shows **Running** and then remembers your last filter in this browser. Choose **All** to include ended jobs. Search by task text or flow name, or enter the full number with its hash, such as `#6`, to find it across filters.
+**Tasks** → **Delivery Report**
 
 | What you see | What it means |
 | --- | --- |
 | **Queued** | The job is waiting to be taken. The line below it gives the reason. A referenced job number identifies a prerequisite it is waiting for. |
 | **Running** | A machine has taken the job. Open it for the current stage and machine. |
 | **Waiting for the leader** or **Waiting on you** | The leader handles questions it can answer. If it needs your decision, choose **Answer** and reply in chat. The **Yours** filter finds jobs waiting for you. |
-| **Done** | The flow delivered its result. **Done, Checks Failed** means there is a delivery with a failed check. Read the check before using the result. |
+| **Done** | The flow delivered its result. If you see **Check Failed**, read the failed check before using the result. |
 | **Incomplete** | The flow stopped before delivering everything requested. Read where it stopped and what is missing. Work already produced is kept. |
 | **Failed** | An error ended the run. Open the report and **Machine Note** for the reason. |
 | **Cancelled** | The job was stopped. Its entry remains available in the list. |
@@ -43,8 +39,10 @@ Open **Usage** and expand **By Round** for the token counts and actual models us
 
 ## When it does not work
 
-- If dispatch is paused for the whole team, choose **Resume Dispatch** when you want machines to take new jobs. If the team or your account has reached its concurrency limit, the job starts when a slot opens. [Team dispatch settings](teams.md)
+- If dispatch is paused for the whole project, choose **Resume Dispatch** when you want machines to take new jobs. If the project or your account has reached its concurrency limit, the job starts when a slot opens. [Project dispatch settings](teams.md)
 - If a job is waiting for your answer, you can reply even after the first five minutes. After five minutes the machine releases the slot. Once you answer, the same machine resumes as soon as it is free.
-- If a job needs a writer or reviewer, choose **Go to Accounts**. One machine must have the accounts needed for the whole job. If every candidate machine declined, the job fails and its notes give each machine’s reason. If the wait is for quota or pacing, check the estimated time. Work resumes as quota or capacity becomes available. [Engine accounts and pacing](engine-accounts-and-pacing.md)
-- If a machine loses contact, it can resume when it reconnects. After 30 minutes without renewing its claim, another team machine can take the job and start from the beginning. Three losses of contact on the same job end it as **Failed**. Check the machine before continuing or redoing the job. [Check the machine](machines.md)
+- For an independent check, open **Write & Review** in chat. Choose a writer and a separate eligible reviewer, such as a different window or model family. Save if prompted. These roles apply to the whole project, even across computers.
+- If a machine loses contact, it can resume when it reconnects. After 30 minutes without renewing its claim, another project machine can take the job and start from the beginning. Three losses of contact on the same job end it as **Failed**. Check the machine before continuing or redoing the job. [Check the machine](machines.md)
 - A recoverable system failure can be continued automatically up to 10 times over the life of a job. If the job stays ended, read its last report, address the cause and use **Continue** if it is offered.
+
+[Another computer](teams.md) · [Quota & Accounts](engine-accounts-and-pacing.md)

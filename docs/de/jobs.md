@@ -2,24 +2,20 @@
 
 # Aufträge
 
-Ein Auftrag ist eine Ausführung eines Ablaufs. Jedes Team hat eine Warteschlange für alle seine Rechner. Im Chat kannst du dem Team einen Auftrag geben, seinen Fortschritt anhand der Nummer nachsehen und seine Lieferung öffnen, um das Ergebnis und offene Punkte zu sehen.
-
-## Arbeit in die Warteschlange stellen
-
-Sende im Teamchat einen Ablaufnamen und eine Aufgabe, zum Beispiel `/agent Count the files at the top level of this project and report the count.` Der Auftrag kommt in die Warteschlange. Ein geeigneter Rechner übernimmt ihn, sobald er freie Kapazität hat. Der Rechner führt den Auftrag in seiner eigenen Arbeitskopie aus.
+Öffne über das Listensymbol oben im Chat den Auftrag. Der Bericht zeigt Änderungen, Prüfungen und offene Punkte. Kurze Antworten bleiben im Chat.
 
 Wenn der **Leiter** im Gespräch Arbeit vorschlägt, lies den Vorschlag und wähle **Ja, Machen**, um sie einzureihen. Bei einem Plan mit mehreren Aufgaben lies die Liste, bevor du **Alle Aufgaben einreihen** wählst. Mit **Plan überarbeiten** kannst du eine Änderung beschreiben. Mit **Vorerst nicht** bleibt das Paket außerhalb der Warteschlange. Nach der Annahme erhält jede Aufgabe eine eigene Auftragsnummer. [Einen Ablauf wählen](flows-and-scheduled-events.md)
 
 ## Einen Auftrag finden und seinen Status lesen
 
-Öffne das Menü ⋯ im Teamchat und wähle **Auftragsliste** oder wähle **Details** am Auftrag im Chat. Die Liste zeigt zunächst **Läuft** und merkt sich dann deinen letzten Filter in diesem Browser. Wähle **Alle**, um beendete Aufträge einzubeziehen. Suche nach Aufgabentext oder Ablaufnamen oder gib die vollständige Nummer mit Raute ein, etwa `#6`, um sie über alle Filter hinweg zu finden.
+**Aufgaben** → **Lieferbericht**
 
 | Anzeige | Bedeutung |
 | --- | --- |
 | **Wartet** | Der Auftrag wartet auf die Übernahme. Die Zeile darunter nennt den Grund. Eine dort genannte Auftragsnummer verweist auf einen vorausgesetzten Auftrag. |
 | **Läuft** | Ein Rechner hat den Auftrag übernommen. Öffne ihn, um den aktuellen Schritt und den Rechner zu sehen. |
 | **Wartet auf den Leiter** oder **Wartet auf dich** | Der Leiter beantwortet Fragen, die er selbst klären kann. Braucht er deine Entscheidung, wähle **Antworten** und antworte im Chat. Der Filter **Du** findet Aufträge, die auf dich warten. |
-| **Fertig** | Der Ablauf hat sein Ergebnis geliefert. **Erledigt, Prüfungen fehlgeschlagen** zeigt eine Lieferung mit einer fehlgeschlagenen Prüfung an. Lies die Prüfung, bevor du das Ergebnis nutzt. |
+| **Fertig** | Der Ablauf hat sein Ergebnis geliefert. **Prüfung fehlgeschlagen** zeigt eine Lieferung mit einer fehlgeschlagenen Prüfung an. Lies die Prüfung, bevor du das Ergebnis nutzt. |
 | **Unvollständig** | Der Ablauf endete, bevor alles Angeforderte geliefert war. Lies, wo er endete und was fehlt. Erstellte Arbeit bleibt erhalten. |
 | **Fehler** | Ein Fehler hat die Ausführung beendet. Öffne den Bericht und **Notiz der Maschine**, um den Grund zu sehen. |
 | **Storniert** | Der Auftrag wurde gestoppt. Sein Eintrag bleibt in der Liste verfügbar. |
@@ -43,8 +39,10 @@ Wähle die nummerierte Zeile. **Auftragsdetails** zeigt Status, **Laufzeit** und
 
 ## Wenn es nicht funktioniert
 
-- Ist die Auftragsverteilung für das ganze Team pausiert, wähle **Verteilung fortsetzen**, damit Rechner neue Aufträge übernehmen. Hat das Team oder dein Konto sein Limit für parallele Ausführungen erreicht, startet der Auftrag, sobald ein Platz frei wird. [Auftragsverteilung des Teams](teams.md)
+- Ist die Auftragsverteilung für das ganze Projekt pausiert, wähle **Verteilung fortsetzen**, damit Rechner neue Aufträge übernehmen. Hat das Projekt oder dein Konto sein Limit für parallele Ausführungen erreicht, startet der Auftrag, sobald ein Platz frei wird. [Auftragsverteilung des Projekts](teams.md)
 - Wartet ein Auftrag auf deine Antwort, kannst du auch nach den ersten fünf Minuten noch antworten. Nach fünf Minuten gibt der Rechner den Platz frei. Sobald du antwortest, setzt derselbe Rechner den Auftrag fort, wenn er frei ist.
-- Braucht ein Auftrag einen Schreiber oder Prüfer, wähle **Zu den Konten**. Ein Rechner muss die Konten für den gesamten Auftrag haben. Wenn alle infrage kommenden Rechner abgelehnt haben, schlägt der Auftrag fehl und seine Hinweise nennen die Gründe. Wartet er wegen Kontingent oder Tempo, prüfe die geschätzte Zeit. Die Arbeit geht weiter, sobald wieder Kontingent oder Kapazität verfügbar ist. [Motorkonten und Tempo](engine-accounts-and-pacing.md)
-- Verliert ein Rechner die Verbindung, kann er bei der Wiederverbindung fortfahren. Nach 30 Minuten ohne Verlängerung seines Anspruchs kann ein anderer Rechner des Teams den Auftrag übernehmen und von vorn anfangen. Drei Verbindungsabbrüche beim selben Auftrag beenden ihn mit **Fehler**. Prüfe den Rechner, bevor du fortsetzt oder neu startest. [Rechner prüfen](machines.md)
+- Für eine unabhängige Prüfung öffne **Schreiben & Prüfen** im Chat. Wähle getrennt aus, wer schreibt und wer prüfen darf, etwa ein anderes Fenster oder eine andere Modellfamilie. Speichere auf Nachfrage. Die Rollen gelten projektweit, auch auf anderen Rechnern.
+- Verliert ein Rechner die Verbindung, kann er bei der Wiederverbindung fortfahren. Nach 30 Minuten ohne Verlängerung seines Anspruchs kann ein anderer Rechner des Projekts den Auftrag übernehmen und von vorn anfangen. Drei Verbindungsabbrüche beim selben Auftrag beenden ihn mit **Fehler**. Prüfe den Rechner, bevor du fortsetzt oder neu startest. [Rechner prüfen](machines.md)
 - Nach einem behebbaren Systemfehler kann ein Auftrag insgesamt bis zu 10-mal automatisch fortgesetzt werden. Bleibt er beendet, lies den letzten Bericht, behebe die Ursache und wähle **Fortsetzen**, falls verfügbar.
+
+[Zweiter Rechner](teams.md) · [Kontingent und Konten](engine-accounts-and-pacing.md)

@@ -2,24 +2,20 @@
 
 # Tâches
 
-Une tâche est une exécution d’un flux. Chaque équipe dispose d’une file commune à ses machines. Vous pouvez donner une tâche à l’équipe dans la discussion, suivre son avancement par numéro et ouvrir sa livraison pour savoir ce qu’elle a produit et ce qui demande encore votre attention.
-
-## Mettre le travail en file d’attente
-
-Dans la discussion d’équipe, envoyez le nom d’un flux et une demande, par exemple `/agent Count the files at the top level of this project and report the count.` La tâche entre dans la file et une machine admissible la prend quand elle a de la place. Cette machine exécute la tâche dans sa propre copie de travail.
+Touchez l’icône de liste en haut de la discussion et ouvrez la tâche. Le rapport indique les changements, les vérifications et les points en suspens. Les réponses simples restent dans la discussion.
 
 Si le **Leader** propose un travail dans la conversation, lisez la proposition et choisissez **Oui, Fais-le** pour l’ajouter à la file. Pour un plan en plusieurs tâches, lisez la liste avant de choisir **Tout mettre en attente**. **Modifier le plan** permet de décrire une modification. **Pas maintenant** garde le lot hors de la file. Après acceptation, chaque tâche reçoit son propre numéro. [Choisir un flux](flows-and-scheduled-events.md)
 
 ## Trouver une tâche et lire son état
 
-Ouvrez le menu ⋯ dans la discussion d’équipe et choisissez **Liste des tâches**, ou choisissez **Voir le détail** sur la tâche dans la discussion. La liste affiche d’abord **Active**, puis mémorise votre dernier filtre dans ce navigateur. Choisissez **Toutes** pour inclure les tâches terminées. Recherchez par texte de la demande ou nom du flux, ou saisissez le numéro complet avec son dièse, comme `#6`, pour le trouver quels que soient les filtres.
+**Tâches** → **Rapport de livraison**
 
 | Ce que vous voyez | Ce que cela signifie |
 | --- | --- |
 | **Attente** | La tâche attend qu’une machine la prenne. La ligne en dessous indique pourquoi. Un numéro de tâche mentionné désigne un prérequis. |
 | **Active** | Une machine a pris la tâche. Ouvrez-la pour voir l’étape actuelle et la machine. |
 | **En attente du leader** ou **T’attend** | Le leader traite les questions auxquelles il peut répondre. S’il vous faut prendre une décision, choisissez **Répondre** et répondez dans la discussion. Le filtre **Vous** trouve les tâches qui vous attendent. |
-| **Finie** | Le flux a livré son résultat. **Terminé, vérifications échouées** indique qu’une livraison existe avec une vérification en échec. Lisez la vérification avant d’utiliser le résultat. |
+| **Finie** | Le flux a livré son résultat. **Échec de la vérification** indique qu’une livraison existe avec une vérification en échec. Lisez la vérification avant d’utiliser le résultat. |
 | **Inachevé** | Le flux s’est arrêté avant d’avoir tout livré. Voyez où il s’est arrêté et ce qui manque. Le travail déjà produit est conservé. |
 | **Échec** | Une erreur a arrêté l’exécution. Ouvrez le rapport et **Note de la machine** pour en connaître la raison. |
 | **Annulée** | La tâche a été arrêtée. Son entrée reste accessible dans la liste. |
@@ -43,8 +39,10 @@ Ouvrez **Utilisation** et développez **Par tour** pour voir les nombres de jeto
 
 ## En cas de problème
 
-- Si la distribution est suspendue pour toute l’équipe, choisissez **Reprendre la distribution** pour permettre aux machines de prendre de nouvelles tâches. Si l’équipe ou le compte a atteint sa limite de simultanéité, la tâche démarre quand une place se libère. [Réglages de distribution de l’équipe](teams.md)
+- Si la distribution est suspendue pour toute le projet, choisissez **Reprendre la distribution** pour permettre aux machines de prendre de nouvelles tâches. Si le projet ou le compte a atteint sa limite de simultanéité, la tâche démarre quand une place se libère. [Réglages de distribution du projet](teams.md)
 - Si une tâche attend votre réponse, vous pouvez répondre même après les cinq premières minutes. Au bout de cinq minutes, la machine libère la place. Après votre réponse, la même machine reprend dès qu’elle est libre.
-- Si une tâche a besoin d’un rédacteur ou d’un relecteur, choisissez **Aller aux comptes**. Une seule machine doit disposer des comptes pour l’ensemble de la tâche. Si toutes les machines candidates ont refusé, la tâche échoue et ses notes donnent leurs raisons. Si l’attente est due au quota ou à la cadence, vérifiez l’estimation. Le travail reprend quand le quota ou la capacité le permet. [Comptes des moteurs et cadence](engine-accounts-and-pacing.md)
-- Si une machine perd la connexion, elle peut reprendre lorsqu’elle se reconnecte. Après 30 minutes sans renouveler sa prise en charge, une autre machine de l’équipe peut reprendre la tâche depuis le début. Trois pertes de connexion pour la même tâche la terminent avec **Échec**. Vérifiez la machine avant de poursuivre ou de relancer. [Vérifier la machine](machines.md)
+- Pour une relecture indépendante, ouvrez **Rédiger et relire** dans la discussion. Choisissez qui rédige et qui relit, par exemple une autre fenêtre ou une autre famille de modèles compatible. Enregistrez si nécessaire. Ces rôles valent pour tout le projet, même sur plusieurs ordinateurs.
+- Si une machine perd la connexion, elle peut reprendre lorsqu’elle se reconnecte. Après 30 minutes sans renouveler sa prise en charge, une autre machine du projet peut reprendre la tâche depuis le début. Trois pertes de connexion pour la même tâche la terminent avec **Échec**. Vérifiez la machine avant de poursuivre ou de relancer. [Vérifier la machine](machines.md)
 - Après une défaillance récupérable du système, une tâche peut reprendre automatiquement jusqu’à 10 fois au total. Si elle reste arrêtée, lisez son dernier rapport, corrigez la cause et utilisez **Continuer** si cette commande est proposée.
+
+[Deuxième ordinateur](teams.md) · [Quota et comptes](engine-accounts-and-pacing.md)

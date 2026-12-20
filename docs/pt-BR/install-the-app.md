@@ -4,7 +4,9 @@
 
 # Instalar o app
 
-Recomendamos instalar o SailorBridge como app da web no celular ou no computador. Ele tem um ícone próprio e abre como um app nativo, em uma janela própria, sem as abas nem a barra de endereço do navegador.
+A [página de instalação](https://www.sailorbridge.com/install) oferece o APK para Android e o aplicativo web. Também dá para usar o navegador. Deixe o `sail` rodando no computador.
+
+[Primeira resposta](AGENTS.md)
 
 ## iPhone ou iPad com Safari
 
@@ -34,6 +36,6 @@ No iPhone com iOS 16.4 ou posterior, você só pode receber notificações push 
 
 ## Depois de instalar
 
-Pode ser necessário entrar novamente quando você abrir o app pela primeira vez. Se o app instalado tiver seus próprios dados de navegação, como acontece no Safari, o SailorBridge o trata como um novo navegador para a sua conta. Veja [Entre e confirme um novo navegador](account-and-security.md#entre-e-confirme-um-novo-navegador). Se o app pedir para adicionar a chave desse navegador, veja [Confira a atividade e as chaves dos dispositivos](account-and-security.md#confira-a-atividade-e-as-chaves-dos-dispositivos).
+Entre com o mesmo ID do capitão. Um navegador novo pode pedir confirmação. [Conta e segurança](account-and-security.md)
 
 Para remover o app, apague-o pela Tela de Início no iPhone ou iPad, desinstale-o pelas configurações de apps no Android ou pelo Chrome ou Edge. Se você o instalou via Safari no Mac, apague-o da pasta Aplicativos da sua pasta pessoal.

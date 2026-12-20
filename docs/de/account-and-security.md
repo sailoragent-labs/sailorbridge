@@ -56,7 +56,7 @@ Prüfe nach der Wiederherstellung **Gekoppelt am** unter **Rechner** und entfern
 
 ## Abmelden oder Konto löschen
 
-Wähle **Abmelden** unter **Ich**, um die Sitzung in diesem Browser zu beenden. Um das Konto zu schließen, wähle **Konto löschen**, prüfe die betroffenen Teams und Rechner und bestätige mit deinem Passwort sowie, falls aktiviert, einem Authenticator-Code. Die Löschung meldet deine Geräte ab, entzieht deinen Rechnern den Zugriff und kündigt dein Abonnement. Melde dich innerhalb von sieben Tagen an, um den Antrag rückgängig zu machen. In dieser Zeit lässt sich dein Passwort nicht wiederherstellen, weil die Rechner keinen Zugriff mehr haben. Nach Ablauf der Frist wird das Konto gelöscht und seine Nummer bleibt gesperrt.
+Wähle **Abmelden** unter **Ich**, um die Sitzung in diesem Browser zu beenden. Um das Konto zu schließen, wähle **Konto löschen**, prüfe die betroffenen Projekte und Rechner und bestätige mit deinem Passwort sowie, falls aktiviert, einem Authenticator-Code. Die Löschung meldet deine Geräte ab, entzieht deinen Rechnern den Zugriff und kündigt dein Abonnement. Melde dich innerhalb von sieben Tagen an, um den Antrag rückgängig zu machen. In dieser Zeit lässt sich dein Passwort nicht wiederherstellen, weil die Rechner keinen Zugriff mehr haben. Nach Ablauf der Frist wird das Konto gelöscht und seine Nummer bleibt gesperrt.
 
 ## Wenn es nicht funktioniert
 

@@ -1,48 +1,34 @@
+# Get your first reply on your phone
+
+[SailorBridge](README.md) · [Install on your phone](docs/install-the-app.md) · [If you're stuck](docs/troubleshooting.md)
+
 [English](AGENTS.md) · [简体中文](docs/zh-CN/AGENTS.md) · [日本語](docs/ja/AGENTS.md) · [한국어](docs/ko/AGENTS.md) · [Deutsch](docs/de/AGENTS.md) · [Français](docs/fr/AGENTS.md) · [Español](docs/es/AGENTS.md) · [Português (BR)](docs/pt-BR/AGENTS.md) · [Bahasa Indonesia](docs/id/AGENTS.md) · [हिन्दी](docs/hi/AGENTS.md)
 
-# SailorBridge setup guide
+## Connect a Machine
 
-## 1. Prepare the machine
+1. Use a Mac or Linux computer you control, with Git installed. [Register](https://app.sailorbridge.com/register) with an available free numeric Captain ID. Sign in on your phone with the same ID before you leave.
+2. Open [pairing](https://app.sailorbridge.com/hosts/pairing) on the computer. Copy the install command into its terminal. Enter the eight characters it prints on the pairing page and tap **Pair**.
+3. Check the name and system. Read the notice. Assistants can change files with the permissions of the user running `sail`. If the details match and you accept, tap **Approve Machine**. Wait for the client to check in. Under **Machines**, look for **Online**.
 
-Use a machine you control running Linux x64 or macOS arm64/x64. Install Git and either Claude Code or Codex. Sign in to the engine with your own account. Choose the project directory you want the team to work in.
+Keep the computer awake and online with `sail` running.
 
-**Check** — `git --version` and either `claude --version` or `codex --version` print a version. If the engine is installed but signed out, run `claude login` or `codex login` on that machine. Pairing can proceed while the engine is signed out. Sign in before starting the chat or job.
+## Start a Project
 
-## 2. Register in the browser
+Choose **Start a Project** on that computer. Pick one way to chat.
 
-Open the [application](https://app.sailorbridge.com) and choose **Register**. For this walkthrough, enter an available numeric Captain ID marked as free, set a password, and complete the age and terms confirmations.
+- Already working in tmux? Choose the window running your assistant. Check its folder. For a new session, run `tmux new -s shop` in the project folder, start OpenCode or another CLI inside it and refresh the list.
+- For a direct connection, choose **Start from a Folder** with Claude Code, Codex or Antigravity CLI (AGY) signed in on that computer. Choose a recent local folder or enter the full path shown by `pwd` there.
 
-**Check** — The application opens and **Machines** is available.
+## First reply
 
-## 3. Run the install command
+Check the project name and tap **Start Chatting**. Open **Chats** on your phone, pick the project and send this as a normal message.
 
-Open **Machines** and the **Pair a New Machine** page. Copy the single install command shown there and run it on the machine from step 1. It installs `sail` and starts pairing automatically.
+> Which computer and project folder are you using? Please leave all files alone.
 
-**Check** — The terminal shows an eight-character pairing code and its remaining time. If the code expires, run `sail login` for a new one.
+Check the computer and folder in the reply. If you picked a tmux window, that reply confirms the connection. If it stalls, check **Live terminal** for a permission request. Approve only actions you understand.
 
-- **Already paired to this address?** Run `sail host status`. If connected, go to step 5. To restore the service at the same address, run `sail login`. It restarts the service with the existing credentials.
-- **Wrong address (`origin_mismatch`)?** To switch addresses, run `sail uninstall`, then copy and run the install command from the intended application’s Machines page. Uninstalling removes SailorBridge’s local data, including its working copies.
+## If you're stuck
 
-## 4. Approve the machine
+Expired code? Run `sail login`. Offline? Check `sail host status` on the computer.
 
-Enter the pairing code on the browser’s pairing page and choose **Pair**. Check the machine name and details shown. Read and accept the first-pairing notice about the permissions of the user running `sail`, then choose **Approve Machine**.
-
-**Check** — Wait for **Online** in **Machines**. The terminal also confirms that the machine is paired and online.
-
-## 5. Create a team
-
-Choose **Create a Team**. Name the team, select the online machine, and enter the absolute path on that machine under **Project Directory**. If the directory is missing, SailorBridge creates it on first use. Under **Destination**, keep **Auto-Merge** to merge changes into the remote main branch, or select **Branch** to push each job to its own branch for review. Create the team.
-
-**Check** — Your new team lists the selected machine as **Online**.
-
-## 6. Send the first message
-
-Open **Chat** for the team and ask “What project directory are we working in?”
-
-**Check** — The **Leader** replies in the same chat.
-
-## 7. Finish the first job
-
-Send `/agent Count the files at the top level of this project and report the count.` in team chat. Open **⋯ → Job List** to follow the job.
-
-**Check** — The job shows **Done**. Open its **Delivery Report** and read the file count.
+[Machines](docs/machines.md) · [Chats · tmux](docs/chat.md) · [Troubleshooting](docs/troubleshooting.md)

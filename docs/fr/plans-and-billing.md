@@ -2,12 +2,12 @@
 
 # Offres et facturation
 
-Votre offre détermine le nombre d’agents que vous pouvez faire tourner en même temps sur l’ensemble de vos équipes et machines. L’offre Gratuit autorise 3 agents simultanés, Pro en autorise 15 et Max 60. Vous fournissez vos propres comptes de modèles. Vous pouvez aussi acheter un ID du capitaine court ou spécial lors de l’inscription. Cet achat unique est indépendant de votre offre. [Tarifs actuels](https://www.sailorbridge.com/#pricing)
+Votre offre détermine le nombre d’agents que vous pouvez faire tourner en même temps sur l’ensemble de vos projets et machines. L’offre Gratuit autorise 3 agents simultanés, Pro en autorise 15 et Max 60. Vous fournissez vos propres comptes de modèles. Vous pouvez aussi acheter un ID du capitaine court ou spécial lors de l’inscription. Cet achat unique est indépendant de votre offre. [Tarifs actuels](https://www.sailorbridge.com/#pricing)
 
 ## S’abonner ou acheter un mois
 
 1. Ouvrez **Moi**, puis **Abonnement**. **Limite de simultanéité** affiche votre limite actuelle.
-2. Choisissez **Passer au Supérieur**. Sélectionnez **Abonnement mensuel à renouvellement automatique** pour un paiement récurrent ou **Acheter un mois** pour un paiement unique. Les deux donnent droit à la totalité de la limite d’agents de l’offre choisie.
+2. Sélectionnez **Abonnement mensuel à renouvellement automatique** pour un paiement récurrent ou **Acheter un mois** pour un paiement unique. Les deux donnent droit à la totalité de la limite d’agents de l’offre choisie.
 3. Sélectionnez l’option qui affiche le prix de l’offre voulue. La page de paiement s’ouvre dans l’application. Choisissez un moyen de paiement proposé et réglez l’achat. Vous pouvez ouvrir le sélecteur d’offres et les comparer avant de sélectionner un prix.
 4. Revenez à **Abonnement** pour vérifier l’offre et la limite. Un abonnement affiche **Prochain prélèvement**. Un achat d’un mois affiche **Fin**.
 
@@ -38,5 +38,5 @@ Si votre abonnement affiche **En pause**, choisissez **Reprendre l’Abonnement*
 ## En cas de problème
 
 - Si vous avez fermé ou actualisé la page de paiement, revenez à la même offre et au même type d’achat pour reprendre la commande impayée. Pendant la confirmation du paiement, attendez ou choisissez **Actualiser** dans **Abonnement**. Pour l’achat d’un ID, utilisez **Vérifier le paiement** ou rouvrez votre **Lien d'activation**. Tant que le paiement est en attente, gardez la commande initiale.
-- Si un deuxième achat est bloqué, ouvrez **Abonnement** pour gérer l’offre existante ou revenez à la page de paiement déjà ouverte. Si vous avez besoin d’aide pour la facturation, [contactez l’assistance en privé](https://www.sailorbridge.com/contact.html).
+- Si un deuxième achat est bloqué, ouvrez **Abonnement** pour gérer l’offre existante ou revenez à la page de paiement déjà ouverte. Si vous avez besoin d’aide pour la facturation, [contactez l’assistance en privé](https://www.sailorbridge.com/contact).
 - Le remboursement intégral approuvé d’un abonnement ou la rétrofacturation ramène le compte à Gratuit. Pour un *numéro enregistré* remboursé ou faisant l’objet d’une rétrofacturation, utilisez **Payer à nouveau pour garder ce numéro** avant la date affichée. Le délai de grâce par défaut est de 14 jours. À son expiration, vous perdez l’accès au compte et l’abonnement est résilié.

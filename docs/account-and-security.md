@@ -56,7 +56,7 @@ After recovery, check **Paired on** in **Machines** and retire any machine you d
 
 ## Sign out or delete your account
 
-Use **Sign Out** in **Me** to end this browser’s session. To close the account, choose **Delete Account**, review the affected teams and machines, and confirm with your password and an authenticator code if enabled. Deletion signs out your devices, revokes your machines and cancels your subscription. Sign in within seven days to undo the request. Password recovery is unavailable during that period because the machines have been revoked. After the deadline the account is deleted and its number stays retired.
+Use **Sign Out** in **Me** to end this browser’s session. To close the account, choose **Delete Account**, review the affected projects and machines, and confirm with your password and an authenticator code if enabled. Deletion signs out your devices, revokes your machines and cancels your subscription. Sign in within seven days to undo the request. Password recovery is unavailable during that period because the machines have been revoked. After the deadline the account is deleted and its number stays retired.
 
 ## When it does not work
 

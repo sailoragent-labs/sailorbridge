@@ -56,7 +56,7 @@ Tras la recuperación, comprueba **Vinculada el** en **Máquinas** y retira las 
 
 ## Cerrar sesión o eliminar tu cuenta
 
-Usa **Cerrar sesión** en **Yo** para cerrar la sesión de este navegador. Para cerrar la cuenta, elige **Eliminar cuenta**, comprueba los equipos y las máquinas afectados y confirma con tu contraseña y, si está activada la verificación, con un código de autenticación. La eliminación cierra las sesiones en tus dispositivos, revoca tus máquinas y cancela tu suscripción. Inicia sesión en un plazo de siete días para deshacer la solicitud. Durante ese plazo no puedes recuperar la contraseña porque se han revocado las máquinas. Al vencer el plazo, se elimina la cuenta y su número queda retirado.
+Usa **Cerrar sesión** en **Yo** para cerrar la sesión de este navegador. Para cerrar la cuenta, elige **Eliminar cuenta**, comprueba los proyectos y las máquinas afectados y confirma con tu contraseña y, si está activada la verificación, con un código de autenticación. La eliminación cierra las sesiones en tus dispositivos, revoca tus máquinas y cancela tu suscripción. Inicia sesión en un plazo de siete días para deshacer la solicitud. Durante ese plazo no puedes recuperar la contraseña porque se han revocado las máquinas. Al vencer el plazo, se elimina la cuenta y su número queda retirado.
 
 ## Si algo falla
 

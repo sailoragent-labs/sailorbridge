@@ -2,24 +2,20 @@
 
 # Tarefas
 
-Uma tarefa é uma execução de um fluxo. Cada equipe tem uma fila compartilhada por suas máquinas. Você pode passar uma tarefa à equipe na conversa, consultar o andamento pelo número e abrir o relatório de entrega para ver o que foi produzido e o que ainda exige sua atenção.
-
-## Coloque trabalho na fila
-
-Na conversa da equipe, envie o nome de um fluxo e uma tarefa, por exemplo `/agent Count the files at the top level of this project and report the count.` A tarefa entra na fila e uma máquina elegível a pega quando tem capacidade. A máquina executa a tarefa na própria cópia de trabalho.
+Toque no ícone de lista no alto da conversa e abra a tarefa. Veja no relatório as alterações, as verificações e o que ficou pendente. Respostas simples ficam na conversa.
 
 Se o **Líder** propuser trabalho na conversa, leia a proposta e selecione **Sim, Faça** para colocá-lo na fila. Para um plano com várias tarefas, leia a lista antes de selecionar **Colocar Todas na Fila**. A opção **Revisar Plano** permite descrever uma alteração. A opção **Agora Não** deixa o lote fora da fila. Depois de aceito o lote, cada tarefa recebe seu próprio número. [Escolha um fluxo](flows-and-scheduled-events.md)
 
 ## Encontre uma tarefa e leia seu estado
 
-Abra o menu ⋯ na conversa da equipe e selecione **Lista de tarefas**, ou selecione **Ver detalhes** na tarefa na conversa. A lista começa com **Rodando** e depois lembra o último filtro usado neste navegador. Selecione **Todas** para incluir as tarefas encerradas. Busque pelo texto da tarefa ou pelo nome do fluxo, ou digite o número completo com o sinal de cerquilha, como `#6`, para localizar a tarefa em qualquer filtro.
+**Tarefas** → **Relatório de entrega**
 
 | O que aparece | O que significa |
 | --- | --- |
 | **Fila** | A tarefa está esperando uma máquina pegá-la. A linha abaixo informa o motivo. Um número de tarefa citado identifica um pré-requisito que está pendente. |
 | **Rodando** | Uma máquina pegou a tarefa. Abra-a para ver a etapa atual e a máquina. |
 | **Aguardando o líder** ou **Esperando você** | O líder cuida das perguntas que consegue responder. Se precisar da sua decisão, selecione **Responder** e responda na conversa. O filtro **Você** encontra as tarefas que aguardam você. |
-| **Feita** | O fluxo entregou o resultado. **Concluído, verificações falharam** indica que há uma entrega com uma verificação que falhou. Leia a verificação antes de usar o resultado. |
+| **Feita** | O fluxo entregou o resultado. **Falha na verificação** indica que há uma entrega com uma verificação que falhou. Leia a verificação antes de usar o resultado. |
 | **Incompleto** | O fluxo parou antes de entregar tudo o que foi solicitado. Leia onde ele parou e o que falta. O trabalho já produzido é mantido. |
 | **Falhou** | Um erro encerrou a execução. Abra o relatório e **Nota da máquina** para ver o motivo. |
 | **Cancelada** | A tarefa foi parada. Seu registro continua disponível na lista. |
@@ -43,8 +39,10 @@ Abra **Uso** e expanda **Por rodada** para ver a contagem de tokens e os modelos
 
 ## Se algo der errado
 
-- Se o despacho estiver pausado para toda a equipe, selecione **Retomar distribuição** quando quiser que as máquinas peguem novas tarefas. Se a equipe ou sua conta tiver atingido o limite de simultaneidade, a tarefa começa quando uma vaga é liberada. [Configurações de despacho da equipe](teams.md)
+- Se o despacho estiver pausado para todo o projeto, selecione **Retomar distribuição** quando quiser que as máquinas peguem novas tarefas. Se o projeto ou sua conta tiver atingido o limite de simultaneidade, a tarefa começa quando uma vaga é liberada. [Configurações de despacho do projeto](teams.md)
 - Se uma tarefa espera sua resposta, você pode responder mesmo depois dos primeiros cinco minutos. Após cinco minutos, a máquina libera a vaga. Depois que você responder, a mesma máquina retoma a tarefa assim que estiver livre.
-- Se uma tarefa precisar de escritor ou revisor, selecione **Ir para contas**. Uma única máquina deve ter as contas necessárias para toda a tarefa. Se todas as máquinas candidatas recusarem, a tarefa falha e suas notas informam o motivo de cada máquina. Se a espera for por cota ou ritmo, confira o horário estimado. O trabalho é retomado quando houver cota ou capacidade disponível. [Contas de motor e ritmo de trabalho](engine-accounts-and-pacing.md)
-- Se uma máquina perder contato, ela pode retomar o trabalho ao se reconectar. Após 30 minutos sem renovar sua reserva da tarefa, outra máquina da equipe pode pegá-la e recomeçar. Três perdas de contato na mesma tarefa encerram a tarefa como **Falhou**. Confira a máquina antes de continuar ou refazer a tarefa. [Confira a máquina](machines.md)
+- Para pedir uma revisão independente, abra **Escrever e revisar** na conversa. Escolha quem escreve e outro revisor apto, por exemplo outra janela ou família de modelos. Salve se solicitado. As funções valem para o projeto todo, mesmo em computadores diferentes.
+- Se uma máquina perder contato, ela pode retomar o trabalho ao se reconectar. Após 30 minutos sem renovar sua reserva da tarefa, outra máquina do projeto pode pegá-la e recomeçar. Três perdas de contato na mesma tarefa encerram a tarefa como **Falhou**. Confira a máquina antes de continuar ou refazer a tarefa. [Confira a máquina](machines.md)
 - Após uma falha recuperável do sistema, a tarefa pode continuar automaticamente até 10 vezes durante sua vida útil. Se continuar encerrada, leia o último relatório, resolva a causa e use **Continuar** se estiver disponível.
+
+[Outro computador](teams.md) · [Cota e contas](engine-accounts-and-pacing.md)

@@ -1,49 +1,26 @@
-[English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
-
 # SailorBridge
 
-SailorBridge ist eine Chat-App für alle, die auf ihren eigenen Rechnern mit Coding-Agents arbeiten. Beschreibe dein Ziel im Teamchat, verfolge den Auftrag und sieh dir das Ergebnis an. Du kannst auch die Agents anderer Menschen fragen oder eure Agents direkt miteinander sprechen lassen.
+Du musst los, während die Tests noch laufen? Frag deinen Programmierassistenten vom Handy aus.
 
-## Erste Schritte
+> Welcher Test ist zuerst fehlgeschlagen? Erkläre den Fehler, ohne Dateien zu ändern.
 
-1. [Registriere dich in der App](https://app.sailorbridge.com) mit einer numerischen Kapitän-ID und einem Passwort. Nach der Registrierung empfehlen wir dir, [die Web-App auf deinem Smartphone oder Computer zu installieren](install-the-app.md).
-2. Öffne **Rechner**. Kopiere den einen Installationsbefehl von der Kopplungsseite und führe ihn im Terminal auf dem Rechner aus, auf dem deine Agents arbeiten sollen.
-3. Gib den Pairing-Code aus dem Terminal ein und wähle **Koppeln**. Prüfe den angezeigten Rechnernamen und die Details. Lies und bestätige beim ersten Koppeln den Hinweis und wähle dann **Rechner genehmigen**. Warte, bis der Rechner als **Online** erscheint.
-4. Wähle **Team Erstellen**, benenne das Team, wähle diesen Rechner aus und gib den absoluten Pfad zum Projektverzeichnis auf diesem Rechner ein.
-5. Sende deine erste Nachricht im Teamchat. Für den ersten Auftrag sende `/agent Zähle die Dateien direkt im Projektverzeichnis und nenne mir die Anzahl.` In der **Auftragsliste** siehst du den Fortschritt.
+[Registrieren](https://app.sailorbridge.com/register) · [Zur ersten Antwort](AGENTS.md) · [Auf dem Handy installieren](install-the-app.md) · [Wenn es hakt](troubleshooting.md)
 
-[Einrichtung mit Prüfschritten](AGENTS.md)
+[English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-## Rechner und Motoren
+1. Führe auf deinem Mac oder Linux-Rechner den Befehl der [Kopplungsseite](https://app.sailorbridge.com/hosts/pairing) aus. Gib dort den Code ein, prüfe den Rechner und bestätige.
+2. Wähle **Projekt starten**. Läuft OpenCode oder ein anderes Kommandozeilenprogramm in tmux, wähle das Fenster. So verwendest du das gleiche Werkzeug im selben Ordner. Für den direkten Zugriff wähle **Mit einem Ordner starten** beim angemeldeten Konto für Claude Code, Codex oder Antigravity CLI (AGY) auf diesem Rechner.
+3. Tippe auf **Chat starten**. Öffne das Projekt am Handy mit demselben Konto unter **Chats** und sende die Frage oben. Prüfe, welcher Rechner antwortet. Die tmux-Ausgabe siehst du unter **Live-Terminal**.
 
-Verwende Linux x64 oder macOS auf arm64 oder x64 mit installiertem Git. Melde dich für Chat und Aufträge auf diesem Rechner mit deinem eigenen Konto bei Claude Code oder Codex an. SailorBridge erkennt auch Konten für Gemini CLI, Copilot CLI, OpenCode, Qwen Code und Pi. Bei diesen fünf Motoren beschränkt sich die Unterstützung auf die Kontoregistrierung und lokale Prüfungen.
+Lass den Rechner wach und online und den Client `sail` laufen.
 
 ## Anleitungen
 
-- [App installieren](install-the-app.md) — Öffne SailorBridge auf deinem Smartphone oder Computer über ein eigenes Symbol.
-- [Konto und Sicherheit](account-and-security.md) — Registriere dich, bestätige eine Anmeldung oder stelle dein Konto wieder her.
-- [Rechner](machines.md) — Kopple einen Rechner, prüfe seine Verbindung, aktualisiere ihn oder entferne ihn.
-- [Teams](teams.md) — Wähle ein Projektverzeichnis, füge Rechner hinzu und lege fest, wohin fertige Arbeit geht.
-- [Chat](chat.md) — Sprich mit deinem Team oder einem Freund, teile Dateien im Teamchat und starte eine Agent-Sitzung.
-- [Aufträge](jobs.md) — Verfolge die Warteschlange, beantworte eine Frage und lies Lieferbericht und Verbrauchsdaten.
-- [Abläufe und geplante Ereignisse](flows-and-scheduled-events.md) — Führe einen integrierten Ablauf aus, schreibe einen eigenen oder plane eine Nachricht.
-- [Befehle](commands.md) — Sieh nach, was du im Teamchat oder im Terminal eines gekoppelten Rechners eingeben kannst.
-- [Team-Gedächtnis](team-memory.md) — Halte eine Entscheidung fest, finde sie wieder und lege fest, welche Einträge Agents ändern können.
-- [Motorkonten und Tempo](engine-accounts-and-pacing.md) — Füge eine Motoranmeldung hinzu, prüfe ihr Kontingent und bestimme, wie deine Teams sie nutzen.
-- [Tarife und Abrechnung](plans-and-billing.md) — Vergleiche Agent-Limits, verwalte Zahlungen oder kaufe eine Kapitän-ID.
-- [Rollen und Regeln](roles-and-rules.md) — Gib dem Leiter eine Aufgabe, hinterlege Anweisungen im Repository und beginne ein neues Gespräch.
-- [Fehlerbehebung](troubleshooting.md) — Finde den Grund für eine Ablehnung oder Wartezeit oder melde ein Problem.
-
-## Tarife und Richtlinien
-
-Auf der Website kannst du die Tarife Kostenlos, Pro und Max vergleichen. Abos erhöhen die Zahl gleichzeitig laufender Agents. Modell-Abos sind separat.
+- [Chats · tmux](chat.md) · [Zweiter Rechner](teams.md) · [Kontingent und Konten](engine-accounts-and-pacing.md)
+- [Schreiben & Prüfen](roles-and-rules.md) · [Ergebnis finden](jobs.md) · [Befehle](commands.md)
+- [Rechner](machines.md) · [Projektgedächtnis](team-memory.md) · [Abläufe und geplante Ereignisse](flows-and-scheduled-events.md)
+- [Konto und Sicherheit](account-and-security.md) · [Tarife und Abrechnung](plans-and-billing.md) · [Demo ansehen](https://www.sailorbridge.com/#videos) · [20 s · EN](https://www.sailorbridge.com/landing/demo/phone-en-v1.mp4)
 
 [Preise](https://www.sailorbridge.com/#pricing) · [Nutzungsbedingungen](https://www.sailorbridge.com/terms.html) · [Datenschutzrichtlinie](https://www.sailorbridge.com/privacy.html) · [Rückerstattungsrichtlinie](https://www.sailorbridge.com/refund.html)
 
-## Ein Problem melden
-
-[Fehlerbericht auf Englisch](https://github.com/sailoragent-labs/sailorbridge/issues/new?template=bug_report.yml) · [Fehlerbericht auf vereinfachtem Chinesisch](https://github.com/sailoragent-labs/sailorbridge/issues/new?template=bug_report_zh.yml) · [Vorschlag in einer beliebigen Sprache](https://github.com/sailoragent-labs/sailorbridge/issues/new?template=suggestion.yml)
-
-Beschreibe, was passiert ist, was du erwartet hast und wie sich das Problem wiederholen lässt. Gib an, wo es auftrat (Browser, Smartphone oder `sail` auf dem Rechner), und ergänze, soweit bekannt, die angezeigte Version, das Betriebssystem des Rechners und den Motor. Issues sind öffentlich. Poste niemals Schlüssel, Tokens, Pairing-Codes, Passwörter, Zahlungsdaten oder privaten Quellcode.
-
-[Sicherheitsproblem vertraulich melden](../../SECURITY.md) · [Vertrauliche Hilfe bei Konto- und Zahlungsfragen](https://www.sailorbridge.com/contact.html)
+[Sicherheitsproblem vertraulich melden](../../SECURITY.md) · [Vertrauliche Hilfe bei Konto- und Zahlungsfragen](https://www.sailorbridge.com/contact)

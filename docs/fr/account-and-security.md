@@ -56,7 +56,7 @@ Après la récupération, vérifiez **Associée le** sous **Machines** et retire
 
 ## Se déconnecter ou supprimer votre compte
 
-Choisissez **Se déconnecter** dans **Moi** pour fermer la session de ce navigateur. Pour fermer votre compte, choisissez **Supprimer le compte**, vérifiez les équipes et machines concernées et confirmez avec votre mot de passe et, si la vérification est activée, un code d’authentification. La suppression déconnecte vos appareils, révoque vos machines et résilie votre abonnement. Connectez-vous dans les sept jours pour annuler la demande. La récupération du mot de passe est indisponible pendant ce délai, car les machines ont été révoquées. À l’expiration du délai, le compte est supprimé et son numéro reste retiré.
+Choisissez **Se déconnecter** dans **Moi** pour fermer la session de ce navigateur. Pour fermer votre compte, choisissez **Supprimer le compte**, vérifiez les projets et les machines concernés et confirmez avec votre mot de passe et, si la vérification est activée, un code d’authentification. La suppression déconnecte vos appareils, révoque vos machines et résilie votre abonnement. Connectez-vous dans les sept jours pour annuler la demande. La récupération du mot de passe est indisponible pendant ce délai, car les machines ont été révoquées. À l’expiration du délai, le compte est supprimé et son numéro reste retiré.
 
 ## En cas de problème
 
