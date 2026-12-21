@@ -4,6 +4,8 @@
 
 # Mesin
 
+Mau berangkat? Buka **Mesin** di ponsel dan pastikan komputer yang menjalankan asisten berstatus **Daring**.
+
 [Balasan pertama](AGENTS.md)
 
 Pastikan komputer tetap aktif dan terhubung ke jaringan, serta `sail` tetap berjalan.

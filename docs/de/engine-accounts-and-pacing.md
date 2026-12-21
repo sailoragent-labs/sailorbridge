@@ -1,10 +1,14 @@
 [← SailorBridge](README.md)
 
-# Motorkonten und Tempo
+# Kontingent und Konten
 
-**Chats** → **Limits**
+Du willst heute Abend noch selbst mit deinem Abo arbeiten? Vergleiche unter **Chats** → **Limits** die Konten.
 
 Prüfe Konto, Rechner, kurzfristiges und wöchentliches Kontingent sowie Messzeit und nächste Zurücksetzung. Auch ein aktiviertes Konto kann sein Limit erreicht haben.
+
+Nur bei unterstützten Headless-Konten siehst du Restkontingent, nächste Rücksetzung und **Reserveschwelle**. Lege für dein Konto eine Reserve fest. Kontingente lassen sich weder zusammenlegen noch übertragen.
+
+Ein registriertes tmux-Fenster nutzt das Programm und die Anmeldung im aktiven Bereich. SailorBridge wählt dort kein Modell und prüft kein Kontingent. Sieh den Verbrauch im Programm selbst nach.
 
 ## Ein Konto finden oder hinzufügen
 

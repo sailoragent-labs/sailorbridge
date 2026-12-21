@@ -2,6 +2,8 @@
 
 # Projektgedächtnis
 
+Du erklärst jedes Mal dieselben Testschritte? Bitte im Chat darum, sie zu speichern, und prüfe hier den Eintrag.
+
 **Details** → **Projekt anpassen** → **Projektgedächtnis**
 
 Das Projekt-Gedächtnis bewahrt Entscheidungen, Konventionen und Korrekturen auf, die dein **Leiter** und die Worker bei späteren Aufträgen nutzen können. Jeder Eintrag hat einen Titel, einen Inhalt, eine Quelle und eine Nummer wie `#6`. Ein Eintrag gehört zu einem Projekt. Andere Projekte und Freunde können ihn nicht einsehen.

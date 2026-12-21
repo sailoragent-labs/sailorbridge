@@ -2,6 +2,8 @@
 
 # Flujos y eventos programados
 
+¿Haces la misma comprobación cada viernes? Busca un flujo que te sirva en el proyecto antes de programar el mensaje que lo ejecuta.
+
 **Detalles** → **Personalizar proyecto** → **Flujos del proyecto**
 
 Un flujo permite a tu proyecto repetir una tarea. Tiene un nombre que puedes escribir en el chat y pasos y opciones guardados para ese proyecto. Un evento programado envía un mensaje al chat del proyecto a la hora que elijas. El mensaje puede hacer una pregunta al líder o iniciar un flujo.

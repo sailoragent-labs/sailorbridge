@@ -2,6 +2,8 @@
 
 # Project Memory
 
+Keep repeating the same test instructions? Ask in chat to remember them, then check the saved entry here.
+
 **Details** → **Customize Project** → **Project Memory**
 
 Project memory keeps decisions, conventions, and fixes that your **Leader** and workers can use on later jobs. Each entry has a title, a body, a source, and a number such as `#6`. An entry belongs to one project. Other projects and friends cannot browse it.

@@ -2,6 +2,8 @@
 
 # Abläufe und geplante Ereignisse
 
+Jeden Freitag dieselbe Prüfung? Sieh zuerst nach, ob es im Projekt einen passenden Ablauf gibt. Dann kannst du die Nachricht zum Starten einplanen.
+
 **Details** → **Projekt anpassen** → **Projektabläufe**
 
 Ein Ablauf gibt deinem Projekt eine wiederholbare Methode für eine Aufgabe. Er hat einen Namen, den du im Chat eingeben kannst, sowie Schritte und Optionen, die für das Projekt gespeichert sind. Ein geplantes Ereignis sendet zu einem gewählten Zeitpunkt eine Nachricht in den Projektchat. Die Nachricht kann dem Leiter eine Frage stellen oder einen Ablauf starten.

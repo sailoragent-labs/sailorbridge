@@ -1,5 +1,7 @@
 # Die erste Antwort auf dem Handy
 
+Prüfe vor dem Aufbruch, ob du vom Handy aus das richtige Projekt erreichst. Ein Rechner reicht. Du brauchst weder Rollen noch Abläufe einzurichten.
+
 [SailorBridge](README.md) · [Auf dem Handy installieren](install-the-app.md) · [Wenn es hakt](troubleshooting.md)
 
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](../es/AGENTS.md) · [Português (BR)](../pt-BR/AGENTS.md) · [Bahasa Indonesia](../id/AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
@@ -16,16 +18,19 @@ Lass den Rechner wach und online und den Client `sail` laufen.
 
 Wähle **Projekt starten** und auf diesem Rechner eine der beiden Möglichkeiten.
 
-- Du nutzt schon tmux? Wähle das Fenster deines Assistenten und prüfe den Ordner. Für eine neue Sitzung führe im Projektordner `tmux new -s shop` aus, starte darin etwa OpenCode und aktualisiere die Liste.
+- Wähle ein tmux-Fenster, in dessen aktivem Bereich Codex, Claude Code, Antigravity CLI, OpenCode oder GitHub Copilot CLI läuft. SailorBridge übernimmt die Sitzung ohne Modellwahl oder Kontingentprüfung. Für eine neue Sitzung führe im Projektordner `tmux new -s shop` aus, starte darin etwa OpenCode und aktualisiere die Liste.
+  Prüfe den aktiven Bereich und den Ordner. Lass tmux und den Assistenten laufen.
 - Für den direkten Zugriff wähle **Mit einem Ordner starten** beim angemeldeten Konto für Claude Code, Codex oder Antigravity CLI (AGY) auf diesem Rechner. Wähle einen zuletzt verwendeten Ordner oder gib den vollständigen Pfad ein, den `pwd` dort ausgibt.
 
 ## Zur ersten Antwort
 
 Prüfe den Projektnamen und tippe auf **Chat starten**. Öffne am Handy unter **Chats** das Projekt und sende eine normale Nachricht.
 
-> Auf welchem Rechner und in welchem Projektordner arbeitest du? Bitte ändere nichts.
+> Auf welchem Rechner und in welchem Ordner bist du? Bitte ändere nichts.
 
-Prüfe Rechner und Ordner in der Antwort im selben Chat. Die erste Antwort bestätigt die Verbindung zum tmux-Fenster. Sieh bei einer Verzögerung unter **Live-Terminal** nach, ob eine Freigabe fehlt. Erlaube nur Aktionen, die du verstehst.
+Vergleiche den Namen mit der Liste unter **Rechner** und den Pfad mit der Ausgabe von `pwd` im gewünschten Ordner. Prüfe bei Abweichungen vor dem ersten Auftrag Empfänger und Ordner.
+
+Bei einem tmux-Fenster bestätigt die erste Antwort die Verbindung. Sieh bei einer Verzögerung unter **Live-Terminal** nach, ob eine Freigabe fehlt. Erlaube nur Aktionen, die du verstehst.
 
 ## Wenn es hakt
 

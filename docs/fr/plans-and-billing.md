@@ -2,6 +2,8 @@
 
 # Offres et facturation
 
+Vous voulez lancer un agent de plus en parallèle ? Consultez la **Limite de simultanéité** dans **Moi** → **Abonnement**.
+
 Votre offre détermine le nombre d’agents que vous pouvez faire tourner en même temps sur l’ensemble de vos projets et machines. L’offre Gratuit autorise 3 agents simultanés, Pro en autorise 15 et Max 60. Vous fournissez vos propres comptes de modèles. Vous pouvez aussi acheter un ID du capitaine court ou spécial lors de l’inscription. Cet achat unique est indépendant de votre offre. [Tarifs actuels](https://www.sailorbridge.com/#pricing)
 
 ## S’abonner ou acheter un mois

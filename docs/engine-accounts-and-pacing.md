@@ -1,10 +1,14 @@
 [← SailorBridge](../README.md)
 
-# Engine accounts and pacing
+# Quota & Accounts
 
-**Chats** → **Quota**
+Want to leave enough of a paid subscription for your own session tonight? Open **Chats** → **Quota** to compare accounts.
 
 Check the account and computer, both short and weekly limits when shown, the reading time and the next reset. An enabled account can still be out of quota.
+
+Only supported headless accounts can show remaining quota, reset times and a **Reserve Threshold**. Set a reserve on the account you want to keep using. Quotas can’t be pooled or transferred.
+
+A registered tmux window uses the tool and login in its active pane. SailorBridge neither selects its model nor checks its quota. Check usage in the tool itself.
 
 ## Find or add an account
 

@@ -2,6 +2,8 @@
 
 # Paket dan penagihan
 
+Ingin menjalankan satu asisten lagi secara bersamaan? Periksa **Batas paralel** di **Saya** → **Langganan**.
+
 Paket menentukan jumlah agent yang bisa Anda jalankan secara bersamaan di semua proyek dan mesin. Paket Gratis mengizinkan 3 agent sekaligus, Pro mengizinkan 15, dan Max mengizinkan 60. Anda menyediakan akun model sendiri. Anda juga dapat membeli ID Kapten pendek atau khusus saat mendaftar. Pembelian sekali bayar itu terpisah dari paket. [Harga saat ini](https://www.sailorbridge.com/#pricing)
 
 ## Berlangganan atau beli satu bulan

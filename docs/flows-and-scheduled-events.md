@@ -2,6 +2,8 @@
 
 # Flows and scheduled events
 
+Need the same check every Friday? Look for an existing flow in the project before scheduling a message to run it.
+
 **Details** → **Customize Project** → **Project Flows**
 
 A flow gives your project a repeatable way to do a task. It has a name you can type in chat, steps and options saved for that project. A scheduled event sends a message to project chat at a time you choose. That message can ask the leader a question or start a flow.

@@ -1,5 +1,7 @@
 # Menerima balasan pertama di ponsel
 
+Sebelum berangkat, pastikan pesan dari ponsel sampai ke proyek yang benar. Cukup satu komputer. Anda bisa mengobrol tanpa mengatur peran atau alur kerja.
+
 [SailorBridge](README.md) · [Pasang di ponsel](install-the-app.md) · [Jika macet](troubleshooting.md)
 
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](../de/AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](../es/AGENTS.md) · [Português (BR)](../pt-BR/AGENTS.md) · [Bahasa Indonesia](AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
@@ -16,16 +18,19 @@ Pastikan komputer tetap aktif dan terhubung ke jaringan, serta `sail` tetap berj
 
 Ketuk **Mulai proyek** dan pilih salah satu cara berikut di komputer itu.
 
-- Sudah memakai tmux? Pilih jendela yang menjalankan asisten dan periksa foldernya. Untuk sesi baru, jalankan `tmux new -s shop` di folder proyek, buka OpenCode atau alat lain di dalamnya, lalu segarkan daftar.
+- Pilih jendela tmux dengan Codex, Claude Code, Antigravity CLI, OpenCode, atau GitHub Copilot CLI di panel aktif. SailorBridge memakai sesi tersebut tanpa memilih model atau memeriksa kuota. Untuk sesi baru, jalankan `tmux new -s shop` di folder proyek, buka OpenCode atau alat lain di dalamnya, lalu segarkan daftar.
+  Periksa panel aktif dan foldernya. Biarkan tmux dan asisten tetap berjalan.
 - Untuk akses langsung, pilih **Mulai dari folder** dengan akun Claude Code, Codex, atau Antigravity CLI (AGY) yang sudah masuk di komputer tersebut. Pilih folder yang baru dipakai atau masukkan jalur lengkap yang ditampilkan `pwd` di folder itu.
 
 ## Balasan pertama
 
 Periksa nama proyek dan ketuk **Mulai mengobrol**. Di ponsel, buka proyek di **Obrolan** dan kirim pesan biasa.
 
-> Komputer dan folder proyek mana yang sedang kamu gunakan? Jangan ubah berkas apa pun.
+> Kamu sedang memakai komputer dan folder mana? Tolong jangan ubah apa pun.
 
-Periksa komputer dan folder dalam balasan di obrolan yang sama. Balasan pertama menandakan jendela tmux terhubung. Jika belum ada balasan, periksa permintaan izin di **Langsung**. Setujui hanya tindakan yang Anda pahami.
+Cocokkan nama komputer dalam balasan dengan daftar di **Mesin** dan jalurnya dengan keluaran `pwd` di folder tujuan. Jika berbeda, periksa penerima dan folder sebelum memberi tugas.
+
+Jika memilih jendela tmux, balasan pertama menandakan jendela itu terhubung. Jika belum ada balasan, periksa permintaan izin di **Langsung**. Setujui hanya tindakan yang Anda pahami.
 
 ## Jika macet
 

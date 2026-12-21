@@ -1,10 +1,14 @@
 [← SailorBridge](README.md)
 
-# Comptes des moteurs et cadence
+# Quota et comptes
 
-**Discussions** → **Quota**
+Vous souhaitez garder une partie de votre forfait pour ce soir ? Ouvrez **Discussions** → **Quota** pour comparer vos comptes.
 
 Vérifiez le compte, l’ordinateur, les quotas à court terme et à la semaine, l’heure du relevé et celle du renouvellement. Un compte activé peut avoir épuisé son quota.
+
+Seuls les comptes compatibles sans interface graphique peuvent afficher le quota restant, la prochaine réinitialisation et le **Seuil de réserve**. Fixez une réserve sur le compte que vous utiliserez. Les quotas ne se cumulent pas et ne se transfèrent pas.
+
+Une fenêtre tmux enregistrée conserve l’outil et la connexion du volet actif. SailorBridge n’y choisit pas de modèle et n’en vérifie pas le quota. Consultez la consommation dans l’outil.
 
 ## Trouver ou ajouter un compte
 

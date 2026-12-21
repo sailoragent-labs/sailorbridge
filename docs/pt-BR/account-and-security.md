@@ -2,6 +2,8 @@
 
 # Conta e segurança
 
+Primeiro acesso pelo celular? Use o mesmo número que usa no computador.
+
 Seu **ID do capitão** numérico é o nome que você usa para entrar. Ele permanece associado à conta quando você muda de apelido, senha ou navegador. Pareie uma máquina que você controla enquanto ainda consegue entrar. Você precisará de uma máquina pareada se esquecer a senha.
 
 ## Crie sua conta

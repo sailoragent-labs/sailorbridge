@@ -1,10 +1,14 @@
 [← SailorBridge](README.md)
 
-# Contas de motor e ritmo de trabalho
+# Cota e contas
 
-**Conversas** → **Cota**
+Quer guardar parte da cota da sua assinatura para usar à noite? Abra **Conversas** → **Cota** e compare as contas.
 
 Confira a conta, o computador, os limites de curto prazo e semanais, o horário da leitura e a próxima renovação. Uma conta ativa pode estar sem cota.
+
+Só as contas headless compatíveis podem mostrar o saldo, a próxima renovação e o **Limite de reserva**. Defina uma reserva na conta que vai usar. Não dá para juntar cotas nem transferi-las entre contas.
+
+Uma janela registrada do tmux usa a ferramenta e o login do painel ativo. O SailorBridge não escolhe modelo nem consulta a cota dessa janela. Confira o consumo na própria ferramenta.
 
 ## Encontre ou adicione uma conta
 

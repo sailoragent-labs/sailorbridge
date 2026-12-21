@@ -2,6 +2,8 @@
 
 # Cuenta y seguridad
 
+¿Es la primera vez que inicias sesión en el móvil? Usa el mismo número que en el ordenador.
+
 Tu **ID de capitán** numérico es tu nombre de inicio de sesión. Sigue asociado a tu cuenta aunque cambies de apodo, contraseña o navegador. Vincula una máquina que controles mientras aún puedas iniciar sesión. La necesitarás si olvidas la contraseña.
 
 ## Crear tu cuenta

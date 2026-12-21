@@ -1,10 +1,14 @@
 [← SailorBridge](README.md)
 
-# Akun mesin AI dan laju kerja
+# Kuota dan Akun
 
-**Obrolan** → **Kuota**
+Ingin menyisihkan kuota langganan untuk dipakai sendiri malam ini? Buka **Obrolan** → **Kuota** untuk membandingkan akun.
 
 Periksa akun, komputer, batas jangka pendek dan mingguan, waktu pembacaan, dan jadwal pengaturan ulang. Akun aktif bisa saja kehabisan kuota.
+
+Hanya akun headless yang didukung yang dapat menampilkan sisa kuota, waktu pengaturan ulang, dan **Batas cadangan**. Tetapkan cadangan pada akun yang ingin Anda gunakan. Kuota tidak bisa digabung atau dipindahkan antar akun.
+
+Jendela tmux terdaftar memakai alat dan akun yang sudah masuk di panel aktif. SailorBridge tidak memilih model atau memeriksa kuotanya. Periksa pemakaian di alat tersebut.
 
 ## Temukan atau tambahkan akun
 

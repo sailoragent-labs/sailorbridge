@@ -1,5 +1,7 @@
 # Receba a primeira resposta no celular
 
+Antes de sair, confira se a mensagem do celular chega ao projeto certo. Basta um computador. Você pode conversar sem configurar funções nem fluxos.
+
 [SailorBridge](README.md) · [Instalar no celular](install-the-app.md) · [Se algo der errado](troubleshooting.md)
 
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](../de/AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](../es/AGENTS.md) · [Português (BR)](AGENTS.md) · [Bahasa Indonesia](../id/AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
@@ -16,16 +18,19 @@ Mantenha o computador ligado, sem entrar em repouso, com acesso à rede e o `sai
 
 Toque em **Iniciar um projeto** e escolha um dos caminhos neste computador.
 
-- Já usa tmux? Selecione a janela em que o assistente está rodando e confira a pasta. Para abrir uma sessão nova, execute `tmux new -s shop` na pasta do projeto, inicie nela uma ferramenta como OpenCode e atualize a lista.
+- Escolha uma janela do tmux com Codex, Claude Code, Antigravity CLI, OpenCode ou GitHub Copilot CLI no painel ativo. O SailorBridge mantém a sessão sem escolher modelo nem consultar cota. Para abrir uma sessão nova, execute `tmux new -s shop` na pasta do projeto, inicie nela uma ferramenta como OpenCode e atualize a lista.
+  Confira o painel ativo e a pasta. Deixe o tmux e o assistente rodando.
 - Para conectar diretamente, escolha **Começar por uma pasta** com uma conta do Claude Code, Codex ou Antigravity CLI (AGY) já conectada nesse computador. Escolha uma pasta recente ou informe o caminho completo que `pwd` mostra nessa pasta.
 
 ## Primeira resposta
 
 Confira o nome do projeto e toque em **Iniciar conversa**. No celular, abra o projeto em **Conversas** e mande uma mensagem comum.
 
-> Em qual computador e pasta do projeto você está trabalhando? Não altere arquivos.
+> Em que computador e pasta você está? Por favor, não altere nada.
 
-Confira o computador e a pasta na resposta na mesma conversa. A primeira resposta confirma a conexão com o tmux. Se demorar, veja em **Ao vivo** se há um pedido de permissão. Aprove só o que entender.
+Compare o nome do computador na resposta com o que aparece em **Máquinas** e o caminho com a saída de `pwd` na pasta desejada. Se houver diferença, confira o destinatário e a pasta antes de pedir qualquer alteração.
+
+Se escolheu uma janela do tmux, a primeira resposta confirma a conexão. Se demorar, veja em **Ao vivo** se há um pedido de permissão. Aprove só o que entender.
 
 ## Se algo der errado
 

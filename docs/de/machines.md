@@ -4,6 +4,8 @@
 
 # Rechner
 
+Du willst los? Öffne auf dem Handy **Rechner** und prüfe, ob beim Rechner mit deinem Assistenten **Online** steht.
+
 [Zur ersten Antwort](AGENTS.md)
 
 Lass den Rechner wach und online und den Client `sail` laufen.

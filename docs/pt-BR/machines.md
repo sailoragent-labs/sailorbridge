@@ -4,6 +4,8 @@
 
 # Máquinas
 
+Vai sair? Abra **Máquinas** no celular e veja se o computador que roda o assistente está **On-line**.
+
 [Primeira resposta](AGENTS.md)
 
 Mantenha o computador ligado, sem entrar em repouso, com acesso à rede e o `sail` em execução.

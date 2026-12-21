@@ -2,7 +2,7 @@
 
 # Perintah
 
-Ketik `/` untuk melihat pintasan aktif seperti `/agent` dan `/write-review`. Pilih **Semua perintah** atau lanjutkan mengetik nama.
+Mengapa tugas masih menunggu? Tanyakan di obrolan proyek dengan mengetik `/job` diikuti nomor tugas. Ketik `/` untuk melihat pintasan aktif seperti `/agent` dan `/write-review`. Pilih **Semua perintah** atau lanjutkan mengetik nama.
 
 | Yang diketik | Yang terjadi |
 | --- | --- |

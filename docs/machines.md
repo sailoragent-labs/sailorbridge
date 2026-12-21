@@ -4,6 +4,8 @@
 
 # Machines
 
+Heading out? Open **Machines** on your phone and check that the computer running your assistant is **Online**.
+
 [First reply](../AGENTS.md)
 
 Keep the computer awake and online with `sail` running.

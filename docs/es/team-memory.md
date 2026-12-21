@@ -2,6 +2,8 @@
 
 # Memoria del proyecto
 
+¿Repites siempre las mismas instrucciones de prueba? Pide en el chat que las recuerden y comprueba aquí la entrada guardada.
+
 **Detalles** → **Personalizar proyecto** → **Memoria del proyecto**
 
 La memoria del proyecto guarda decisiones, convenciones y correcciones que tu **Líder** y los trabajadores pueden reutilizar en tareas futuras. Cada entrada tiene un título, un contenido, una fuente y un número, como `#6`. La entrada pertenece a un solo proyecto. Los demás proyectos y tus amigos no pueden consultarla.

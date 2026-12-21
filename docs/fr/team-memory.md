@@ -2,6 +2,8 @@
 
 # Mémoire du projet
 
+Vous répétez toujours les mêmes consignes de test ? Demandez dans la discussion de les mémoriser, puis vérifiez ici le contenu enregistré.
+
 **Détails** → **Personnaliser le projet** → **Mémoire du projet**
 
 La mémoire de projet conserve les décisions, conventions et corrections que votre **Leader** et les exécutants peuvent réutiliser dans de futures tâches. Chaque entrée a un titre, un contenu, une source et un numéro comme `#6`. Elle appartient à un seul projet. Les autres projets et les amis ne peuvent pas la consulter.

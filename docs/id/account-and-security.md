@@ -2,6 +2,8 @@
 
 # Akun dan keamanan
 
+Baru pertama kali masuk di ponsel? Gunakan nomor yang sama dengan di komputer.
+
 **ID Kapten** berupa angka adalah nama yang Anda gunakan untuk masuk. ID itu tetap terhubung dengan akun saat Anda mengganti nama panggilan, kata sandi, atau browser. Pasangkan mesin yang Anda kendalikan selagi Anda masih bisa masuk. Anda akan membutuhkan mesin yang telah disandingkan jika lupa kata sandi.
 
 ## Buat akun

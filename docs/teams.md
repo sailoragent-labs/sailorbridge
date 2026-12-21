@@ -2,6 +2,8 @@
 
 # Projects
 
+Does a login link fail only on Linux? Ask Codex on your Mac what changed, then ask Claude Code on the server to check that case in the same project chat. The computers don’t need SSH access to each other.
+
 When the project is already connected, go straight to **Chats**. Use **Chats** → **+** for a new project.
 
 [First reply](../AGENTS.md)
@@ -12,9 +14,13 @@ For a direct connection, choose **Start from a Folder** with Claude Code, Codex 
 
 ## Another computer
 
-In the same chat, open **Details** → **Add Computer to This Project**. Select or pair the second computer. Pick its running window, verify its folder and confirm. To use a folder alone, choose **Add without a window** and check the local path.
+Select the project folder on each computer. The same repository can have a different Git URL on each one. Credentials stay on that computer.
+
+In the same chat, open **Details** → **Add Computer to This Project**. Select or pair the second computer. Pick its running window, verify its folder and confirm. To use a folder alone, choose **Add Computer Only** and check the local path.
 
 The new window starts in manual mode. Address it with `@`. Prepare the files and Git access on each computer yourself. A shared chat doesn’t clone your repository or sync files. Check the revision on each computer.
+
+Ask each assistant for its computer, folder, branch and commit before comparing results. Check that both copies contain the change. Keep both computers awake and online with `sail` running.
 
 [Machines](machines.md)
 

@@ -2,11 +2,31 @@
 
 # Discussion
 
+Les tests s’arrêtent sur le chemin du retour ? Ouvrez le projet sur votre téléphone, vérifiez le destinataire près du champ de saisie et demandez quel test a échoué en premier.
+
 > Quel test a échoué en premier ? Explique l’erreur sans modifier les fichiers.
+
+À la première connexion, demandez « Sur quel ordinateur et dans quel dossier es-tu ? Ne change rien, s’il te plaît. » Comparez la réponse à votre sélection.
 
 Le **Leader** reçoit les messages ordinaires. Touchez ce bouton près du champ de saisie pour changer de compte ou de fenêtre. La discussion fonctionne sans attribuer de rôles.
 
 Touchez le titre pour changer de discussion. Sélectionnez un terminal par son nom ou passez en **Plein écran**. Changer de vue conserve le destinataire du message.
+
+## Répondre avec le Clavier IA
+
+Ouvrez le **Clavier IA** près du champ de saisie. Une pression envoie le texte au destinataire sélectionné. Vérifiez d’abord son nom. Voici trois touches par défaut.
+
+- **P** demande un bilan simple et bref du travail terminé, des tâches restantes, des blocages et des décisions à prendre.
+- **G** envoie `go ahead` et peut autoriser le travail en attente. Lisez la proposition et ne touchez cette touche que si vous êtes d’accord.
+- **T** demande de lancer les vérifications existantes pertinentes et de distinguer les réussites, les échecs et les vérifications non effectuées, sans rien modifier ni publier.
+
+Pour une explication courte, choisissez **Modifier** → **Ajouter une touche**. Saisissez **S** dans **Libellé** et « Explique l’erreur en deux phrases. » dans **Message**. Enregistrez la touche. Dans l’éditeur, touchez une touche pour la modifier ou la supprimer, ou faites-la glisser pour la déplacer.
+
+La discussion et les **Touches du terminal** partagent les mêmes textes sur cet appareil. Dans le terminal, les textes et les touches de contrôle vont directement à la fenêtre affichée. Vérifiez d’abord le programme actif dans le volet.
+
+La page d’accueil simule des réponses avec des exemples de consignes différents des réglages par défaut. Touchez **P**, choisissez **Corriger et retester**, puis touchez **T** à la fin des tests. Dans cet exemple, les 20 tests de connexion réussissent. Rien n’a été mis en production.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=fr"><img src="../images/gh-check-fr.png" alt="Réponse simulée de Codex sous Linux après une pression sur T, 20 tests de connexion réussis, aucun échec ni test ignoré" width="316" /></a></p>
 
 ## En direct
 
@@ -16,13 +36,7 @@ Avec `@`, choisissez une fenêtre pour écrire à son outil. Choisir un ordinate
 
 **Détails** → **Connecter une fenêtre** → **Enregistrer une fenêtre**
 
-Si la fenêtre a été fermée, rouvrez une session tmux du même nom dans le dossier du projet et relancez l’outil. Essayez **En direct** → **Reconnecter**. En présence de plusieurs volets, vérifiez le chemin. Le nom seul ne restitue pas la conversation de l’outil.
-
-## Réponses rapides
-
-**Moi** → **Réponses rapides**
-
-Enregistrez « Que reste-t-il à faire ? » sur cet appareil. Touchez le nom d’une touche pour le modifier, déplacez-la par glissement ou supprimez-la avec ×. Les réponses vont au destinataire actuel du chat ou à la fenêtre de terminal affichée.
+Si la session tmux existe encore, ouvrez **En direct** → **Reconnecter** et choisissez la fenêtre d’origine. Sinon, ouvrez une session du même nom dans le dossier du projet, relancez l’outil et reconnectez-vous. En cas de doute, vérifiez le volet actif et le chemin. Le nom seul ne restitue pas l’historique perdu de l’outil.
 
 ## Tâches
 

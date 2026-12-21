@@ -2,11 +2,31 @@
 
 # Chat
 
+Die Tests hängen und du bist schon unterwegs? Öffne das Projekt am Handy. Prüfe den Empfänger neben dem Eingabefeld und frag nach dem ersten Fehler.
+
 > Welcher Test ist zuerst fehlgeschlagen? Erkläre den Fehler, ohne Dateien zu ändern.
+
+Frag bei einer neuen Verbindung zuerst „Auf welchem Rechner und in welchem Ordner bist du? Bitte ändere nichts.“ Vergleiche die Antwort mit deiner Auswahl.
 
 Normale Nachrichten gehen an den **Leiter**. Über diese Taste neben dem Eingabefeld wechselst du zu einem verfügbaren Konto oder registrierten Fenster. Zum Chatten musst du keine Rollen verteilen.
 
 Tippe zum Chatwechsel auf den Titel. Wähle ein Fenster über seinen Namen oder öffne **Vollbild**. Beim Ansichtswechsel bleibt der Empfänger im Chat gleich.
+
+## Mit der KI-Tastatur antworten
+
+Öffne die **KI-Tastatur** neben dem Eingabefeld. Ein Tipp auf eine Taste sendet den Text direkt an den gewählten Empfänger. Prüfe vorher den Namen. So funktionieren drei der voreingestellten Tasten.
+
+- **P** bittet in einfachen Worten um einen kurzen Überblick über Fortschritt, offene Arbeit, Hindernisse und anstehende Entscheidungen.
+- **G** sendet `go ahead`. Das kann ausstehende Arbeit freigeben. Lies erst den Vorschlag und tippe nur, wenn du einverstanden bist.
+- **T** bittet darum, die passenden vorhandenen Prüfungen auszuführen und bestandene, fehlgeschlagene und ausgelassene Prüfungen getrennt zu nennen, ohne etwas zu ändern oder zu veröffentlichen.
+
+Für eine kurze Erklärung wähle **Bearbeiten** → **Taste hinzufügen**. Gib unter **Beschriftung** **S** ein und unter **Nachricht** „Erklär mir den Fehler in zwei Sätzen.“ Speichere die Taste. Im Editor kannst du Tasten antippen, um sie zu ändern oder zu löschen, und durch Ziehen umsortieren.
+
+Chat und **Terminaltasten** teilen sich die Texte auf diesem Gerät. Im Terminal gehen Texte und Steuertasten direkt ans sichtbare Fenster. Prüfe vorher, was im aktiven Bereich läuft.
+
+Die Startseite simuliert Antworten mit Beispielanweisungen, die von den Vorgaben abweichen. Tippe auf **P**, wähle **Beheben und testen** und warte auf den Testlauf. Tippe dann auf **T**. Im Beispiel bestehen alle 20 Anmeldetests. Nichts wurde veröffentlicht.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=de"><img src="../images/gh-check-de.png" alt="Simulierte Antwort von Codex unter Linux nach T, alle 20 Anmeldetests bestanden, keiner fehlgeschlagen oder übersprungen" width="316" /></a></p>
 
 ## Live-Terminal
 
@@ -16,13 +36,7 @@ Wähle mit `@` ein Fenster, um dem Programm darin zu schreiben. Wählst du einen
 
 **Details** → **Fenster verbinden** → **Fenster registrieren**
 
-Fenster geschlossen? Öffne im Projektordner wieder eine gleichnamige tmux-Sitzung und starte das Programm. Versuche **Live-Terminal** → **Neu verbinden**. Prüfe bei mehreren Teilfenstern den Pfad. Der Name allein stellt den Verlauf im Programm nicht wieder her.
-
-## Schnellantworten
-
-**Ich** → **Schnellantworten**
-
-Speichere etwa „Was fehlt noch?“ auf diesem Gerät. Tippe zum Ändern auf den Tastennamen, ziehe die Taste an die gewünschte Stelle oder lösche sie mit ×. Antworten gehen an den aktuellen Chatempfänger oder das angezeigte Terminalfenster.
+Läuft die tmux-Sitzung noch? Wähle unter **Live-Terminal** → **Neu verbinden** das bisherige Fenster. Sonst öffne im Projektordner eine gleichnamige Sitzung, starte das Programm und verbinde dich erneut. Prüfe bei mehreren Treffern den aktiven Bereich und den Pfad. Der Name stellt verlorene CLI-Verläufe nicht wieder her.
 
 ## Aufgaben
 
