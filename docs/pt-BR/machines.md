@@ -16,7 +16,7 @@ Git · `git --version`
 
 1. Use um Mac ou computador Linux sob seu controle, com Git instalado. No [cadastro](https://app.sailorbridge.com/register), escolha um ID do capitão numérico, gratuito e disponível. Antes de sair, entre também no celular com o mesmo ID.
 2. Abra a [página de pareamento](https://app.sailorbridge.com/hosts/pairing) no computador. Copie o comando de instalação e execute no terminal. Digite na página os oito caracteres exibidos e toque em **Parear**.
-3. Confira o nome e o sistema e leia o aviso. Os assistentes podem alterar arquivos com as permissões de quem executa o `sail`. Se estiver tudo certo e você concordar, toque em **Aprovar máquina**. Aguarde a conexão do cliente e confira o estado **Online** em **Máquinas**.
+3. Confira o nome e o sistema e leia o aviso. Os assistentes podem alterar arquivos com as permissões de quem executa o `sail`. Se estiver tudo certo e você concordar, toque em **Aprovar máquina**. Aguarde a conexão do cliente e confira o estado **On-line** em **Máquinas**.
 
 [Guia de isolamento](https://www.sailorbridge.com/isolation.html)
 
