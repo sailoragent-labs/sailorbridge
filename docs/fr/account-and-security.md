@@ -2,6 +2,8 @@
 
 # Compte et sécurité
 
+Première connexion sur votre téléphone ? Utilisez le même numéro que sur votre ordinateur.
+
 Votre **ID du capitaine** numérique est votre identifiant de connexion. Il reste associé à votre compte quand vous changez de pseudo, de mot de passe ou de navigateur. Associez une machine que vous contrôlez tant que vous pouvez vous connecter. Vous en aurez besoin si vous oubliez votre mot de passe.
 
 ## Créer votre compte

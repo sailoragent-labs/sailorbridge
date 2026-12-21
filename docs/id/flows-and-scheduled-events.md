@@ -2,6 +2,8 @@
 
 # Alur dan acara terjadwal
 
+Menjalankan pemeriksaan yang sama setiap Jumat? Cari alur yang sesuai di proyek sebelum menjadwalkan pesan untuk menjalankannya.
+
 **Detail** → **Sesuaikan Proyek** → **Alur proyek**
 
 Alur memberi proyek Anda cara yang dapat diulang untuk melakukan tugas. Alur memiliki nama yang bisa Anda ketik di obrolan, serta langkah dan opsi yang disimpan untuk proyek itu. Acara terjadwal mengirim pesan ke obrolan proyek pada waktu pilihan Anda. Pesan itu dapat bertanya kepada pemimpin atau memulai alur.

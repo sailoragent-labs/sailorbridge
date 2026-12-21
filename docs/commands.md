@@ -2,7 +2,7 @@
 
 # Commands
 
-Type `/` for enabled shortcuts such as `/agent` and `/write-review`. Choose **All Commands** or keep typing to find more.
+Wondering why a job is waiting? Use its number with `/job` in project chat. Type `/` for enabled shortcuts such as `/agent` and `/write-review`. Choose **All Commands** or keep typing to find more.
 
 | What to type | What happens |
 | --- | --- |

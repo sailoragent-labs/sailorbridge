@@ -1,10 +1,14 @@
 [← SailorBridge](README.md)
 
-# Cuentas de motores y ritmo
+# Cuota y cuentas
 
-**Chats** → **Cuota**
+¿Quieres guardar parte de tu cuota para trabajar esta noche? Abre **Chats** → **Cuota** y compara las cuentas de tus suscripciones.
 
 Comprueba la cuenta y el equipo, los límites a corto plazo y semanales, la hora de la lectura y el próximo reinicio. Una cuenta habilitada puede haber agotado su cuota.
+
+Solo las cuentas compatibles sin interfaz gráfica pueden mostrar la cuota disponible, el próximo reinicio y el **Umbral de reserva**. Fija una reserva en la cuenta que vas a usar. No puedes sumar ni transferir cuotas.
+
+Una ventana tmux registrada usa la herramienta y la sesión del panel activo. SailorBridge no elige modelo ni consulta la cuota de esa ventana. Comprueba el consumo en la propia herramienta.
 
 ## Buscar o añadir una cuenta
 

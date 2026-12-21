@@ -2,11 +2,31 @@
 
 # Conversas
 
+Os testes pararam no caminho de casa? Abra o projeto no celular, confira o destinatário ao lado do campo de texto e pergunte qual teste falhou primeiro.
+
 > Qual teste falhou primeiro? Explique o erro sem alterar os arquivos.
+
+Na primeira conexão, pergunte “Em que computador e pasta você está? Por favor, não altere nada.” Compare a resposta com o computador e a pasta que você escolheu.
 
 As mensagens comuns vão para o **Líder**. Toque nesse botão ao lado do campo de texto para escolher outra conta ou janela registrada. Para conversar, você não precisa definir quem escreve e quem revisa.
 
 Toque no título para trocar de conversa. Toque no nome da janela para ver o terminal ou use **Tela cheia**. Mudar a visualização mantém o destinatário da conversa.
+
+## Responder com o Teclado de IA
+
+Abra o **Teclado de IA** ao lado do campo de texto. Um toque envia a frase ao destinatário selecionado. Confira o nome antes de tocar. Veja três das teclas padrão.
+
+- **P** pede um resumo em linguagem simples do que já foi feito, do que falta, dos impedimentos e das decisões pendentes.
+- **G** envia `go ahead` e pode autorizar o trabalho pendente. Leia a proposta e só toque se concordar.
+- **T** pede para executar as verificações existentes que se aplicam ao caso e separar as que passaram, as que falharam e as que não foram executadas, sem alterar nem publicar nada.
+
+Para pedir uma explicação curta, escolha **Editar** → **Adicionar tecla**. Em **Rótulo da tecla**, digite **S**. Em **Mensagem**, escreva “Explique o erro em duas frases.” Salve a tecla. No editor, toque para alterar ou excluir uma tecla e arraste para mudar a ordem.
+
+A conversa e as **Teclas do terminal** compartilham as frases neste aparelho. No terminal, frases e teclas de controle vão direto para a janela visível. Confira antes o que está rodando no painel ativo.
+
+A página inicial simula respostas com instruções de exemplo diferentes das teclas padrão. Toque em **P**, escolha **Corrigir e testar** e aguarde o fim dos testes. Toque em **T**. No exemplo, os 20 testes de login passaram e nada foi publicado.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR"><img src="../images/gh-check-pt-BR.png" alt="Resposta simulada do Codex no Linux após tocar em T, 20 testes de login aprovados, nenhuma falha e nenhum teste ignorado" width="316" /></a></p>
 
 ## Ao vivo
 
@@ -16,13 +36,7 @@ Digite `@` e escolha a janela para falar com a ferramenta. Selecionar um computa
 
 **Detalhes** → **Conectar uma janela** → **Registrar janela**
 
-Se a janela fechou, abra outra sessão do tmux com o mesmo nome na pasta do projeto e inicie a ferramenta. Tente **Ao vivo** → **Reconectar**. Se houver vários painéis, confira o caminho. Só o nome não recupera a conversa da ferramenta.
-
-## Respostas rápidas
-
-**Eu** → **Respostas rápidas**
-
-Salve “O que falta fazer?” neste aparelho. Toque no nome da tecla para editar, arraste para reordenar ou toque em × para excluir. A resposta vai para o destinatário atual do chat ou para a janela do terminal em exibição.
+Se a sessão do tmux ainda estiver ativa, escolha a janela original em **Ao vivo** → **Reconectar**. Se tiver terminado, abra outra sessão com o mesmo nome na pasta do projeto, inicie a ferramenta e reconecte. Se houver várias opções, confira o painel ativo e o caminho. Usar o mesmo nome não recupera o histórico perdido da ferramenta.
 
 ## Tarefas
 

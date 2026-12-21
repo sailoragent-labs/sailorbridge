@@ -2,6 +2,8 @@
 
 # Fluxos e eventos agendados
 
+Faz a mesma verificação toda sexta-feira? Procure primeiro um fluxo no projeto e depois agende a mensagem para executá-lo.
+
 **Detalhes** → **Personalizar projeto** → **Fluxos do projeto**
 
 Um fluxo dá ao seu projeto uma forma de repetir uma tarefa. Ele tem um nome que você pode digitar na conversa, além de etapas e opções salvas para o projeto. Um evento agendado envia uma mensagem à conversa do projeto no horário que você escolher. A mensagem pode fazer uma pergunta ao líder ou iniciar um fluxo.

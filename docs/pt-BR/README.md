@@ -1,25 +1,41 @@
 # SailorBridge
 
-Vai sair antes de os testes terminarem? Pergunte pelo celular ao assistente de programação que ficou no computador.
+Você já saiu do escritório e seu assistente espera uma resposta. Veja no celular quem precisa de você, pergunte o que falhou e responda sem trocar de notebook nem configurar SSH entre máquinas.
 
-> Qual teste falhou primeiro? Explique o erro sem alterar os arquivos.
-
-[Criar conta](https://app.sailorbridge.com/register) · [Primeira resposta](AGENTS.md) · [Instalar no celular](install-the-app.md) · [Se algo der errado](troubleshooting.md)
+[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR) · [Receba a primeira resposta do seu computador](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-1. No Mac ou computador com Linux, execute o comando da [página de pareamento](https://app.sailorbridge.com/hosts/pairing). Informe o código nessa página, confira o computador e aprove a conexão.
-2. Toque em **Iniciar um projeto**. Se o OpenCode ou outra ferramenta de linha de comando já estiver rodando no tmux, escolha a janela para continuar com a mesma ferramenta e pasta. Para conectar diretamente, escolha **Começar por uma pasta** com uma conta do Claude Code, Codex ou Antigravity CLI (AGY) já conectada nesse computador.
-3. Toque em **Iniciar conversa**. No celular, abra o projeto em **Conversas** com a mesma conta e envie a pergunta acima. Veja qual computador respondeu. Para ver a saída do tmux, abra **Ao vivo**.
+Toque em **P** na simulação. O Codex relata que 19/20 testes de login passaram. Links vencidos ainda funcionam. Escolha **Corrigir e testar** e depois **T**. Os 20 testes passam, sem publicar nada.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR"><img src="../images/gh-progress-pt-BR.png" alt="Simulação com o Codex no Linux, 19/20 testes de login aprovados e opção de corrigir a falha nos links vencidos e testar de novo" width="316" /></a></p>
+
+## O que dá para resolver pelo celular?
+
+[Peça um resumo na conversa](chat.md). **Ao vivo** mostra o terminal e envia teclas à janela exibida. [Responder e personalizar o Teclado de IA · 28 s · inglês](https://www.sailorbridge.com/landing/demo/away-preview.mp4)
+
+Pergunte ao Codex no Mac o que mudou. Na mesma conversa, use `@` para escolher a janela do Claude Code no servidor Linux e peça que confira a falha. [Adicionar computador](teams.md) · [Coordenar computadores · 28 s · inglês](https://www.sailorbridge.com/landing/demo/together-preview.mp4)
+
+[Compare suas assinaturas](engine-accounts-and-pacing.md). As contas headless compatíveis mostram saldo, próxima renovação e reserva. Não dá para juntar nem transferir cotas. [Conferir cotas · 28 s · inglês](https://www.sailorbridge.com/landing/demo/quota-preview.mp4)
+
+## Comece com um computador
+
+[Criar conta](https://app.sailorbridge.com/register) · [Instalar no celular](install-the-app.md) · [Se algo der errado](troubleshooting.md)
+
+1. No Mac ou Linux, execute o [comando de pareamento](https://app.sailorbridge.com/hosts/pairing). Informe o código, confira o computador e aprove.
+2. Toque em **Iniciar um projeto**.
+   - Escolha uma janela do tmux com Codex, Claude Code, Antigravity CLI, OpenCode ou GitHub Copilot CLI no painel ativo. Sem seleção de modelo nem consulta de cota.
+   - Ou escolha **Começar por uma pasta** com Claude Code, Codex ou Antigravity CLI (AGY) já conectado nesse computador.
+3. Toque em **Iniciar conversa**. No celular, abra **Conversas** com a mesma conta. Não precisa atribuir funções.
 
 Mantenha o computador ligado, sem entrar em repouso, com acesso à rede e o `sail` em execução.
 
-## Guias
+Este repositório reúne guias e suporte do SailorBridge.
 
-- [Conversas · tmux](chat.md) · [Outro computador](teams.md) · [Cota e contas](engine-accounts-and-pacing.md)
-- [Escrever e revisar](roles-and-rules.md) · [Ver resultados](jobs.md) · [Comandos](commands.md)
-- [Máquinas](machines.md) · [Memória do projeto](team-memory.md) · [Fluxos e eventos agendados](flows-and-scheduled-events.md)
-- [Conta e segurança](account-and-security.md) · [Planos e cobrança](plans-and-billing.md) · [Ver demonstração](https://www.sailorbridge.com/#videos) · [20 s · EN](https://www.sailorbridge.com/landing/demo/phone-en-v1.mp4)
+- [Verificar a conexão](machines.md) · [Encontrar atalhos](commands.md) · [Ver demonstrações no celular](https://www.sailorbridge.com/?lang=pt-BR#videos)
+- [Guardar uma decisão](team-memory.md) · [Agendar uma pergunta](flows-and-scheduled-events.md)
+- [Pedir revisão independente](roles-and-rules.md) · [Conferir a entrega](jobs.md)
+- [Proteger sua conta](account-and-security.md) · [Consultar planos e cobranças](plans-and-billing.md) · [Instalação oficial](https://www.sailorbridge.com/install)
 
 [Preços](https://www.sailorbridge.com/#pricing) · [Termos de Serviço](https://www.sailorbridge.com/terms.html) · [Política de Privacidade](https://www.sailorbridge.com/privacy.html) · [Política de Reembolso](https://www.sailorbridge.com/refund.html)
 

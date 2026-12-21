@@ -2,6 +2,8 @@
 
 # Planos e cobrança
 
+Quer rodar mais um assistente ao mesmo tempo? Confira o **Limite de simultaneidade** em **Eu** → **Assinatura**.
+
 Seu plano define quantos agents podem ser executados ao mesmo tempo em todos os seus projetos e máquinas. O Grátis permite 3 agents simultâneos, o Pro permite 15 e o Max permite 60. Você fornece as próprias contas de modelos. Também pode comprar um ID do capitão curto ou especial no cadastro. Essa compra única é separada do plano. [Preços atuais](https://www.sailorbridge.com/#pricing)
 
 ## Assine ou compre um mês

@@ -2,7 +2,7 @@
 
 # Comandos
 
-Digite `/` para ver atalhos ativos como `/agent` e `/write-review`. Escolha **Todos os comandos** ou continue digitando o nome.
+Por que uma tarefa ainda está esperando? Pergunte na conversa do projeto usando `/job` seguido do número da tarefa. Digite `/` para ver atalhos ativos como `/agent` e `/write-review`. Escolha **Todos os comandos** ou continue digitando o nome.
 
 | O que digitar | O que acontece |
 | --- | --- |

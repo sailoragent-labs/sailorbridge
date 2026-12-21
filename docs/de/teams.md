@@ -2,6 +2,8 @@
 
 # Projekte
 
+Funktioniert der Anmeldelink nur unter Linux nicht? Frag Codex auf dem Mac, was sich geändert hat. Bitte im selben Projektchat Claude Code auf dem Server, den Fall zu prüfen. Die Rechner brauchen keine SSH-Verbindung zueinander.
+
 Öffne bestehende Projekte direkt in **Chats**. Für ein neues Projekt tippe oben in der Chatliste auf **+**.
 
 [Zur ersten Antwort](AGENTS.md)
@@ -12,9 +14,13 @@ Für den direkten Zugriff wähle **Mit einem Ordner starten** beim angemeldeten 
 
 ## Zweiter Rechner
 
-Öffne im selben Chat **Details** → **Computer zu diesem Projekt hinzufügen**. Wähle oder kopple den zweiten Rechner. Wähle das laufende Fenster, prüfe den Ordner und bestätige. Bei **Ohne Fenster hinzufügen** prüfst du den lokalen Pfad.
+Wähle auf jedem neuen Rechner den lokalen Projektordner. Die Git-Adresse desselben Repositorys kann je nach Rechner abweichen. Zugangsdaten bleiben auf dem jeweiligen Rechner.
+
+Öffne im selben Chat **Details** → **Computer zu diesem Projekt hinzufügen**. Wähle oder kopple den zweiten Rechner. Wähle das laufende Fenster, prüfe den Ordner und bestätige. Bei **Nur Computer hinzufügen** prüfst du den lokalen Pfad.
 
 Das neue Fenster nutzt du zunächst manuell mit `@`. Richte Dateien und Git-Zugriff auf jedem Rechner selbst ein. Ein gemeinsamer Chat klont kein Repository und gleicht weder Dateien noch Versionsstände ab.
+
+Frag beide Assistenten nach Rechner, Ordner, Branch und Commit. Prüfe vor dem Vergleich, ob beide Kopien die Änderung enthalten. Halte beide Rechner wach und online und lass `sail` auf beiden laufen.
 
 [Rechner](machines.md)
 

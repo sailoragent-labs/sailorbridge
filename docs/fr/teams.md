@@ -2,6 +2,8 @@
 
 # Projets
 
+Le lien de connexion échoue seulement sous Linux ? Demandez à Codex sur Mac ce qui a changé, puis à Claude Code sur le serveur de vérifier ce cas dans la même discussion de projet. Aucune connexion SSH entre ordinateurs n’est nécessaire.
+
 Ouvrez un projet existant dans **Discussions**. Pour en créer un autre, touchez **+** en haut de la liste.
 
 [Première réponse](AGENTS.md)
@@ -12,9 +14,13 @@ Pour un accès direct, choisissez **Démarrer depuis un dossier** avec un compte
 
 ## Deuxième ordinateur
 
-Dans la même discussion, ouvrez **Détails** → **Ajouter un ordinateur à ce projet**. Sélectionnez ou associez le second ordinateur. Choisissez sa fenêtre active, vérifiez son dossier et confirmez. Avec **Ajouter sans fenêtre**, vérifiez le chemin local.
+Sur chaque ordinateur ajouté, sélectionnez le dossier local du projet. Les adresses Git d’un même dépôt peuvent varier d’un ordinateur à l’autre. Les identifiants restent sur chaque machine.
+
+Dans la même discussion, ouvrez **Détails** → **Ajouter un ordinateur à ce projet**. Sélectionnez ou associez le second ordinateur. Choisissez sa fenêtre active, vérifiez son dossier et confirmez. Avec **Ajouter uniquement l’ordinateur**, vérifiez le chemin local.
 
 La nouvelle fenêtre s’utilise d’abord manuellement avec `@`. Préparez les fichiers et les accès Git sur chaque ordinateur. Partager la discussion ne clone aucun dépôt et ne synchronise ni fichiers ni versions.
+
+Demandez à chaque assistant le nom de l’ordinateur, le dossier, la branche et le commit. Vérifiez que les deux copies contiennent la modification avant de comparer les résultats. Gardez les deux ordinateurs éveillés et connectés avec `sail` en marche.
 
 [Machines](machines.md)
 

@@ -2,6 +2,8 @@
 
 # Memori proyek
 
+Sering mengulang petunjuk pengujian yang sama? Minta asisten mengingatnya lewat obrolan, lalu periksa entri yang disimpan di sini.
+
 **Detail** → **Sesuaikan Proyek** → **Memori proyek**
 
 Memori proyek menyimpan keputusan, konvensi, dan perbaikan yang dapat digunakan oleh **Pemimpin** dan pekerja untuk tugas berikutnya. Setiap entri memiliki judul, isi, sumber, dan nomor seperti `#6`. Satu entri dimiliki oleh satu proyek. Proyek lain dan teman tidak dapat menjelajahinya.

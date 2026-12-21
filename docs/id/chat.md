@@ -2,11 +2,31 @@
 
 # Chat
 
+Pengujian berhenti saat Anda dalam perjalanan pulang? Buka proyek di ponsel, periksa penerima di samping kotak pesan, lalu tanyakan pengujian mana yang pertama gagal.
+
 > Pengujian mana yang pertama gagal? Jelaskan kesalahannya tanpa mengubah berkas.
+
+Saat pertama terhubung, tanyakan “Kamu sedang memakai komputer dan folder mana? Tolong jangan ubah apa pun.” Cocokkan balasannya dengan komputer dan folder yang Anda pilih.
 
 Pesan biasa masuk ke **Pemimpin**. Ketuk tombol itu di samping kotak pesan untuk beralih akun atau jendela terdaftar. Anda bisa mengobrol tanpa menunjuk penulis atau peninjau.
 
 Ketuk judul untuk beralih obrolan. Ketuk nama jendela untuk melihat terminalnya atau gunakan **Layar penuh**. Mengganti tampilan tidak mengubah penerima pesan.
+
+## Membalas dengan Keyboard AI
+
+Buka **Keyboard AI** di samping kotak pesan. Satu ketukan langsung mengirim teks ke penerima yang dipilih. Periksa namanya dahulu. Berikut tiga tombol bawaan.
+
+- **P** meminta ringkasan dengan bahasa sederhana tentang pekerjaan yang selesai, yang tersisa, kendala, dan keputusan yang perlu Anda ambil.
+- **G** mengirim `go ahead` dan bisa mengizinkan pekerjaan yang sedang menunggu persetujuan. Baca usulannya dan ketuk hanya jika Anda setuju.
+- **T** meminta asisten menjalankan pemeriksaan terkait yang sudah ada dan melaporkan mana yang lulus, gagal, atau tidak dijalankan, tanpa mengubah atau menerbitkan apa pun.
+
+Untuk meminta penjelasan singkat, pilih **Edit** → **Tambah tombol**. Isi **Label tombol** dengan **S** dan **Pesan** dengan “Jelaskan kesalahan ini dalam dua kalimat.” Simpan tombol. Di editor, ketuk tombol untuk mengubah atau menghapusnya, atau seret untuk mengatur urutannya.
+
+Obrolan dan **Tombol terminal** memakai teks yang sama di perangkat ini. Di terminal, teks dan tombol kontrol dikirim langsung ke jendela yang terlihat. Periksa dahulu apa yang berjalan di panel aktif.
+
+Halaman beranda menyimulasikan balasan dengan contoh instruksi yang berbeda dari bawaan. Ketuk **P**, pilih **Perbaiki dan uji**, lalu ketuk **T** setelah pengujian selesai. Dalam contoh ini, semua 20 pengujian login lulus dan tidak ada rilis.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=id"><img src="../images/gh-check-id.png" alt="Balasan simulasi Codex di Linux setelah mengetuk T, 20 pengujian login lulus, tidak ada yang gagal atau dilewati" width="316" /></a></p>
 
 ## Langsung
 
@@ -16,13 +36,7 @@ Ketik `@` dan pilih jendela untuk mengirim pesan ke alat di dalamnya. Memilih ko
 
 **Detail** → **Hubungkan Jendela** → **Daftarkan Jendela**
 
-Jika jendela ditutup, buka lagi sesi tmux bernama sama di folder proyek lalu jalankan alatnya. Coba **Langsung** → **Hubungkan kembali**. Jika ada beberapa panel, periksa jalurnya. Nama saja tidak memulihkan percakapan alat.
-
-## Balasan cepat
-
-**Saya** → **Balasan cepat**
-
-Simpan “Apa yang tersisa?” di perangkat ini. Ketuk label tombol untuk mengedit, seret untuk mengatur urutan, atau ketuk × untuk menghapus. Balasan dikirim ke penerima obrolan saat ini atau jendela terminal yang sedang dilihat.
+Jika sesi tmux masih berjalan, buka **Langsung** → **Hubungkan kembali** dan pilih jendela semula. Jika sesi sudah berakhir, buka sesi dengan nama yang sama di folder proyek, jalankan alatnya, lalu hubungkan kembali. Jika ada beberapa pilihan, periksa panel aktif dan jalurnya. Nama yang sama tidak dapat memulihkan riwayat percakapan yang hilang.
 
 ## Tugas
 

@@ -2,7 +2,7 @@
 
 # Befehle
 
-`/` zeigt aktivierte Kurzbefehle wie `/agent` und `/write-review`. Wähle **Alle Befehle** oder tippe den Namen weiter.
+Warum wartet ein Auftrag noch? Frag im Projektchat mit `/job` und seiner Nummer nach. `/` zeigt aktivierte Kurzbefehle wie `/agent` und `/write-review`. Wähle **Alle Befehle** oder tippe den Namen weiter.
 
 | Eingabe | Was passiert |
 | --- | --- |

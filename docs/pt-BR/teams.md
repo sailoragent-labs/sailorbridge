@@ -2,6 +2,8 @@
 
 # Projetos
 
+O link de login só falha no Linux? Pergunte ao Codex no Mac o que mudou e peça ao Claude Code no servidor que confira o caso na mesma conversa do projeto. Os computadores não precisam de uma conexão SSH entre si.
+
 Abra um projeto existente em **Conversas**. Para criar outro, toque em **+** no alto da lista.
 
 [Primeira resposta](AGENTS.md)
@@ -12,9 +14,13 @@ Para conectar diretamente, escolha **Começar por uma pasta** com uma conta do C
 
 ## Outro computador
 
-Na mesma conversa, abra **Detalhes** → **Adicionar computador a este projeto**. Selecione ou pareie o segundo computador. Escolha a janela em uso, confira a pasta e confirme. Se usar **Adicionar sem janela**, verifique o caminho local.
+Selecione a pasta local do projeto em cada computador que adicionar. O mesmo repositório pode ter endereços Git diferentes em cada máquina. As credenciais ficam em cada computador.
+
+Na mesma conversa, abra **Detalhes** → **Adicionar computador a este projeto**. Selecione ou pareie o segundo computador. Escolha a janela em uso, confira a pasta e confirme. Se usar **Adicionar apenas o computador**, verifique o caminho local.
 
 A nova janela começa no modo manual. Use `@` para selecioná-la. Prepare os arquivos e o acesso ao Git em cada computador. Compartilhar a conversa não clona o repositório nem sincroniza arquivos ou versões.
+
+Peça a cada assistente o nome do computador, a pasta, a branch e o commit. Confira se as duas cópias têm a alteração antes de comparar os resultados. Mantenha os dois computadores ativos e conectados, com o `sail` em execução.
 
 [Máquinas](machines.md)
 

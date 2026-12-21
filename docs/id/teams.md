@@ -2,6 +2,8 @@
 
 # Proyek
 
+Tautan login hanya bermasalah di Linux? Tanyakan apa yang berubah kepada Codex di Mac, lalu minta Claude Code di server memeriksa kasus tersebut dalam obrolan proyek yang sama. Kedua komputer tidak perlu terhubung lewat SSH.
+
 Buka proyek yang sudah ada dari **Obrolan**. Untuk membuat proyek baru, ketuk **+** di atas daftar.
 
 [Balasan pertama](AGENTS.md)
@@ -12,9 +14,13 @@ Untuk akses langsung, pilih **Mulai dari folder** dengan akun Claude Code, Codex
 
 ## Komputer kedua
 
-Di obrolan yang sama, buka **Detail** → **Tambahkan komputer ke proyek ini**. Pilih atau pasangkan komputer kedua, pilih jendela aktif, periksa folder, lalu konfirmasikan. Jika memakai **Tambahkan tanpa jendela**, periksa jalur lokalnya.
+Pilih folder proyek lokal di setiap komputer yang ditambahkan. Alamat Git untuk repositori yang sama bisa berbeda di tiap komputer. Kredensial tetap di komputer masing-masing.
+
+Di obrolan yang sama, buka **Detail** → **Tambahkan komputer ke proyek ini**. Pilih atau pasangkan komputer kedua, pilih jendela aktif, periksa folder, lalu konfirmasikan. Jika memakai **Tambahkan komputer saja**, periksa jalur lokalnya.
 
 Jendela baru awalnya dipakai secara manual lewat `@`. Siapkan berkas dan akses Git di setiap komputer. Berbagi obrolan tidak otomatis mengkloning repositori atau menyinkronkan berkas dan versi.
+
+Tanyakan nama komputer, folder, branch, dan commit kepada tiap asisten. Pastikan kedua salinan memuat perubahan tersebut sebelum membandingkan hasil. Biarkan kedua komputer tetap aktif dan terhubung ke internet dengan `sail` berjalan.
 
 [Mesin](machines.md)
 

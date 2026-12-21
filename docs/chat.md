@@ -2,11 +2,31 @@
 
 # Chat
 
+Tests stopped while you were on your way home? Open the project on your phone. Check the recipient beside the message box and ask for the first failure.
+
 > Which test failed first? Explain the error without changing any files.
+
+For a new connection, first ask “Which computer and folder are you in? Please make no changes.” Compare both with the machine and folder you chose.
 
 Ordinary messages go to the **Leader**. Tap that button by the message box to switch to an available account or registered window. You can chat without assigning a writer or reviewer.
 
 Tap the title to switch chats. Tap a window name to see its terminal or use **Full screen**. Changing the view keeps the same chat recipient.
+
+## Reply with the AI Keyboard
+
+Tap **AI Keyboard** next to the chat input. One tap sends the phrase to the selected recipient. Check the name first. Here’s what three default keys send.
+
+- **P** asks for a brief update in plain language covering progress, remaining work, blockers and decisions.
+- **G** sends `go ahead`. It can authorize pending work. Read the proposal and use it only if you agree.
+- **T** asks to run relevant existing checks and report what passed, failed or didn’t run, without changing or publishing anything.
+
+For a shorter explanation, choose **Edit** → **Add Key**. Set **Key Label** to **S** and **Message** to “Explain the error in two sentences.” Save the key. In the editor, tap a key to edit or delete it, or drag to reorder.
+
+Chat and **Terminal keys** share phrases on this device. In the terminal, phrases and controls go directly to the visible window. Check what’s running in the active pane before tapping.
+
+The homepage uses simulated replies and example prompts that differ from the defaults. Tap **P**, choose **Fix and retest** and wait for the rerun. Tap **T** to see all 20 login tests pass in this example. Nothing was released.
+
+<p align="center"><a href="https://www.sailorbridge.com/"><img src="images/gh-check-en.png" alt="Simulated Codex reply on Linux after T, 20 login tests passed, none failed or skipped" width="316" /></a></p>
 
 ## Live terminal
 
@@ -16,13 +36,7 @@ Type `@` and pick a window to message its tool. Picking a computer asks the Lead
 
 **Details** → **Connect a Window** → **Register Window**
 
-If the window closed, reopen the same named tmux session in the project folder and start your CLI. In **Live terminal**, try **Reconnect**. If several panes match, check the path before choosing. A session name alone cannot restore the tool’s conversation.
-
-## Quick Replies
-
-**Me** → **Quick Replies**
-
-Save a phrase like “What’s left?” on this device. Tap a key label to edit it, drag to reorder or tap × to remove. Replies go to the current chat recipient or the terminal window in view.
+If the session is still running, try **Live terminal** → **Reconnect** and choose the existing window. If it ended, reopen tmux with the same session name in the project folder, start the CLI and reconnect. Check the active pane and path if several match. Reusing the name can’t bring back lost CLI history.
 
 ## Tasks
 

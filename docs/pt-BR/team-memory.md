@@ -2,6 +2,8 @@
 
 # Memória do projeto
 
+Sempre precisa repetir quais testes executar? Peça ao assistente que guarde essa informação na conversa e confira aqui o que ficou salvo.
+
 **Detalhes** → **Personalizar projeto** → **Memória do projeto**
 
 A memória do projeto guarda decisões, convenções e correções que o **Líder** e os trabalhadores podem usar em tarefas futuras. Cada registro tem um título, um corpo, uma origem e um número como `#6`. Um registro pertence a um único projeto. Outros projetos e amigos não podem consultá-lo.

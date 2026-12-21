@@ -2,7 +2,7 @@
 
 # Commandes
 
-Tapez `/` pour voir les raccourcis activés comme `/agent` et `/write-review`. Choisissez **Toutes les commandes** ou continuez à taper le nom.
+Pourquoi une tâche est-elle encore en attente ? Posez la question dans la discussion du projet avec `/job` suivi du numéro de la tâche. Tapez `/` pour voir les raccourcis activés comme `/agent` et `/write-review`. Choisissez **Toutes les commandes** ou continuez à taper le nom.
 
 | Quoi taper | Ce qui se passe |
 | --- | --- |

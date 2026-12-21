@@ -2,6 +2,8 @@
 
 # Proyectos
 
+¿El enlace de inicio de sesión falla solo en Linux? Pregunta a Codex en el Mac qué cambió y pide a Claude Code en el servidor que compruebe ese caso en el mismo chat del proyecto. Los equipos no necesitan conectarse entre sí por SSH.
+
 Abre un proyecto existente desde **Chats**. Para crear otro, pulsa **+** en la parte superior de la lista.
 
 [Primera respuesta](AGENTS.md)
@@ -12,9 +14,13 @@ Para conectarte directamente, elige **Empezar con una carpeta** con una cuenta d
 
 ## Otro equipo
 
-En el mismo chat abre **Detalles** → **Añadir un equipo a este proyecto**. Selecciona o vincula el segundo equipo, elige su ventana activa, comprueba la carpeta y confirma. Si usas **Añadir sin ventana**, revisa la ruta local.
+En cada equipo que añadas, selecciona la carpeta local del proyecto. Un mismo repositorio puede tener direcciones Git distintas en cada equipo. Las credenciales se quedan en cada máquina.
+
+En el mismo chat abre **Detalles** → **Añadir un equipo a este proyecto**. Selecciona o vincula el segundo equipo, elige su ventana activa, comprueba la carpeta y confirma. Si usas **Añadir solo el equipo**, revisa la ruta local.
 
 La nueva ventana empieza en modo manual. Usa `@` para elegirla. Prepara los archivos y el acceso a Git en cada equipo. Compartir el chat no clona repositorios ni sincroniza archivos o versiones.
+
+Pide a cada asistente que indique el equipo, la carpeta, la rama y el commit. Comprueba que ambas copias incluyen el cambio antes de comparar resultados. Mantén ambos equipos conectados, sin suspenderlos y con `sail` en ejecución.
 
 [Máquinas](machines.md)
 

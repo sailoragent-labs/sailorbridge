@@ -4,6 +4,8 @@
 
 # Machines
 
+Sur le point de partir ? Ouvrez **Machines** sur votre téléphone et vérifiez que l’ordinateur de votre assistant indique **En ligne**.
+
 [Première réponse](AGENTS.md)
 
 Gardez l’ordinateur éveillé et connecté, avec `sail` en marche.

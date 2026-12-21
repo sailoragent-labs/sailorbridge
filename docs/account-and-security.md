@@ -2,6 +2,8 @@
 
 # Account and security
 
+Signing in on your phone for the first time? Use the same number as on your computer.
+
 Your numeric **Captain ID** is your sign-in name. It stays with your account when you change your nickname, password or browser. Pair a machine you control while you can still sign in. You will need a paired machine if you forget your password.
 
 ## Create your account

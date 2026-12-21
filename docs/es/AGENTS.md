@@ -1,5 +1,7 @@
 # Recibe la primera respuesta en el móvil
 
+Antes de salir, comprueba que los mensajes del móvil llegan al proyecto correcto. Basta con un equipo. Puedes chatear sin configurar roles ni flujos.
+
 [SailorBridge](README.md) · [Instalar en el móvil](install-the-app.md) · [Si algo falla](troubleshooting.md)
 
 [English](../../AGENTS.md) · [简体中文](../zh-CN/AGENTS.md) · [日本語](../ja/AGENTS.md) · [한국어](../ko/AGENTS.md) · [Deutsch](../de/AGENTS.md) · [Français](../fr/AGENTS.md) · [Español](AGENTS.md) · [Português (BR)](../pt-BR/AGENTS.md) · [Bahasa Indonesia](../id/AGENTS.md) · [हिन्दी](../hi/AGENTS.md)
@@ -16,16 +18,19 @@ Mantén el equipo conectado, sin suspenderlo y con `sail` en ejecución.
 
 Pulsa **Iniciar un proyecto** y elige una de estas opciones para ese equipo.
 
-- ¿Ya usas tmux? Elige la ventana donde se ejecuta tu asistente y verifica la carpeta. Para una sesión nueva, ejecuta `tmux new -s shop` en la carpeta del proyecto, inicia dentro una herramienta como OpenCode y actualiza la lista.
+- Elige una ventana tmux con Codex, Claude Code, Antigravity CLI, OpenCode o GitHub Copilot CLI en el panel activo. SailorBridge conserva la sesión sin elegir modelo ni consultar la cuota. Para una sesión nueva, ejecuta `tmux new -s shop` en la carpeta del proyecto, inicia dentro una herramienta como OpenCode y actualiza la lista.
+  Comprueba el panel activo y su carpeta. Deja tmux y el asistente en ejecución.
 - Para conectarte directamente, elige **Empezar con una carpeta** con una cuenta de Claude Code, Codex o Antigravity CLI (AGY) que ya tenga la sesión iniciada en ese equipo. Elige una carpeta reciente o introduce la ruta completa que muestra `pwd` en esa carpeta.
 
 ## Primera respuesta
 
 Comprueba el nombre del proyecto y pulsa **Empezar a chatear**. En el móvil, abre el proyecto en **Chats** y envía un mensaje normal.
 
-> ¿En qué equipo y carpeta del proyecto estás trabajando? No cambies archivos.
+> ¿En qué equipo y carpeta estás? Por favor, no cambies nada.
 
-Comprueba el equipo y la carpeta en la respuesta del mismo chat. La primera respuesta confirma la conexión con tmux. Si tarda, mira en **En vivo** si falta algún permiso. Aprueba solo acciones que entiendas.
+Compara el nombre de la respuesta con el de **Máquinas** y la ruta con la salida de `pwd` en la carpeta deseada. Si algo no coincide, revisa el destinatario y la carpeta antes de encargar trabajo.
+
+Si elegiste una ventana de tmux, la primera respuesta confirma la conexión. Si tarda, mira en **En vivo** si falta algún permiso. Aprueba solo acciones que entiendas.
 
 ## Si algo falla
 

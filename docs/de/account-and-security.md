@@ -2,6 +2,8 @@
 
 # Konto und Sicherheit
 
+Du meldest dich zum ersten Mal auf dem Handy an? Nutze dieselbe Nummer wie am Rechner.
+
 Deine numerische **Kapitän-ID** ist dein Anmeldename. Sie bleibt deinem Konto zugeordnet, auch wenn du deinen Spitznamen, dein Passwort oder deinen Browser wechselst. Kopple einen Rechner, den du kontrollierst, solange du dich noch anmelden kannst. Wenn du dein Passwort vergisst, brauchst du einen gekoppelten Rechner.
 
 ## Konto erstellen

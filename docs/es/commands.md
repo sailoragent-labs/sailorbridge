@@ -2,7 +2,7 @@
 
 # Comandos
 
-Escribe `/` para ver accesos activos como `/agent` y `/write-review`. Elige **Todos los comandos** o sigue escribiendo el nombre.
+¿Por qué sigue esperando una tarea? Pregunta en el chat del proyecto con `/job` seguido del número de tarea. Escribe `/` para ver accesos activos como `/agent` y `/write-review`. Elige **Todos los comandos** o sigue escribiendo el nombre.
 
 | Qué escribir | Qué ocurre |
 | --- | --- |

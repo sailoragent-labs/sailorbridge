@@ -4,6 +4,8 @@
 
 # Mesin
 
+Mau berangkat? Buka **Mesin** di ponsel dan pastikan komputer yang menjalankan asisten berstatus **Daring**.
+
 [Balasan pertama](AGENTS.md)
 
 Pastikan komputer tetap aktif dan terhubung ke jaringan, serta `sail` tetap berjalan.
@@ -14,7 +16,7 @@ Git · `git --version`
 
 1. Gunakan Mac atau komputer Linux yang Anda kendalikan dan sudah dipasangi Git. Saat [mendaftar](https://app.sailorbridge.com/register), pilih ID Kapten berupa angka yang tersedia gratis. Masuk juga di ponsel dengan ID yang sama sebelum pergi.
 2. Buka [halaman pemasangan](https://app.sailorbridge.com/hosts/pairing) di komputer. Salin perintah instalasi dan jalankan di terminal komputer itu. Masukkan delapan karakter yang muncul ke halaman tadi, lalu ketuk **Pasangkan**.
-3. Periksa nama dan sistem operasi. Baca pemberitahuannya. Asisten bisa mengubah berkas dengan izin pengguna yang menjalankan `sail`. Jika cocok dan Anda setuju, ketuk **Setujui mesin**. Tunggu klien terhubung dan periksa status **Online** di **Mesin**.
+3. Periksa nama dan sistem operasi. Baca pemberitahuannya. Asisten bisa mengubah berkas dengan izin pengguna yang menjalankan `sail`. Jika cocok dan Anda setuju, ketuk **Setujui mesin**. Tunggu klien terhubung dan periksa status **Daring** di **Mesin**.
 
 [Panduan isolasi](https://www.sailorbridge.com/isolation.html)
 

@@ -2,11 +2,31 @@
 
 # Chat
 
+¿Se han detenido las pruebas mientras vuelves a casa? Abre el proyecto en el móvil, comprueba el destinatario junto al campo de texto y pregunta qué falló primero.
+
 > ¿Qué prueba falló primero? Explica el error sin cambiar ningún archivo.
+
+En la primera conexión, pregunta «¿En qué equipo y carpeta estás? Por favor, no cambies nada». Compara la respuesta con el equipo y la carpeta que elegiste.
 
 Los mensajes normales llegan al **Líder**. Pulsa ese botón junto al campo de texto para elegir otra cuenta o ventana registrada. Puedes conversar sin asignar responsabilidades.
 
 Pulsa el título para cambiar de chat. Toca el nombre de una ventana para ver su terminal o usa **Pantalla completa**. Cambiar de vista mantiene el destinatario del chat.
+
+## Responder con el Teclado de IA
+
+Abre el **Teclado de IA** junto al campo de texto. Cada pulsación envía el mensaje al destinatario seleccionado. Comprueba primero el nombre. Estas son tres de las teclas predeterminadas.
+
+- **P** pide un resumen en lenguaje sencillo de los avances, lo que falta, los obstáculos y las decisiones pendientes.
+- **G** envía `go ahead` y puede autorizar el trabajo pendiente. Lee la propuesta y pulsa la tecla solo si estás de acuerdo.
+- **T** pide ejecutar las comprobaciones pertinentes que ya existen y separar las superadas, las fallidas y las no ejecutadas, sin modificar ni publicar nada.
+
+Para pedir una explicación breve, pulsa **Editar** → **Añadir tecla**. Escribe **S** en **Etiqueta** y «Explícame el error en dos frases» en **Mensaje**. Guarda la tecla. En el editor, pulsa una tecla para cambiarla o eliminarla, o arrástrala para moverla.
+
+El chat y las **Teclas del terminal** comparten las frases en este dispositivo. En el terminal, las frases y las teclas de control van directamente a la ventana visible. Comprueba qué se ejecuta en el panel activo antes de pulsar.
+
+La página de inicio simula las respuestas con instrucciones de ejemplo distintas de las predeterminadas. Pulsa **P**, elige **Corregir y probar** y espera a que terminen las pruebas. Pulsa **T**. En el ejemplo se superan las 20 pruebas de inicio de sesión y no se publica nada.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=es"><img src="../images/gh-check-es.png" alt="Respuesta simulada de Codex en Linux al pulsar T, 20 pruebas de inicio de sesión superadas, ninguna fallida ni omitida" width="316" /></a></p>
 
 ## En vivo
 
@@ -16,13 +36,7 @@ Con `@`, selecciona una ventana para escribir a su herramienta. Si eliges un equ
 
 **Detalles** → **Conectar una ventana** → **Registrar ventana**
 
-Si se cerró la ventana, vuelve a abrir una sesión de tmux con el mismo nombre en la carpeta del proyecto e inicia la herramienta. Prueba **En vivo** → **Reconectar**. Si hay varios paneles, verifica la ruta. El nombre por sí solo no recupera la conversación.
-
-## Respuestas rápidas
-
-**Yo** → **Respuestas rápidas**
-
-Guarda «¿Qué queda por hacer?» en este dispositivo. Toca la etiqueta para editar la tecla, arrástrala para moverla o pulsa × para borrarla. Las respuestas van al destinatario actual del chat o a la ventana de terminal visible.
+Si la sesión de tmux sigue abierta, elige la ventana original en **En vivo** → **Reconectar**. Si terminó, abre otra sesión con el mismo nombre en la carpeta del proyecto, inicia la herramienta y vuelve a conectarte. Si hay varias opciones, comprueba el panel activo y la ruta. Reutilizar el nombre no recupera el historial perdido de la herramienta.
 
 ## Tareas
 

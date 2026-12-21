@@ -2,6 +2,8 @@
 
 # Flux et événements planifiés
 
+Vous faites la même vérification chaque vendredi ? Cherchez d’abord un flux adapté dans le projet, puis programmez le message qui le lance.
+
 **Détails** → **Personnaliser le projet** → **Flux du projet**
 
 Un flux donne à votre projet une méthode réutilisable pour accomplir une tâche. Il a un nom que vous pouvez taper dans la discussion, ainsi que des étapes et des options enregistrées pour ce projet. Un événement planifié envoie un message à la discussion de projet à l’heure de votre choix. Le message peut poser une question au leader ou lancer un flux.

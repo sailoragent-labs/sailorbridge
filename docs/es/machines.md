@@ -4,6 +4,8 @@
 
 # Máquinas
 
+¿Ya te vas? Abre **Máquinas** en el móvil y comprueba que el equipo donde se ejecuta el asistente aparece **En línea**.
+
 [Primera respuesta](AGENTS.md)
 
 Mantén el equipo conectado, sin suspenderlo y con `sail` en ejecución.
