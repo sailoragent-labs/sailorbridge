@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — KI-Agenten vom Handy aus steuern
 
-Du bist schon auf dem Heimweg. Im Büro wartet dein KI-Assistent auf eine Antwort. Öffne das Projekt auf dem Handy, sieh nach, wer wartet, und frag, was passiert ist. Du kannst direkt antworten, ohne zwischen Laptops zu wechseln oder SSH zwischen ihnen einzurichten.
+**Mehr KI. Mehr Freiheit.**
 
-[Ohne Anmeldung ausprobieren](https://www.sailorbridge.com/?lang=de) · [Die erste Antwort vom eigenen Rechner bekommen](AGENTS.md)
+Claude Code arbeitet auf dem Mac, Codex unter Linux. Wer wartet auf dich? Im Projektchat auf deinem Handy verteilt die KI-Teamleitung Aufgaben, bündelt Rückmeldungen und fragt dich, wenn eine Entscheidung ansteht.
+
+[Ohne Anmeldung ausprobieren](https://www.sailorbridge.com/?lang=de#coding) · [Die erste Antwort vom eigenen Rechner bekommen](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-Tippe in der Simulation auf **P**. Codex meldet 19/20 bestandene Anmeldetests. Abgelaufene Links erlauben noch den Zugang. Wähle **Beheben und testen** und tippe danach auf **T**. Im Beispiel bestehen alle 20 Tests. Es wird nichts veröffentlicht.
+## Drei Demos für dein KI-Team
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=de"><img src="../images/gh-progress-de.png" alt="Simulierter Chat mit Codex auf Linux, 19/20 Anmeldetests bestanden, Fehler bei abgelaufenen Links zur Korrektur angeboten" width="316" /></a></p>
+- [**Programmierung**](https://www.sailorbridge.com/?lang=de#coding) Ein Anmeldetest schlägt fehl. Lass den Fehler vor der Veröffentlichung beheben und erneut testen. **P** → **Beheben und testen** → **T**
+- [**Filmproduktion**](https://www.sailorbridge.com/?lang=de#film) Der Trailer ist acht Sekunden zu lang. Das Team kürzt ihn, passt die Untertitel an und bereitet in der Vorschau von Codex Desktop einen YouTube-Entwurf vor.
+- [**Aktienanalyse**](https://www.sailorbridge.com/?lang=de#investing) Der Umsatz steigt, der Cashflow sinkt. Vergleiche die Ergebnisse und entscheide, ob du weiter beobachten oder eine Musterorder prüfen willst.
+
+Alle drei Beispiele sind Simulationen im Browser. Es wird kein Code ausgerollt, kein Video veröffentlicht und keine echte Order erteilt.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=de#coding"><img src="../images/gh-progress-de.png" alt="Simulierter Chat mit Codex auf Linux, 19/20 Anmeldetests bestanden, Fehler bei abgelaufenen Links zur Korrektur angeboten" width="316" /></a></p>
 
 ## Was braucht deine Aufmerksamkeit?
 

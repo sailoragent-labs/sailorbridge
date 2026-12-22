@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — スマホで複数の AI エージェントを管理
 
-帰りの電車に乗ったところで、会社のパソコンの AI が返事待ち。スマホでプロジェクトを開けば、どの AI が待っているか分かります。その場で事情を聞いて返信できます。パソコンを行き来したり、マシン間で SSH を設定したりする必要はありません。
+**もっと AI を。もっと自由に。**
 
-[ログインせずに試す](https://www.sailorbridge.com/?lang=ja) · [自分のパソコンから最初の返信を受け取る](AGENTS.md)
+Mac では Claude Code、Linux では Codex が作業中。どちらが返事を待っている？ スマホでプロジェクトのチャットを開くと、AI リーダーが作業を割り振り、進捗と判断が必要な点をまとめてくれます。
+
+[ログインせずに試す](https://www.sailorbridge.com/?lang=ja#coding) · [自分のパソコンから最初の返信を受け取る](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-シミュレーションで **P** をタップ。Codex によるとログインテストは 20 件中 19 件合格。期限切れのリンクでもログインできてしまいます。**修正して再テスト** を選び、終わったら **T** で確認。この例では全 20 件が合格し、リリースはしていません。
+## AI チームのデモを 3 つ試す
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=ja"><img src="../images/gh-progress-ja.png" alt="Linux の Codex がログインテスト 19/20 合格と報告し、期限切れリンクの修正と再テストを提案するデモ" width="316" /></a></p>
+- [**開発**](https://www.sailorbridge.com/?lang=ja#coding) ログインテストが 1 件失敗。リリース前に修正と再テストを依頼します。 **P** → **修正して再テスト** → **T**
+- [**映画制作**](https://www.sailorbridge.com/?lang=ja#film) 予告編が 8 秒オーバー。チームが尺を調整し、字幕を合わせて、Codex Desktop のプレビューで YouTube の下書きを用意します。
+- [**株式分析**](https://www.sailorbridge.com/?lang=ja#investing) 売上は増えたのに営業キャッシュフローは減少。分析を見て、様子を見るか模擬注文を確認するか決めます。
+
+すべてブラウザ内のシミュレーションです。コードのデプロイ、動画の公開、実際の発注は行いません。
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=ja#coding"><img src="../images/gh-progress-ja.png" alt="Linux の Codex がログインテスト 19/20 合格と報告し、期限切れリンクの修正と再テストを提案するデモ" width="316" /></a></p>
 
 ## 外出先で続きが気になったら
 

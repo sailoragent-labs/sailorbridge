@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — 用手机管理多台电脑上的 AI Agent
 
-人已经上了地铁，电脑里的 AI 还在等你回一句。打开手机上的项目聊天，看看谁在等你，问清出了什么事，直接回复。不用来回切换电脑，也不用在电脑之间配置 SSH。
+**更多 AI，更多自由。**
 
-[免登录，动手试试](https://www.sailorbridge.com/?lang=zh-CN) · [让自己的助手回第一条消息](AGENTS.md)
+Mac 上的 Claude Code 和 Linux 上的 Codex 都在忙，谁在等你回复？打开手机上的项目聊天就能看到。AI 小组长分派任务、汇总进度，把需要你拍板的事带回来。
+
+[免登录，动手试试](https://www.sailorbridge.com/?lang=zh-CN#coding) · [让自己的助手回第一条消息](AGENTS.md)
 
 [English](../../README.md) · [简体中文](README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-在模拟项目里点 **P**。Codex 说 20 项登录测试通过了 19 项，过期链接还能登录。选 **先修好再测**，等跑完点 **T**。这次演示里 20 项全过了，没上线。
+## 试试用手机带一支 AI 团队
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=zh-CN"><img src="../images/gh-progress-zh-CN.png" alt="模拟聊天中 Linux 上的 Codex 报告登录测试通过 19/20，可选择修复过期链接问题再测" width="316" /></a></p>
+- [**编程**](https://www.sailorbridge.com/?lang=zh-CN#coding) 登录测试有一项没过。让小组长安排修复和复测，先别发布。 **P** → **先修好再测** → **T**
+- [**电影制作**](https://www.sailorbridge.com/?lang=zh-CN#film) 预告片超了 8 秒。看小组长如何协调剪辑、重排字幕，再由 Codex Desktop 在浏览器里准备 YouTube 发布草稿。
+- [**股票研究**](https://www.sailorbridge.com/?lang=zh-CN#investing) 营收涨了，现金流却降了。对照两位 Agent 的分析，选择继续观察或查看模拟订单。
+
+三个场景均为浏览器模拟，不会部署代码、发布视频或真实下单。
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=zh-CN#coding"><img src="../images/gh-progress-zh-CN.png" alt="模拟聊天中 Linux 上的 Codex 报告登录测试通过 19/20，可选择修复过期链接问题再测" width="316" /></a></p>
 
 ## 在路上也能接着聊
 
