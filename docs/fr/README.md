@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — Pilotez vos agents IA depuis votre mobile
 
-Dans le métro, vous voyez sur votre téléphone quel assistant attend une réponse au bureau. Demandez « Quel test a échoué ? » et répondez sans changer d’ordinateur ni configurer SSH entre machines.
+**Plus d’IA. Plus de liberté.**
 
-[Essayer sans se connecter](https://www.sailorbridge.com/?lang=fr) · [Recevoir une première réponse de votre ordinateur](AGENTS.md)
+Claude Code travaille sur votre Mac et Codex sous Linux. Qui attend votre réponse ? Ouvrez la discussion du projet sur votre téléphone. Votre chef d’équipe IA répartit le travail, rassemble les résultats et vous laisse trancher.
+
+[Essayer sans se connecter](https://www.sailorbridge.com/?lang=fr#coding) · [Recevoir une première réponse de votre ordinateur](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-Dans la simulation, touchez **P**. Codex annonce 19/20 tests de connexion réussis. Les liens expirés fonctionnent encore. Choisissez **Corriger et retester**, puis **T**. Les 20 tests passent, sans mise en production.
+## Essayez trois démos avec une équipe IA
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=fr"><img src="../images/gh-progress-fr.png" alt="Simulation sur Linux où Codex signale 19/20 tests réussis et propose de corriger les liens expirés puis de relancer les tests" width="316" /></a></p>
+- [**Développement**](https://www.sailorbridge.com/?lang=fr#coding) Un test de connexion échoue. Demandez une correction et un nouveau test avant la mise en ligne. **P** → **Corriger et retester** → **T**
+- [**Cinéma**](https://www.sailorbridge.com/?lang=fr#film) La bande-annonce dépasse de huit secondes. L’équipe la raccourcit, synchronise les sous-titres et prépare un brouillon YouTube dans l’aperçu de Codex Desktop.
+- [**Analyse boursière**](https://www.sailorbridge.com/?lang=fr#investing) Les ventes progressent mais la trésorerie générée diminue. Comparez les résultats, puis choisissez de surveiller le titre ou d’examiner un ordre fictif.
+
+Ces simulations dans le navigateur ne déploient aucun code, ne publient aucune vidéo et ne passent aucun ordre réel.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=fr#coding"><img src="../images/gh-progress-fr.png" alt="Simulation sur Linux où Codex signale 19/20 tests réussis et propose de corriger les liens expirés puis de relancer les tests" width="316" /></a></p>
 
 ## Que faire depuis votre téléphone ?
 

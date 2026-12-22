@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — Gerencie agentes de IA pelo celular
 
-Você já saiu do escritório e seu assistente espera uma resposta. Veja no celular quem precisa de você, pergunte o que falhou e responda sem trocar de notebook nem configurar SSH entre máquinas.
+**Mais IA. Mais liberdade.**
 
-[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR) · [Receba a primeira resposta do seu computador](AGENTS.md)
+O Claude Code trabalha no Mac e o Codex no Linux. Quem espera sua resposta? Abra o chat do projeto no celular. O líder de IA distribui o trabalho, reúne as novidades e chama você para decidir.
+
+[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR#coding) · [Receba a primeira resposta do seu computador](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-Toque em **P** na simulação. O Codex relata que 19/20 testes de login passaram. Links vencidos ainda funcionam. Escolha **Corrigir e testar** e depois **T**. Os 20 testes passam, sem publicar nada.
+## Experimente três demonstrações com uma equipe de IA
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR"><img src="../images/gh-progress-pt-BR.png" alt="Simulação com o Codex no Linux, 19/20 testes de login aprovados e opção de corrigir a falha nos links vencidos e testar de novo" width="316" /></a></p>
+- [**Programação**](https://www.sailorbridge.com/?lang=pt-BR#coding) Um teste de login falhou. Peça à equipe para corrigir o problema e repetir os testes antes do lançamento. **P** → **Corrigir e testar** → **T**
+- [**Cinema**](https://www.sailorbridge.com/?lang=pt-BR#film) O trailer passou oito segundos do limite. A equipe corta o excesso, sincroniza as legendas e prepara um rascunho do YouTube na prévia do Codex Desktop.
+- [**Análise de ações**](https://www.sailorbridge.com/?lang=pt-BR#investing) As vendas subiram, mas o fluxo de caixa caiu. Compare os resultados e decida se quer acompanhar ou revisar uma ordem simulada.
+
+As três simulações rodam no navegador. Nenhum código é implantado, nenhum vídeo é publicado e nenhuma ordem real é enviada.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR#coding"><img src="../images/gh-progress-pt-BR.png" alt="Simulação com o Codex no Linux, 19/20 testes de login aprovados e opção de corrigir a falha nos links vencidos e testar de novo" width="316" /></a></p>
 
 ## O que dá para resolver pelo celular?
 

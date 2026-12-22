@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — Manage AI agents from your phone
 
-You’ve left the office. Your coding agent is waiting for an answer. From your phone, see who’s waiting, ask “What failed?” and reply without switching laptops or setting up SSH between them.
+**More AI. More freedom.**
 
-[Try the demo without signing in](https://www.sailorbridge.com/) · [Get your first real reply](AGENTS.md)
+Claude Code is working on your Mac. Codex is running on Linux. Which one needs you? Your AI team lead assigns work and flags what needs a decision. Check progress and reply from one chat on your phone.
+
+[Try the demo without signing in](https://www.sailorbridge.com/?lang=en#coding) · [Get your first real reply](AGENTS.md)
 
 [English](README.md) · [简体中文](docs/zh-CN/README.md) · [日本語](docs/ja/README.md) · [한국어](docs/ko/README.md) · [Deutsch](docs/de/README.md) · [Français](docs/fr/README.md) · [Español](docs/es/README.md) · [Português (BR)](docs/pt-BR/README.md) · [Bahasa Indonesia](docs/id/README.md) · [हिन्दी](docs/hi/README.md)
 
-In the simulation, tap **P**. Codex reports 19/20 login tests passing. Expired links still work. Choose **Fix and retest**, then **T**. All 20 pass in the demo. Nothing ships.
+## Try three AI team demos
 
-<p align="center"><a href="https://www.sailorbridge.com/"><img src="docs/images/gh-progress-en.png" alt="Simulated Codex report on Linux, 19/20 login tests passed, with an option to fix expired links and retest" width="316" /></a></p>
+- [**Coding**](https://www.sailorbridge.com/?lang=en#coding) A login test fails. Ask for a fix and a retest before release. **P** → **Fix and retest** → **T**
+- [**Filmmaking**](https://www.sailorbridge.com/?lang=en#film) The trailer is eight seconds too long. See the team trim it, sync subtitles and prepare a YouTube draft in the Codex Desktop preview.
+- [**Stock research**](https://www.sailorbridge.com/?lang=en#investing) Sales rose, but cash flow fell. Compare the findings and choose whether to keep watching or review a mock order.
+
+These browser simulations use sample data. They never deploy code, publish videos or place real trades.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=en#coding"><img src="docs/images/gh-progress-en.png" alt="Simulated Codex report on Linux, 19/20 login tests passed, with an option to fix expired links and retest" width="316" /></a></p>
 
 ## On the way home
 

@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — 휴대폰으로 여러 AI 에이전트 관리하기
 
-퇴근길에 지하철을 탔는데 사무실 컴퓨터의 AI가 답을 기다립니다. 휴대폰으로 프로젝트를 열어 어느 에이전트가 기다리는지 보고, 무슨 일인지 물어본 뒤 바로 답하세요. 노트북을 번갈아 쓰거나 컴퓨터 간에 SSH를 설정할 필요가 없습니다.
+**더 많은 AI, 더 큰 자유.**
 
-[로그인 없이 직접 해 보기](https://www.sailorbridge.com/?lang=ko) · [내 컴퓨터에서 첫 답장 받기](AGENTS.md)
+Mac에서는 Claude Code가, Linux에서는 Codex가 일하고 있어요. 누가 내 답을 기다릴까요? 휴대폰에서 프로젝트 채팅을 열어 보세요. AI 팀장이 일을 나누고 진행 상황과 결정할 사항을 정리해 줍니다.
+
+[로그인 없이 직접 해 보기](https://www.sailorbridge.com/?lang=ko#coding) · [내 컴퓨터에서 첫 답장 받기](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
-모의 프로젝트에서 **P**를 눌러 보세요. Codex가 로그인 테스트 20개 중 19개가 통과했지만 만료된 링크로도 로그인된다고 알려 줍니다. **수정 후 재테스트**를 선택하고 끝나면 **T**를 누르세요. 이 예시에서는 20개가 모두 통과하고 배포는 하지 않습니다.
+## AI 팀 데모 세 가지 체험하기
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=ko"><img src="../images/gh-progress-ko.png" alt="Linux의 Codex가 로그인 테스트 19/20 통과와 만료된 링크 문제를 보고하고 수정 후 재테스트를 제안하는 모의 채팅" width="316" /></a></p>
+- [**코딩**](https://www.sailorbridge.com/?lang=ko#coding) 로그인 테스트 하나가 실패했어요. 배포 전에 수정과 재검사를 요청하세요. **P** → **수정 후 재테스트** → **T**
+- [**영화 제작**](https://www.sailorbridge.com/?lang=ko#film) 예고편이 8초 길어요. 팀이 영상을 줄이고 자막을 맞춘 뒤 Codex Desktop 미리보기에서 YouTube 게시 초안을 준비합니다.
+- [**주식 분석**](https://www.sailorbridge.com/?lang=ko#investing) 매출은 늘었지만 현금 흐름은 줄었어요. 분석을 비교하고 더 지켜볼지 모의 주문을 검토할지 결정하세요.
+
+세 데모는 모두 브라우저에서 실행하는 시뮬레이션입니다. 실제 코드 배포, 영상 게시, 주식 주문은 없습니다.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=ko#coding"><img src="../images/gh-progress-ko.png" alt="Linux의 Codex가 로그인 테스트 19/20 통과와 만료된 링크 문제를 보고하고 수정 후 재테스트를 제안하는 모의 채팅" width="316" /></a></p>
 
 ## 퇴근길에도 이어서 할 수 있는 일
 

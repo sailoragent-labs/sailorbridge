@@ -1,14 +1,22 @@
-# SailorBridge
+# SailorBridge — Kelola agen AI dari ponsel Anda
 
-Anda sudah di perjalanan pulang. Asisten pemrograman di kantor masih menunggu jawaban. Buka proyek di ponsel, lihat siapa yang menunggu, lalu tanyakan apa yang terjadi. Anda bisa langsung membalas tanpa berganti laptop atau mengatur SSH antarkomputer.
+**Lebih banyak AI. Lebih bebas.**
 
-[Coba langsung tanpa masuk](https://www.sailorbridge.com/?lang=id) · [Dapatkan balasan pertama dari komputer Anda](AGENTS.md)
+Claude Code bekerja di Mac dan Codex di Linux. Siapa yang menunggu jawaban Anda? Buka obrolan proyek di ponsel. Pemimpin tim AI membagi tugas, merangkum kemajuan, dan meminta keputusan Anda saat diperlukan.
+
+[Coba langsung tanpa masuk](https://www.sailorbridge.com/?lang=id#coding) · [Dapatkan balasan pertama dari komputer Anda](AGENTS.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](README.md) · [हिन्दी](../hi/README.md)
 
-Ketuk **P** dalam simulasi. Codex melaporkan 19/20 pengujian login lulus. Tautan kedaluwarsa masih bisa dipakai untuk masuk. Pilih **Perbaiki dan uji**, lalu ketuk **T** setelah selesai. Dalam contoh ini, semua 20 pengujian lulus tanpa ada rilis.
+## Coba tiga demo tim AI
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=id"><img src="../images/gh-progress-id.png" alt="Simulasi Codex di Linux dengan 19/20 pengujian login lulus dan opsi memperbaiki masalah tautan kedaluwarsa lalu menguji ulang" width="316" /></a></p>
+- [**Pemrograman**](https://www.sailorbridge.com/?lang=id#coding) Satu uji masuk gagal. Minta tim memperbaikinya dan menguji ulang sebelum rilis. **P** → **Perbaiki dan uji** → **T**
+- [**Produksi film**](https://www.sailorbridge.com/?lang=id#film) Trailer terlalu panjang delapan detik. Tim memangkasnya, menyelaraskan subtitel, dan menyiapkan draf YouTube di pratinjau Codex Desktop.
+- [**Analisis saham**](https://www.sailorbridge.com/?lang=id#investing) Penjualan naik, tetapi arus kas turun. Bandingkan hasilnya dan pilih untuk terus memantau atau meninjau pesanan simulasi.
+
+Ketiganya simulasi di peramban. Tidak ada kode yang dirilis, video yang diunggah, atau transaksi sungguhan.
+
+<p align="center"><a href="https://www.sailorbridge.com/?lang=id#coding"><img src="../images/gh-progress-id.png" alt="Simulasi Codex di Linux dengan 19/20 pengujian login lulus dan opsi memperbaiki masalah tautan kedaluwarsa lalu menguji ulang" width="316" /></a></p>
 
 ## Apa yang bisa Anda lakukan lewat ponsel?
 
