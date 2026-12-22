@@ -14,7 +14,7 @@ Claude Code trabaja en tu Mac y Codex en Linux. ¿Quién espera tu respuesta? Ab
 - [**Cine**](https://www.sailorbridge.com/?lang=es#film) Al tráiler le sobran ocho segundos. El equipo lo recorta, sincroniza los subtítulos y prepara un borrador de YouTube en la vista previa de Codex Desktop.
 - [**Análisis bursátil**](https://www.sailorbridge.com/?lang=es#investing) Subieron las ventas, pero cayó el flujo de caja. Compara los resultados y decide si seguir observando o revisar una orden simulada.
 
-Son simulaciones en el navegador. No se despliega código, se publican vídeos ni se envían órdenes reales.
+Son simulaciones en el navegador. No se despliega código ni se publican vídeos ni se envían órdenes reales.
 
 <p align="center"><a href="https://www.sailorbridge.com/?lang=es#coding"><img src="../images/gh-progress-es.png" alt="Simulación de Codex en Linux con 19/20 pruebas superadas y la opción de corregir el fallo de los enlaces caducados y repetir las pruebas" width="316" /></a></p>
 
