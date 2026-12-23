@@ -1,10 +1,12 @@
-# SailorBridge — 휴대폰으로 여러 AI 에이전트 관리하기
+# SailorBridge — 휴대폰으로 AI 팀 이끌기
 
 **더 많은 AI, 더 큰 자유.**
 
-Mac에서는 Claude Code가, Linux에서는 Codex가 일하고 있어요. 누가 내 답을 기다릴까요? 휴대폰에서 프로젝트 채팅을 열어 보세요. AI 팀장이 일을 나누고 진행 상황과 결정할 사항을 정리해 줍니다.
+Codex가 코드를 고치고 Claude Code가 문제를 발견했습니다. 그때마다 검토 의견을 직접 복사해서 전달하시나요?
 
-[로그인 없이 직접 해 보기](https://www.sailorbridge.com/?lang=ko#coding) · [내 컴퓨터에서 첫 답장 받기](AGENTS.md)
+**AI 에이전트에게 팀 관리를 맡기세요.** AI 팀장이 작업을 배정하고 다른 에이전트에게 검토를 요청합니다. 휴대폰으로 진행 상황을 보고 필요한 결정을 내리세요.
+
+[로그인 없이 직접 해 보기](https://www.sailorbridge.com/?lang=ko#coding) · [내 컴퓨터에서 첫 답장 받기](AGENTS.md) · [무료 템플릿(영어)](../../playbooks/README.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

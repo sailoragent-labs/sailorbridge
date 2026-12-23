@@ -1,10 +1,12 @@
-# SailorBridge — スマホで複数の AI エージェントを管理
+# SailorBridge — スマホで AI チームを指揮する
 
 **もっと AI を。もっと自由に。**
 
-Mac では Claude Code、Linux では Codex が作業中。どちらが返事を待っている？ スマホでプロジェクトのチャットを開くと、AI リーダーが作業を割り振り、進捗と判断が必要な点をまとめてくれます。
+Codex が修正し、Claude Code が不具合を発見。そのたびに指摘をコピペしていませんか？
 
-[ログインせずに試す](https://www.sailorbridge.com/?lang=ja#coding) · [自分のパソコンから最初の返信を受け取る](AGENTS.md)
+**AI エージェントにチームを任せる。** AI リーダーが作業を割り振り、別のエージェントにレビューを依頼します。進捗の確認も判断もスマホから。
+
+[ログインせずに試す](https://www.sailorbridge.com/?lang=ja#coding) · [自分のパソコンから最初の返信を受け取る](AGENTS.md) · [無料のテンプレート（英語）](../../playbooks/README.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

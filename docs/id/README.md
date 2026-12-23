@@ -1,10 +1,12 @@
-# SailorBridge — Kelola agen AI dari ponsel Anda
+# SailorBridge — Kelola tim AI dari ponsel
 
 **Lebih banyak AI. Lebih bebas.**
 
-Claude Code bekerja di Mac dan Codex di Linux. Siapa yang menunggu jawaban Anda? Buka obrolan proyek di ponsel. Pemimpin tim AI membagi tugas, merangkum kemajuan, dan meminta keputusan Anda saat diperlukan.
+Codex membuat perbaikan. Claude Code menemukan bug. Kenapa Anda yang harus menyalin masukan dari satu obrolan ke obrolan lain?
 
-[Coba langsung tanpa masuk](https://www.sailorbridge.com/?lang=id#coding) · [Dapatkan balasan pertama dari komputer Anda](AGENTS.md)
+**Biarkan satu agen AI mengoordinasikan agen lainnya.** Pemimpin tim membagi tugas dan meminta tinjauan independen. Anda memantau progres dan mengambil keputusan dari ponsel.
+
+[Coba langsung tanpa masuk](https://www.sailorbridge.com/?lang=id#coding) · [Dapatkan balasan pertama dari komputer Anda](AGENTS.md) · [Templat gratis (bahasa Inggris)](../../playbooks/README.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](README.md) · [हिन्दी](../hi/README.md)
 

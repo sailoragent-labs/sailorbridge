@@ -1,10 +1,12 @@
-# SailorBridge — KI-Agenten vom Handy aus steuern
+# SailorBridge — Dein KI-Team vom Handy aus leiten
 
 **Mehr KI. Mehr Freiheit.**
 
-Claude Code arbeitet auf dem Mac, Codex unter Linux. Wer wartet auf dich? Im Projektchat auf deinem Handy verteilt die KI-Teamleitung Aufgaben, bündelt Rückmeldungen und fragt dich, wenn eine Entscheidung ansteht.
+Codex liefert eine Änderung. Claude Code findet einen Fehler. Warum kopierst du die Hinweise von einem Chat in den anderen?
 
-[Ohne Anmeldung ausprobieren](https://www.sailorbridge.com/?lang=de#coding) · [Die erste Antwort vom eigenen Rechner bekommen](AGENTS.md)
+**Lass einen KI-Agenten die anderen koordinieren.** Er verteilt die Arbeit und organisiert eine unabhängige Prüfung. Am Handy verfolgst du den Fortschritt und triffst Entscheidungen.
+
+[Ohne Anmeldung ausprobieren](https://www.sailorbridge.com/?lang=de#coding) · [Die erste Antwort vom eigenen Rechner bekommen](AGENTS.md) · [Kostenlose Vorlagen (Englisch)](../../playbooks/README.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

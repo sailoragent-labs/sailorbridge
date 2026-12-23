@@ -1,12 +1,24 @@
-# SailorBridge — Manage AI agents from your phone
+# SailorBridge — Run your AI team from your phone
+
+[English](README.md) · [简体中文](docs/zh-CN/README.md) · [日本語](docs/ja/README.md) · [한국어](docs/ko/README.md) · [Deutsch](docs/de/README.md) · [Français](docs/fr/README.md) · [Español](docs/es/README.md) · [Português (BR)](docs/pt-BR/README.md) · [Bahasa Indonesia](docs/id/README.md) · [हिन्दी](docs/hi/README.md)
 
 **More AI. More freedom.**
 
-Claude Code is working on your Mac. Codex is running on Linux. Which one needs you? Your AI team lead assigns work and flags what needs a decision. Check progress and reply from one chat on your phone.
+Codex writes a fix. Claude Code finds a bug. Why are you the one copying comments between them?
 
-[Try the demo without signing in](https://www.sailorbridge.com/?lang=en#coding) · [Get your first real reply](AGENTS.md)
+**Let one AI agent manage the others.** Give your team lead the goal. It can assign the fix, coordinate an independent review and bring a decision back to your phone.
 
-[English](README.md) · [简体中文](docs/zh-CN/README.md) · [日本語](docs/ja/README.md) · [한국어](docs/ko/README.md) · [Deutsch](docs/de/README.md) · [Français](docs/fr/README.md) · [Español](docs/es/README.md) · [Português (BR)](docs/pt-BR/README.md) · [Bahasa Indonesia](docs/id/README.md) · [हिन्दी](docs/hi/README.md)
+[Try the demo without signing in](https://www.sailorbridge.com/?lang=en#coding) · [Get your first real reply](AGENTS.md) · [Free AI team playbooks](playbooks/README.md)
+
+## Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket
+
+Start with one agent. Reconnect to an existing CLI in tmux, or give new work to a signed-in headless account. On a paired Mac, connect Codex Desktop so the Leader can reach the project conversation you choose.
+
+Try asking your team lead this.
+
+> Give me a brief update in plain English. What’s done? What problems did you find? Based on where we are, give me numbered options for what to do next. Recommend one and tell me why. Wait for my choice.
+
+[Try the P key in the phone demo](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=ai_team#coding)
 
 ## Try three AI team demos
 

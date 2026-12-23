@@ -1,10 +1,12 @@
-# SailorBridge — Controla tus agentes de IA desde el móvil
+# SailorBridge — Dirige tu equipo de IA desde el móvil
 
 **Más IA. Más libertad.**
 
-Claude Code trabaja en tu Mac y Codex en Linux. ¿Quién espera tu respuesta? Abre el chat del proyecto en el móvil. El líder de IA reparte las tareas, reúne los avances y te consulta cuando hay que decidir.
+Codex prepara una corrección. Claude Code detecta un fallo. ¿Por qué te toca copiar los comentarios de un chat a otro?
 
-[Pruébalo sin iniciar sesión](https://www.sailorbridge.com/?lang=es#coding) · [Recibe la primera respuesta de tu equipo](AGENTS.md)
+**Deja que un agente de IA coordine a los demás.** El líder reparte el trabajo y pide una revisión independiente. Tú sigues el progreso y tomas las decisiones desde el móvil.
+
+[Pruébalo sin iniciar sesión](https://www.sailorbridge.com/?lang=es#coding) · [Recibe la primera respuesta de tu equipo](AGENTS.md) · [Plantillas gratis (en inglés)](../../playbooks/README.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

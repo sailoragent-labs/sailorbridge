@@ -1,10 +1,12 @@
-# SailorBridge — फ़ोन से अपने AI एजेंट संभालें
+# SailorBridge — फ़ोन से अपनी AI टीम संभालें
 
 **ज़्यादा AI। ज़्यादा आज़ादी।**
 
-Claude Code आपके Mac पर है और Codex Linux पर। किसे आपके जवाब का इंतज़ार है? फ़ोन पर प्रोजेक्ट चैट खोलें। AI टीम लीड काम बाँटता है, प्रगति बताता है और जहाँ ज़रूरत हो वहाँ आपसे फ़ैसला लेता है।
+Codex ने कोड ठीक किया। Claude Code को एक और गड़बड़ी मिली। अब एक चैट से दूसरी में सुझाव कॉपी करने का काम आपके हिस्से क्यों आए?
 
-[बिना लॉगिन किए आज़माएँ](https://www.sailorbridge.com/?lang=hi#coding) · [अपने कंप्यूटर से पहला जवाब पाएँ](AGENTS.md)
+**एक AI एजेंट को बाकी एजेंटों की ज़िम्मेदारी दें।** टीम लीड काम बाँटता है और किसी दूसरे एजेंट से उसकी जाँच करवाता है। आप फ़ोन से प्रगति देखें और ज़रूरी फ़ैसले लें।
+
+[बिना लॉगिन किए आज़माएँ](https://www.sailorbridge.com/?lang=hi#coding) · [अपने कंप्यूटर से पहला जवाब पाएँ](AGENTS.md) · [मुफ़्त टेम्पलेट (अंग्रेज़ी में)](../../playbooks/README.md)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](README.md)
 

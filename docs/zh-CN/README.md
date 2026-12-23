@@ -1,12 +1,24 @@
-# SailorBridge — 用手机管理多台电脑上的 AI Agent
+# SailorBridge — 一部手机掌控整个 AI 团队
+
+[English](../../README.md) · [简体中文](README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
 **更多 AI，更多自由。**
 
-Mac 上的 Claude Code 和 Linux 上的 Codex 都在忙，谁在等你回复？打开手机上的项目聊天就能看到。AI 小组长分派任务、汇总进度，把需要你拍板的事带回来。
+Codex 写好了，Claude Code 审出了问题。怎么来回复制粘贴的人又是你？
 
-[免登录，动手试试](https://www.sailorbridge.com/?lang=zh-CN#coding) · [让自己的助手回第一条消息](AGENTS.md)
+**用 Agent 管理 Agent。** 把目标交给 AI 小组长，让它分派任务、协调写审。你用手机看进度，需要拍板时再出手。
 
-[English](../../README.md) · [简体中文](README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
+[免登录，动手试试](https://www.sailorbridge.com/?lang=zh-CN#coding) · [让自己的助手回第一条消息](AGENTS.md) · [免费 AI 协作模板](../../playbooks/zh-CN/README.md)
+
+## 把 Claude Code、Codex、Antigravity CLI、GitHub Copilot CLI、OpenCode 和 Codex Desktop 统统装进口袋
+
+先从一个 Agent 开始。已经在 tmux 里工作的 CLI，可以连回原来的窗口。想派一件新活，就选已登录的无头账号。在 Mac 上接入 Codex Desktop 后，小组长可以联系你选中的项目对话。
+
+试试问小组长这句话。
+
+> 请用大白话简短汇报进度和发现的问题。根据目前的情况，把接下来的做法列成带编号的选项，推荐其中一个，告诉我为什么。等我选择。
+
+[把这句话存成 P 键，看看手机上的效果](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=ai_team#coding)
 
 ## 试试用手机带一支 AI 团队
 
