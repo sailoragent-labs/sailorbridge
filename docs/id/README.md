@@ -6,7 +6,7 @@ Codex membuat perbaikan. Claude Code menemukan bug. Kenapa Anda yang harus menya
 
 **Biarkan satu agen AI mengoordinasikan agen lainnya.** Pemimpin tim membagi tugas dan meminta tinjauan independen. Anda memantau progres dan mengambil keputusan dari ponsel.
 
-[Coba langsung tanpa masuk](https://www.sailorbridge.com/?lang=id#coding) · [Dapatkan balasan pertama dari komputer Anda](AGENTS.md) · [Templat gratis (bahasa Inggris)](../../playbooks/README.md)
+[Coba langsung tanpa masuk](https://www.sailorbridge.com/?lang=id#coding) · [Dapatkan balasan pertama dari komputer Anda](AGENTS.md) · [Templat gratis (bahasa Inggris)](../../playbooks/README.md) · [Panduan praktis (bahasa Inggris)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](README.md) · [हिन्दी](../hi/README.md)
 

@@ -6,7 +6,7 @@ Codex ने कोड ठीक किया। Claude Code को एक औ�
 
 **एक AI एजेंट को बाकी एजेंटों की ज़िम्मेदारी दें।** टीम लीड काम बाँटता है और किसी दूसरे एजेंट से उसकी जाँच करवाता है। आप फ़ोन से प्रगति देखें और ज़रूरी फ़ैसले लें।
 
-[बिना लॉगिन किए आज़माएँ](https://www.sailorbridge.com/?lang=hi#coding) · [अपने कंप्यूटर से पहला जवाब पाएँ](AGENTS.md) · [मुफ़्त टेम्पलेट (अंग्रेज़ी में)](../../playbooks/README.md)
+[बिना लॉगिन किए आज़माएँ](https://www.sailorbridge.com/?lang=hi#coding) · [अपने कंप्यूटर से पहला जवाब पाएँ](AGENTS.md) · [मुफ़्त टेम्पलेट (अंग्रेज़ी में)](../../playbooks/README.md) · [व्यावहारिक गाइड (अंग्रेज़ी में)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](README.md)
 

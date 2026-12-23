@@ -6,7 +6,7 @@ Codex가 코드를 고치고 Claude Code가 문제를 발견했습니다. 그때
 
 **AI 에이전트에게 팀 관리를 맡기세요.** AI 팀장이 작업을 배정하고 다른 에이전트에게 검토를 요청합니다. 휴대폰으로 진행 상황을 보고 필요한 결정을 내리세요.
 
-[로그인 없이 직접 해 보기](https://www.sailorbridge.com/?lang=ko#coding) · [내 컴퓨터에서 첫 답장 받기](AGENTS.md) · [무료 템플릿(영어)](../../playbooks/README.md)
+[로그인 없이 직접 해 보기](https://www.sailorbridge.com/?lang=ko#coding) · [내 컴퓨터에서 첫 답장 받기](AGENTS.md) · [무료 템플릿(영어)](../../playbooks/README.md) · [실전 가이드(영어)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

@@ -6,7 +6,7 @@ Codex propose un correctif. Claude Code repère un bug. Pourquoi est-ce à vous 
 
 **Confiez la coordination à un agent IA.** Il répartit le travail et demande une relecture indépendante. Suivez les avancées et tranchez depuis votre téléphone.
 
-[Essayer sans se connecter](https://www.sailorbridge.com/?lang=fr#coding) · [Recevoir une première réponse de votre ordinateur](AGENTS.md) · [Modèles gratuits (en anglais)](../../playbooks/README.md)
+[Essayer sans se connecter](https://www.sailorbridge.com/?lang=fr#coding) · [Recevoir une première réponse de votre ordinateur](AGENTS.md) · [Modèles gratuits (en anglais)](../../playbooks/README.md) · [Guides pratiques (en anglais)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

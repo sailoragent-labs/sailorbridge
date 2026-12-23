@@ -6,7 +6,7 @@ O Codex faz uma correção. O Claude Code encontra um erro. Por que sobra para v
 
 **Deixe um agente de IA coordenar os outros.** O líder distribui o trabalho e pede uma revisão independente. Você acompanha o progresso e toma decisões pelo celular.
 
-[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR#coding) · [Receba a primeira resposta do seu computador](AGENTS.md) · [Modelos gratuitos (em inglês)](../../playbooks/README.md)
+[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR#coding) · [Receba a primeira resposta do seu computador](AGENTS.md) · [Modelos gratuitos (em inglês)](../../playbooks/README.md) · [Guias práticos (em inglês)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 

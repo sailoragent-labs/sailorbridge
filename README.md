@@ -8,9 +8,9 @@ Codex writes a fix. Claude Code finds a bug. Why are you the one copying comment
 
 **Let one AI agent manage the others.** Give your team lead the goal. It can assign the fix, coordinate an independent review and bring a decision back to your phone.
 
-[Try the demo without signing in](https://www.sailorbridge.com/?lang=en#coding) · [Get your first real reply](AGENTS.md) · [Free AI team playbooks](playbooks/README.md)
+[Try the demo without signing in](https://www.sailorbridge.com/?lang=en#coding) · [Get your first real reply](AGENTS.md) · [Free AI team playbooks](playbooks/README.md) · [Read the AI team guides](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
-## Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket
+## [Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket](https://www.sailorbridge.com/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 Start with one agent. Reconnect to an existing CLI in tmux, or give new work to a signed-in headless account. On a paired Mac, connect Codex Desktop so the Leader can reach the project conversation you choose.
 
@@ -19,6 +19,11 @@ Try asking your team lead this.
 > Give me a brief update in plain English. What’s done? What problems did you find? Based on where we are, give me numbered options for what to do next. Recommend one and tell me why. Wait for my choice.
 
 [Try the P key in the phone demo](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=ai_team#coding)
+
+**Start here**
+
+- [The AI keyboard of the future might only need one key](https://www.sailorbridge.com/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+- [Can a weaker AI agent beat a stronger model by trying again?](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 ## Try three AI team demos
 

@@ -6,7 +6,7 @@ Codex が修正し、Claude Code が不具合を発見。そのたびに指摘�
 
 **AI エージェントにチームを任せる。** AI リーダーが作業を割り振り、別のエージェントにレビューを依頼します。進捗の確認も判断もスマホから。
 
-[ログインせずに試す](https://www.sailorbridge.com/?lang=ja#coding) · [自分のパソコンから最初の返信を受け取る](AGENTS.md) · [無料のテンプレート（英語）](../../playbooks/README.md)
+[ログインせずに試す](https://www.sailorbridge.com/?lang=ja#coding) · [自分のパソコンから最初の返信を受け取る](AGENTS.md) · [無料のテンプレート（英語）](../../playbooks/README.md) · [活用ガイド（英語）](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](../pt-BR/README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
