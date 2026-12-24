@@ -26,7 +26,7 @@ Chat and **Terminal keys** share phrases on this device. In the terminal, phrase
 
 The homepage uses simulated replies and example prompts that differ from the defaults. Tap **P**, choose **Fix and retest** and wait for the rerun. Tap **T** to see all 20 login tests pass in this example. Nothing was released.
 
-<p align="center"><a href="https://www.sailorbridge.com/"><img src="images/gh-check-en.png" alt="Simulated Codex reply on Linux after T, 20 login tests passed, none failed or skipped" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?utm_source=github&utm_campaign=phone-control-guide"><img src="images/gh-check-en.png" alt="Simulated Codex reply on Linux after T, 20 login tests passed, none failed or skipped" width="316" /></a></p>
 
 ## Live terminal
 

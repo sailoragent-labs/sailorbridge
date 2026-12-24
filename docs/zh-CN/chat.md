@@ -26,7 +26,7 @@
 
 首页是模拟对话，示例提示词和默认按键的内容有区别。点 **P**，选 **先修好再测**，等重测结束再点 **T**。这次演示里 20 项登录测试全部通过，没有上线。
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=zh-CN"><img src="../images/gh-check-zh-CN.png" alt="模拟对话中点 T 后 Linux 上的 Codex 报告 20 项登录测试全部通过，没有失败或跳过" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-zh-CN.png" alt="模拟对话中点 T 后 Linux 上的 Codex 报告 20 项登录测试全部通过，没有失败或跳过" width="316" /></a></p>
 
 ## 实时终端
 

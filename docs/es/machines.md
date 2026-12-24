@@ -14,7 +14,7 @@ Mantén el equipo conectado, sin suspenderlo y con `sail` en ejecución.
 
 Git · `git --version`
 
-1. Usa un Mac o equipo Linux que controles y que tenga Git. Al [registrarte](https://app.sailorbridge.com/register), elige un ID de capitán numérico gratuito y disponible. Antes de salir, inicia sesión también en el móvil con ese ID.
+1. Usa un Mac o equipo Linux que controles y que tenga Git. Al [registrarte](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=multi-machine-guide), elige un ID de capitán numérico gratuito y disponible. Antes de salir, inicia sesión también en el móvil con ese ID.
 2. Abre la [página de vinculación](https://app.sailorbridge.com/hosts/pairing) en el ordenador. Copia el comando de instalación y ejecútalo en su terminal. Introduce en la página los ocho caracteres que aparecen y pulsa **Vincular**.
 3. Comprueba el nombre y el sistema. Lee el aviso. Los asistentes pueden modificar archivos con los permisos del usuario que ejecuta `sail`. Si todo coincide y estás de acuerdo, pulsa **Aprobar máquina**. Espera a que se conecte el cliente y comprueba el estado **En línea** en **Máquinas**.
 

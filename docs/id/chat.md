@@ -26,7 +26,7 @@ Obrolan dan **Tombol terminal** memakai teks yang sama di perangkat ini. Di term
 
 Halaman beranda menyimulasikan balasan dengan contoh instruksi yang berbeda dari bawaan. Ketuk **P**, pilih **Perbaiki dan uji**, lalu ketuk **T** setelah pengujian selesai. Dalam contoh ini, semua 20 pengujian login lulus dan tidak ada rilis.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=id"><img src="../images/gh-check-id.png" alt="Balasan simulasi Codex di Linux setelah mengetuk T, 20 pengujian login lulus, tidak ada yang gagal atau dilewati" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=id&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-id.png" alt="Balasan simulasi Codex di Linux setelah mengetuk T, 20 pengujian login lulus, tidak ada yang gagal atau dilewati" width="316" /></a></p>
 
 ## Langsung
 

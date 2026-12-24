@@ -14,7 +14,7 @@
 
 Git · `git --version`
 
-1. 직접 관리하는 Mac이나 Linux 컴퓨터에 Git을 설치하세요. [가입할 때](https://app.sailorbridge.com/register) 사용 가능한 무료 숫자 선장 ID를 고르세요. 나가기 전에 휴대폰에서도 같은 ID로 로그인하세요.
+1. 직접 관리하는 Mac이나 Linux 컴퓨터에 Git을 설치하세요. [가입할 때](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=multi-machine-guide) 사용 가능한 무료 숫자 선장 ID를 고르세요. 나가기 전에 휴대폰에서도 같은 ID로 로그인하세요.
 2. 컴퓨터에서 [페어링 페이지](https://app.sailorbridge.com/hosts/pairing)를 열고 설치 명령을 복사해 터미널에서 실행하세요. 표시된 8자 코드를 페이지에 입력하고 **페어링**을 누르세요.
 3. 이름과 운영 체제, 안내문을 확인하세요. 도우미는 `sail` 실행 사용자의 권한으로 파일을 변경할 수 있습니다. 동의하면 **머신 승인**을 누르세요. 클라이언트가 연결되면 **머신**에서 **온라인** 상태를 확인하세요.
 

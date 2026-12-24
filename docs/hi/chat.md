@@ -26,7 +26,7 @@
 
 होमपेज के सिमुलेशन में दिए गए निर्देश उदाहरण हैं और डिफ़ॉल्ट से अलग हैं। **P** दबाकर **सुधारकर फिर जाँचें** चुनें। जाँच पूरी होने पर **T** दबाएँ। इस उदाहरण में सभी 20 लॉगिन टेस्ट पास हुए और कुछ भी रिलीज़ नहीं हुआ।
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=hi"><img src="../images/gh-check-hi.png" alt="T दबाने पर सिमुलेशन में Linux के Codex का जवाब दिखाता है कि 20 लॉगिन टेस्ट पास हुए, कोई फ़ेल नहीं हुआ और कोई छूटा नहीं" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=hi&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-hi.png" alt="T दबाने पर सिमुलेशन में Linux के Codex का जवाब दिखाता है कि 20 लॉगिन टेस्ट पास हुए, कोई फ़ेल नहीं हुआ और कोई छूटा नहीं" width="316" /></a></p>
 
 ## लाइव टर्मिनल
 

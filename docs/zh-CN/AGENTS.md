@@ -8,7 +8,7 @@
 
 ## 连接机器
 
-1. 准备一台自己能管理、装有 Git 的 Mac 或 Linux 电脑。[注册](https://app.sailorbridge.com/register)时选一个可用的免费数字船长号。出门前，先在手机上用同一个号登录 SailorBridge。
+1. 准备一台自己能管理、装有 Git 的 Mac 或 Linux 电脑。[注册](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=phone-control-guide)时选一个可用的免费数字船长号。出门前，先在手机上用同一个号登录 SailorBridge。
 2. 在电脑上打开[配对页](https://app.sailorbridge.com/hosts/pairing)，复制安装命令到这台电脑的终端运行。把显示的 8 位配对码填回网页，点 **配对**。
 3. 核对电脑名称和系统，读完权限提示。助手能以运行 `sail` 的用户身份改动文件。确认无误并同意后，点 **批准机器**。等客户端连上，在 **机器** 里确认它已 **在线**。
 

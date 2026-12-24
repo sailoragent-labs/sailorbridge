@@ -4,7 +4,7 @@
 
 About to paste review feedback into another window? Try the first prompt. Each block works on its own in a chat you already use. Delegation needs a tool that can reach other agents. Working solo? Start with the P key or the test exercise.
 
-[Try P on a phone](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=playbooks#coding) · [Watch the 28-second demos](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=playbooks#videos) · [Set up Write & Review](../docs/roles-and-rules.md)
+[Try P on a phone](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-guide#coding) · [Watch the 28-second demos](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=multi-agent-guide#videos) · [Set up Write & Review](../docs/roles-and-rules.md)
 
 ## Let one agent manage the others
 
@@ -56,7 +56,7 @@ covering the original problem, the evidence and any open question. Name the
 source of each result. If you can’t reach someone, say so.
 ```
 
-[Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket](https://www.sailorbridge.com/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket](https://www.sailorbridge.com/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide)
 
 ### P · Progress and options
 
@@ -66,7 +66,7 @@ find? Based on where we are, give me numbered options for what to do next.
 Recommend one and tell me why. Wait for my choice.
 ```
 
-[The AI keyboard of the future might only need one key](https://www.sailorbridge.com/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[The AI keyboard of the future might only need one key](https://www.sailorbridge.com/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-guide)
 
 ### Find the blocker
 
@@ -76,7 +76,7 @@ its owner, latest evidence and next step. Put decisions that need me first.
 Mark any status you can’t verify as unknown.
 ```
 
-[How to monitor multiple AI agents from your phone](https://www.sailorbridge.com/guides/monitor-ai-agents.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to monitor multiple AI agents from your phone](https://www.sailorbridge.com/guides/monitor-ai-agents.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-guide)
 
 ### Check the active session
 
@@ -86,7 +86,7 @@ completed step, and are you waiting for input? Report only what you can
 verify. Don’t change anything.
 ```
 
-[How to use tmux from your phone with a coding agent](https://www.sailorbridge.com/guides/tmux-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to use tmux from your phone with a coding agent](https://www.sailorbridge.com/guides/tmux-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide)
 
 ### Hand off a change
 
@@ -97,7 +97,7 @@ need to make. Give me numbered options and recommend one. Don’t merge or
 deploy.
 ```
 
-[How to use Claude Code and Codex together](https://www.sailorbridge.com/guides/claude-code-and-codex.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to use Claude Code and Codex together](https://www.sailorbridge.com/guides/claude-code-and-codex.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-guide)
 
 ### Challenge the fix
 
@@ -108,7 +108,7 @@ and actual results, the revision tested, and any checks you skipped. Leave
 the code unchanged.
 ```
 
-[How to have Claude Code review a Codex change](https://www.sailorbridge.com/guides/codex-code-review-with-claude.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to have Claude Code review a Codex change](https://www.sailorbridge.com/guides/codex-code-review-with-claude.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-guide)
 
 ### Catch the missed case
 
@@ -119,7 +119,7 @@ skipped checks and any remaining disagreement. Stop if the rule itself is
 unclear. Don’t merge.
 ```
 
-[Can a weaker AI agent beat a stronger model by trying again?](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[Can a weaker AI agent beat a stronger model by trying again?](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-guide)
 
 ### Compare two machines
 
@@ -129,7 +129,7 @@ changes, runtime version and exact test command. Flag the first difference
 that could explain the result. Don’t pull, install or edit anything.
 ```
 
-[How to run AI agents across a Mac and a Linux server](https://www.sailorbridge.com/guides/multiple-computers.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to run AI agents across a Mac and a Linux server](https://www.sailorbridge.com/guides/multiple-computers.html?utm_source=github&utm_medium=referral&utm_campaign=multi-machine-guide)
 
 ### Plan around your quota
 
@@ -139,7 +139,7 @@ now and which should wait. Leave room for my interactive session. Flag
 missing data. Don’t change accounts or start jobs.
 ```
 
-[How to check Claude and Codex usage limits before assigning work](https://www.sailorbridge.com/guides/claude-codex-usage-limits.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to check Claude and Codex usage limits before assigning work](https://www.sailorbridge.com/guides/claude-codex-usage-limits.html?utm_source=github&utm_medium=referral&utm_campaign=quota-guide)
 
 ### Ask Desktop to verify a preview
 
@@ -149,7 +149,7 @@ it has browser access. Report the page title, the button text and what you
 couldn’t verify. Don’t submit forms or publish anything.
 ```
 
-[How to connect Codex Desktop on your Mac to your phone](https://www.sailorbridge.com/guides/codex-desktop-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to connect Codex Desktop on your Mac to your phone](https://www.sailorbridge.com/guides/codex-desktop-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=codex-desktop-guide)
 
 ### Get a short update
 
@@ -159,7 +159,7 @@ checked. Keep it short. If you need a decision, give me numbered options,
 recommend one, and explain why in one sentence.
 ```
 
-[How to control Claude Code from your phone](https://www.sailorbridge.com/guides/claude-code-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[How to control Claude Code from your phone](https://www.sailorbridge.com/guides/claude-code-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide)
 
 ## End-of-shift handoff
 
@@ -171,4 +171,4 @@ Outstanding work and actions outside the approved scope
 First safe step for the next person
 ```
 
-[Start with one computer](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=playbooks#how)
+[Start with one computer](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide#how)

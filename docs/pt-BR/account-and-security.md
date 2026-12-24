@@ -8,8 +8,8 @@ Seu **ID do capitão** numérico é o nome que você usa para entrar. Ele perman
 
 ## Crie sua conta
 
-1. Abra o [aplicativo](https://app.sailorbridge.com) e selecione **Cadastrar**. Digite o número que você quer, de 3 a 11 dígitos. Se aparecer **Já reivindicado**, altere o número e consulte outro.
-2. Confira o que a página mostra para esse número. IDs comuns de 6–8 dígitos e todos os IDs de 9–11 dígitos são grátis. IDs mais curtos e padrões especiais de até 8 dígitos têm uma cobrança única. Se o número for pago, salve o **Link de resgate** na página de pagamento para poder concluir o cadastro em outro dispositivo. [Preços](https://www.sailorbridge.com/#pricing)
+1. Abra o [aplicativo](https://app.sailorbridge.com?utm_source=github&utm_campaign=multi-agent-guide) e selecione **Cadastrar**. Digite o número que você quer, de 3 a 11 dígitos. Se aparecer **Já reivindicado**, altere o número e consulte outro.
+2. Confira o que a página mostra para esse número. IDs comuns de 6–8 dígitos e todos os IDs de 9–11 dígitos são grátis. IDs mais curtos e padrões especiais de até 8 dígitos têm uma cobrança única. Se o número for pago, salve o **Link de resgate** na página de pagamento para poder concluir o cadastro em outro dispositivo. [Preços](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 3. Defina e confirme sua senha. Você pode escolher um avatar da galeria ou manter sua inicial. Confirme sua idade e aceite os **Termos de Serviço**. Depois, selecione **Cadastrar**. O aplicativo inicia sua sessão. [Pareie sua primeira máquina](machines.md)
 
 ## Entre e confirme um novo navegador

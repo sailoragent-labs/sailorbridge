@@ -4,13 +4,13 @@
 
 # Instalar la aplicación
 
-En la [página de instalación](https://www.sailorbridge.com/install) encontrarás el APK para Android y la aplicación web. También puedes usar el navegador. Deja `sail` en ejecución en el equipo.
+En la [página de instalación](https://www.sailorbridge.com/install?utm_source=github&utm_campaign=phone-control-guide) encontrarás el APK para Android y la aplicación web. También puedes usar el navegador. Deja `sail` en ejecución en el equipo.
 
 [Primera respuesta](AGENTS.md)
 
 ## iPhone o iPad con Safari
 
-1. Abre la [aplicación](https://app.sailorbridge.com) en Safari.
+1. Abre la [aplicación](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) en Safari.
 2. Toca **Compartir** (el cuadrado con una flecha hacia arriba). Si no ves el botón, abre primero el menú de la página de Safari.
 3. Elige **Añadir a pantalla de inicio**. Si aparece **Abrir como app web**, activa la opción y toca **Añadir**. Abre SailorBridge desde su icono en la pantalla de inicio.
 
@@ -18,19 +18,19 @@ En iPhone con iOS 16.4 o posterior, solo puedes recibir notificaciones push desd
 
 ## Android con Chrome
 
-1. Abre la [aplicación](https://app.sailorbridge.com) en Chrome.
+1. Abre la [aplicación](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) en Chrome.
 2. Abre el menú de tres puntos y elige **Instalar y crear acceso directo** y después **Instalar**. Si el menú ofrece directamente instalar la aplicación o añadirla a la pantalla de inicio, también puedes instalarla desde esa opción.
 3. Confirma la instalación y abre SailorBridge desde su icono.
 
 ## Chrome o Edge en el ordenador
 
-1. Abre la [aplicación](https://app.sailorbridge.com) en Chrome o Edge.
+1. Abre la [aplicación](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) en Chrome o Edge.
 2. Haz clic en el icono de instalación de la barra de direcciones o usa el menú del navegador para instalar SailorBridge como aplicación.
 3. Confirma la instalación y abre SailorBridge desde el icono de la aplicación.
 
 ## Safari en el Mac
 
-1. Abre la [aplicación](https://app.sailorbridge.com) en Safari con macOS Sonoma 14 o posterior.
+1. Abre la [aplicación](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) en Safari con macOS Sonoma 14 o posterior.
 2. Elige **Archivo → Añadir al Dock**.
 3. Haz clic en **Añadir** y abre SailorBridge desde el Dock.
 

@@ -26,7 +26,7 @@ Chat und **Terminaltasten** teilen sich die Texte auf diesem Gerät. Im Terminal
 
 Die Startseite simuliert Antworten mit Beispielanweisungen, die von den Vorgaben abweichen. Tippe auf **P**, wähle **Beheben und testen** und warte auf den Testlauf. Tippe dann auf **T**. Im Beispiel bestehen alle 20 Anmeldetests. Nichts wurde veröffentlicht.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=de"><img src="../images/gh-check-de.png" alt="Simulierte Antwort von Codex unter Linux nach T, alle 20 Anmeldetests bestanden, keiner fehlgeschlagen oder übersprungen" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=de&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-de.png" alt="Simulierte Antwort von Codex unter Linux nach T, alle 20 Anmeldetests bestanden, keiner fehlgeschlagen oder übersprungen" width="316" /></a></p>
 
 ## Live-Terminal
 

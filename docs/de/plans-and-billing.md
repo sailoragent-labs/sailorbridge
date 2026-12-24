@@ -4,7 +4,7 @@
 
 Soll ein weiterer Assistent gleichzeitig arbeiten? Prüfe unter **Ich** → **Abonnement** dein **Parallel-Limit**.
 
-Dein Tarif legt fest, wie viele Agents gleichzeitig in deinen Projekten auf deinen Rechnern laufen können. Der Tarif Kostenlos erlaubt 3 gleichzeitige Agents, Pro 15 und Max 60. Du stellst deine eigenen Modellkonten bereit. Bei der Registrierung kannst du auch eine kurze oder besondere Kapitän-ID kaufen. Dieser Einmalkauf ist unabhängig von deinem Tarif. [Aktuelle Preise](https://www.sailorbridge.com/#pricing)
+Dein Tarif legt fest, wie viele Agents gleichzeitig in deinen Projekten auf deinen Rechnern laufen können. Der Tarif Kostenlos erlaubt 3 gleichzeitige Agents, Pro 15 und Max 60. Du stellst deine eigenen Modellkonten bereit. Bei der Registrierung kannst du auch eine kurze oder besondere Kapitän-ID kaufen. Dieser Einmalkauf ist unabhängig von deinem Tarif. [Aktuelle Preise](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 
 ## Abonnieren oder einen Monat kaufen
 

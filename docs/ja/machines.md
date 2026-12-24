@@ -14,7 +14,7 @@
 
 Git · `git --version`
 
-1. 自分で管理する Mac または Linux に Git を入れます。[登録画面](https://app.sailorbridge.com/register)で空いている無料の数字の船長 ID を選び、出かける前にスマホでも同じ ID でログインします。
+1. 自分で管理する Mac または Linux に Git を入れます。[登録画面](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=multi-machine-guide)で空いている無料の数字の船長 ID を選び、出かける前にスマホでも同じ ID でログインします。
 2. パソコンで[ペアリング画面](https://app.sailorbridge.com/hosts/pairing)を開き、インストールコマンドをその端末で実行します。表示された 8 文字を画面に入力し、 **ペアリング** を選びます。
 3. 名前と OS、注意事項を確認します。アシスタントは `sail` を動かすユーザーの権限でファイルを変更できます。同意したら **マシンの承認** を選びます。クライアントの接続を待ち、 **マシン** で **オンライン** を確認します。
 

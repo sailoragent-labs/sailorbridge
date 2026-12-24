@@ -8,9 +8,9 @@ Codex 写好了，Claude Code 审出了问题。怎么来回复制粘贴的人�
 
 **用 Agent 管理 Agent。** 把目标交给 AI 小组长，让它分派任务、协调写审。你用手机看进度，需要拍板时再出手。
 
-[免登录，动手试试](https://www.sailorbridge.com/?lang=zh-CN#coding) · [让自己的助手回第一条消息](AGENTS.md) · [免费 AI 协作模板](../../playbooks/zh-CN/README.md) · [读 AI 团队实战教程](https://www.sailorbridge.com/zh-CN/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+[免登录，动手试试](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=multi-agent-readme#coding) · [让自己的助手回第一条消息](AGENTS.md) · [免费 AI 协作模板](../../playbooks/zh-CN/README.md) · [读 AI 团队实战教程](https://www.sailorbridge.com/zh-CN/guides.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-readme)
 
-## [把 Claude Code、Codex、Antigravity CLI、GitHub Copilot CLI、OpenCode 和 Codex Desktop 统统装进口袋](https://www.sailorbridge.com/zh-CN/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+## [把 Claude Code、Codex、Antigravity CLI、GitHub Copilot CLI、OpenCode 和 Codex Desktop 统统装进口袋](https://www.sailorbridge.com/zh-CN/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-readme)
 
 先从一个 Agent 开始。已经在 tmux 里工作的 CLI，可以连回原来的窗口。想派一件新活，就选已登录的无头账号。在 Mac 上接入 Codex Desktop 后，小组长可以联系你选中的项目对话。
 
@@ -18,22 +18,22 @@ Codex 写好了，Claude Code 审出了问题。怎么来回复制粘贴的人�
 
 > 请用大白话简短汇报进度和发现的问题。根据目前的情况，把接下来的做法列成带编号的选项，推荐其中一个，告诉我为什么。等我选择。
 
-[把这句话存成 P 键，看看手机上的效果](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=ai_team#coding)
+[把这句话存成 P 键，看看手机上的效果](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-readme#coding)
 
 **从这两篇开始**
 
-- [未来的 AI 键盘，也许只需要一个键](https://www.sailorbridge.com/zh-CN/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
-- [弱一点的 Agent 多试几次，能超过强模型吗？](https://www.sailorbridge.com/zh-CN/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+- [未来的 AI 键盘，也许只需要一个键](https://www.sailorbridge.com/zh-CN/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-readme)
+- [弱一点的 Agent 多试几次，能超过强模型吗？](https://www.sailorbridge.com/zh-CN/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-readme)
 
 ## 试试用手机带一支 AI 团队
 
-- [**编程**](https://www.sailorbridge.com/?lang=zh-CN#coding) 登录测试有一项没过。让小组长安排修复和复测，先别发布。 **P** → **先修好再测** → **T**
-- [**电影制作**](https://www.sailorbridge.com/?lang=zh-CN#film) 预告片超了 8 秒。看小组长如何协调剪辑、重排字幕，再由 Codex Desktop 在浏览器里准备 YouTube 发布草稿。
-- [**股票研究**](https://www.sailorbridge.com/?lang=zh-CN#investing) 营收涨了，现金流却降了。对照两位 Agent 的分析，选择继续观察或查看模拟订单。
+- [**编程**](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=multi-agent-readme#coding) 登录测试有一项没过。让小组长安排修复和复测，先别发布。 **P** → **先修好再测** → **T**
+- [**电影制作**](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=multi-agent-readme#film) 预告片超了 8 秒。看小组长如何协调剪辑、重排字幕，再由 Codex Desktop 在浏览器里准备 YouTube 发布草稿。
+- [**股票研究**](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=multi-agent-readme#investing) 营收涨了，现金流却降了。对照两位 Agent 的分析，选择继续观察或查看模拟订单。
 
 三个场景均为浏览器模拟，不会部署代码、发布视频或真实下单。
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=zh-CN#coding"><img src="../images/gh-progress-zh-CN.png" alt="模拟聊天中 Linux 上的 Codex 报告登录测试通过 19/20，可选择修复过期链接问题再测" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=multi-agent-readme#coding"><img src="../images/gh-progress-zh-CN.png" alt="模拟聊天中 Linux 上的 Codex 报告登录测试通过 19/20，可选择修复过期链接问题再测" width="316" /></a></p>
 
 ## 在路上也能接着聊
 
@@ -45,7 +45,7 @@ Codex 写好了，Claude Code 审出了问题。怎么来回复制粘贴的人�
 
 ## 先接一台电脑
 
-[注册](https://app.sailorbridge.com/register) · [手机安装](install-the-app.md) · [排查问题](troubleshooting.md)
+[注册](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=multi-agent-readme) · [手机安装](install-the-app.md) · [排查问题](troubleshooting.md)
 
 1. 在 Mac 或 Linux 电脑上运行[配对页](https://app.sailorbridge.com/hosts/pairing)的安装命令，填回配对码，核对电脑后批准。
 2. 点 **开始项目**。
@@ -57,11 +57,11 @@ Codex 写好了，Claude Code 审出了问题。怎么来回复制粘贴的人�
 
 这里是 SailorBridge 的使用指南和问题反馈区。
 
-- [检查电脑连接](machines.md) · [找快捷命令](commands.md) · [看手机演示](https://www.sailorbridge.com/?lang=zh-CN#videos)
+- [检查电脑连接](machines.md) · [找快捷命令](commands.md) · [看手机演示](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_campaign=multi-agent-readme#videos)
 - [记住项目约定](team-memory.md) · [定时问进度](flows-and-scheduled-events.md)
 - [请另一位助手独立审查](roles-and-rules.md) · [核对交付结果](jobs.md)
-- [保护账号](account-and-security.md) · [比较套餐和账单](plans-and-billing.md) · [官方安装页](https://www.sailorbridge.com/install)
+- [保护账号](account-and-security.md) · [比较套餐和账单](plans-and-billing.md) · [官方安装页](https://www.sailorbridge.com/install?utm_source=github&utm_campaign=phone-control-readme)
 
-[定价](https://www.sailorbridge.com/#pricing) · [服务条款](https://www.sailorbridge.com/terms.html) · [隐私政策](https://www.sailorbridge.com/privacy.html) · [退款政策](https://www.sailorbridge.com/refund.html)
+[定价](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-readme#pricing) · [服务条款](https://www.sailorbridge.com/terms.html) · [隐私政策](https://www.sailorbridge.com/privacy.html) · [退款政策](https://www.sailorbridge.com/refund.html)
 
 [私下报告安全问题](../../SECURITY.md) · [私下咨询账号或付款问题](https://www.sailorbridge.com/contact)

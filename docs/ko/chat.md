@@ -26,7 +26,7 @@
 
 홈페이지는 모의 대화이며 예시 지시문은 기본 키의 내용과 다릅니다. **P**를 눌러 **수정 후 재테스트**를 선택하고 끝나면 **T**를 누르세요. 이 예시에서는 로그인 테스트 20개가 모두 통과하고 배포는 하지 않았습니다.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=ko"><img src="../images/gh-check-ko.png" alt="모의 대화에서 T를 누르자 Linux의 Codex가 로그인 테스트 20개 통과, 실패와 건너뛴 항목 없음으로 보고한 화면" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=ko&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-ko.png" alt="모의 대화에서 T를 누르자 Linux의 Codex가 로그인 테스트 20개 통과, 실패와 건너뛴 항목 없음으로 보고한 화면" width="316" /></a></p>
 
 ## 실시간 터미널
 

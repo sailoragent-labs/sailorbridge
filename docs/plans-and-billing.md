@@ -4,7 +4,7 @@
 
 Want to run another agent alongside the others? Check **Concurrency Limit** in **Me** → **Subscription**.
 
-Your plan sets the number of agents you can run at the same time across your projects and machines. Free allows 3 concurrent agents, Pro allows 15, and Max allows 60. You supply your own model accounts. You can also buy a short or special Captain ID at registration. That one-time purchase is separate from your plan. [Current prices](https://www.sailorbridge.com/#pricing)
+Your plan sets the number of agents you can run at the same time across your projects and machines. Free allows 3 concurrent agents, Pro allows 15, and Max allows 60. You supply your own model accounts. You can also buy a short or special Captain ID at registration. That one-time purchase is separate from your plan. [Current prices](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 
 ## Subscribe or buy one month
 

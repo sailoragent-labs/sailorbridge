@@ -26,7 +26,7 @@ A conversa e as **Teclas do terminal** compartilham as frases neste aparelho. No
 
 A página inicial simula respostas com instruções de exemplo diferentes das teclas padrão. Toque em **P**, escolha **Corrigir e testar** e aguarde o fim dos testes. Toque em **T**. No exemplo, os 20 testes de login passaram e nada foi publicado.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR"><img src="../images/gh-check-pt-BR.png" alt="Resposta simulada do Codex no Linux após tocar em T, 20 testes de login aprovados, nenhuma falha e nenhum teste ignorado" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-pt-BR.png" alt="Resposta simulada do Codex no Linux após tocar em T, 20 testes de login aprovados, nenhuma falha e nenhum teste ignorado" width="316" /></a></p>
 
 ## Ao vivo
 

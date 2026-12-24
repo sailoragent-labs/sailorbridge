@@ -26,7 +26,7 @@
 
 ホームページはシミュレーションで、指示文は初期設定とは異なる例です。**P** を押して **修正して再テスト** を選び、完了後に **T** を押します。この例ではログインテスト全 20 件が合格し、リリースはしていません。
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=ja"><img src="../images/gh-check-ja.png" alt="デモで T を押すと Linux の Codex がログインテスト 20 件合格、失敗もスキップもなしと回答" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=ja&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-ja.png" alt="デモで T を押すと Linux の Codex がログインテスト 20 件合格、失敗もスキップもなしと回答" width="316" /></a></p>
 
 ## ライブ端末
 

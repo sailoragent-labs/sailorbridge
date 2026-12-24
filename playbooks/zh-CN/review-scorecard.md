@@ -45,4 +45,4 @@
 
 即使某次尝试曾经答对，只要最终交付选错了版本，这次就没交好。两边都过关，再比较花费和耗时。两边都栽在同一处，先检查需求有没有漏写、测试有没有漏测，再决定要不要花钱多跑一轮。
 
-[看运费算错的完整例子](https://www.sailorbridge.com/zh-CN/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[看运费算错的完整例子](https://www.sailorbridge.com/zh-CN/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-guide)

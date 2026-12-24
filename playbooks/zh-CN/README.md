@@ -4,7 +4,7 @@
 
 下次准备把一段审查意见复制到另一个窗口时，先试第一个模板。下面的指令可以单独复制到已有对话里。团队协作需要你的工具能联系其他 Agent。只有一个 Agent，也可以直接试 P 键或边界测试。
 
-[试试手机上的 P 键](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=playbooks#coding) · [看 28 秒视频](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=playbooks#videos) · [写审设置说明](../../docs/zh-CN/roles-and-rules.md)
+[试试手机上的 P 键](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-guide#coding) · [看 28 秒视频](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=multi-agent-guide#videos) · [写审设置说明](../../docs/zh-CN/roles-and-rules.md)
 
 ## 让一个 Agent 管其他 Agent
 
@@ -52,7 +52,7 @@
 请问清参与这件事的 Agent 各自实际验证了什么。用几句话回答最初的问题，说明证据、来源和还没确认的地方。联系不上谁就直说。
 ```
 
-[把 Claude Code、Codex、Antigravity CLI、GitHub Copilot CLI、OpenCode 和 Codex Desktop 统统装进口袋](https://www.sailorbridge.com/zh-CN/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[把 Claude Code、Codex、Antigravity CLI、GitHub Copilot CLI、OpenCode 和 Codex Desktop 统统装进口袋](https://www.sailorbridge.com/zh-CN/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide)
 
 ### P · 进度与建议
 
@@ -60,7 +60,7 @@
 请用大白话简短汇报进度和发现的问题。根据目前的情况，把接下来的做法列成带编号的选项，推荐其中一个，告诉我为什么。等我选择。
 ```
 
-[未来的 AI 键盘，也许只需要一个键](https://www.sailorbridge.com/zh-CN/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[未来的 AI 键盘，也许只需要一个键](https://www.sailorbridge.com/zh-CN/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-guide)
 
 ### 先找谁在等我
 
@@ -68,7 +68,7 @@
 从上次汇报到现在有什么变化？每个进行中的任务只写一行，说明谁在做、最新证据和下一步。需要我拍板的放在最前面，确认不了的写「未知」。
 ```
 
-[怎样用手机查看多个 AI Agent 的进度？](https://www.sailorbridge.com/zh-CN/guides/monitor-ai-agents.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[怎样用手机查看多个 AI Agent 的进度？](https://www.sailorbridge.com/zh-CN/guides/monitor-ai-agents.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-guide)
 
 ### 确认当前会话
 
@@ -76,7 +76,7 @@
 你正在用哪台电脑、哪个目录、哪个分支？上一步完成了什么，正在等我输入吗？只汇报能确认的内容，不要做任何修改。
 ```
 
-[如何用手机操作 tmux 里的编程助手？](https://www.sailorbridge.com/zh-CN/guides/tmux-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[如何用手机操作 tmux 里的编程助手？](https://www.sailorbridge.com/zh-CN/guides/tmux-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide)
 
 ### 交接一项改动
 
@@ -84,7 +84,7 @@
 安排一个 Agent 修改，另一个独立审查，确认双方检查的是同一版。汇报通过了什么、哪些没测、需要我决定什么。给出编号选项，推荐一个并说清原因。不要合并或发布。
 ```
 
-[Claude Code 和 Codex 怎么一起干活？](https://www.sailorbridge.com/zh-CN/guides/claude-code-and-codex.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[Claude Code 和 Codex 怎么一起干活？](https://www.sailorbridge.com/zh-CN/guides/claude-code-and-codex.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-guide)
 
 ### 独立检查修复
 
@@ -92,7 +92,7 @@
 按最初的要求检查实际改动。复现原来的问题，再测一个可能受影响的正常场景。给出复现步骤、预期和实际结果、测试版本，以及没做的检查。不要修改代码。
 ```
 
-[如何让 Claude Code 独立审查 Codex 的代码？](https://www.sailorbridge.com/zh-CN/guides/codex-code-review-with-claude.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[如何让 Claude Code 独立审查 Codex 的代码？](https://www.sailorbridge.com/zh-CN/guides/codex-code-review-with-claude.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-guide)
 
 ### 找出漏掉的那一例
 
@@ -100,7 +100,7 @@
 请另一位审查员独立找一个能推翻当前修复的例子，在最初和最终版本上各测一次。报告预期、实际、跳过的检查和仍有的分歧。规则本身不清楚就停下来问我。先别合并。
 ```
 
-[弱一点的 Agent 多试几次，能超过强模型吗？](https://www.sailorbridge.com/zh-CN/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[弱一点的 Agent 多试几次，能超过强模型吗？](https://www.sailorbridge.com/zh-CN/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-guide)
 
 ### 对照两台机器
 
@@ -108,7 +108,7 @@
 分别列出每台主机的工作目录、分支、短提交号、本地改动、运行环境版本和实际测试命令。指出最可能解释结果的第一处差异。不要拉代码、安装软件或改文件。
 ```
 
-[怎样让 Mac 和 Linux 上的 AI Agent 协同工作？](https://www.sailorbridge.com/zh-CN/guides/multiple-computers.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[怎样让 Mac 和 Linux 上的 AI Agent 协同工作？](https://www.sailorbridge.com/zh-CN/guides/multiple-computers.html?utm_source=github&utm_medium=referral&utm_campaign=multi-machine-guide)
 
 ### 按额度安排下一步
 
@@ -116,7 +116,7 @@
 根据我提供的额度和重置时间，建议哪些任务现在做，哪些可以等。给我自己的对话留出余量。缺数据就直说，先别切账号或派活。
 ```
 
-[怎么查看 Claude 和 Codex 的剩余额度，给自己留够用？](https://www.sailorbridge.com/zh-CN/guides/claude-codex-usage-limits.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[怎么查看 Claude 和 Codex 的剩余额度，给自己留够用？](https://www.sailorbridge.com/zh-CN/guides/claude-codex-usage-limits.html?utm_source=github&utm_medium=referral&utm_campaign=quota-guide)
 
 ### 让桌面端检查预览
 
@@ -124,7 +124,7 @@
 请联系已连接的 Codex Desktop 对话。如果它有浏览器权限，请查看约定的预览页，告诉我页面标题、按钮原文和无法核实的部分。不要提交表单，不要发布。
 ```
 
-[如何用手机连接 Mac 上的 Codex Desktop？](https://www.sailorbridge.com/zh-CN/guides/codex-desktop-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[如何用手机连接 Mac 上的 Codex Desktop？](https://www.sailorbridge.com/zh-CN/guides/codex-desktop-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=codex-desktop-guide)
 
 ### 一句话问进度
 
@@ -132,7 +132,7 @@
 用大白话简短汇报进度、发现的问题和还没验证的地方。根据目前情况，把需要我决定的事列成带编号的选项，推荐一个，用一句话说清原因。
 ```
 
-[怎样用手机远程操作 Claude Code？](https://www.sailorbridge.com/zh-CN/guides/claude-code-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[怎样用手机远程操作 Claude Code？](https://www.sailorbridge.com/zh-CN/guides/claude-code-on-phone.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide)
 
 ## 给下个班次的交接单
 
@@ -144,4 +144,4 @@
 下一位可以安全开始的第一步
 ```
 
-[用一台电脑开始](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=playbooks#how)
+[用一台电脑开始](https://www.sailorbridge.com/?lang=zh-CN&utm_source=github&utm_medium=referral&utm_campaign=phone-control-guide#how)

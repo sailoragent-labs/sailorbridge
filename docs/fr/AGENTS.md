@@ -8,7 +8,7 @@ Avant de partir, vérifiez que votre téléphone joint le bon projet. Un seul or
 
 ## Connecter une machine
 
-1. Utilisez un Mac ou un ordinateur Linux que vous contrôlez, avec Git installé. À l’[inscription](https://app.sailorbridge.com/register), choisissez un identifiant numérique de capitaine gratuit et disponible. Connectez-vous aussi sur le téléphone avant de partir.
+1. Utilisez un Mac ou un ordinateur Linux que vous contrôlez, avec Git installé. À l’[inscription](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=phone-control-guide), choisissez un identifiant numérique de capitaine gratuit et disponible. Connectez-vous aussi sur le téléphone avant de partir.
 2. Ouvrez la [page d’association](https://app.sailorbridge.com/hosts/pairing) sur l’ordinateur. Copiez la commande d’installation dans son terminal et lancez-la. Saisissez sur la page les huit caractères affichés et choisissez **Associer**.
 3. Vérifiez le nom et le système, puis lisez l’avertissement. Les assistants peuvent modifier les fichiers avec les droits de l’utilisateur qui lance `sail`. Si tout vous convient, choisissez **Approuver la machine**. Attendez que le client se connecte et vérifiez l’état **En ligne** sous **Machines**.
 

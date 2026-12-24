@@ -8,8 +8,8 @@ Your numeric **Captain ID** is your sign-in name. It stays with your account whe
 
 ## Create your account
 
-1. Open the [application](https://app.sailorbridge.com) and choose **Register**. Enter the number you want, from 3 to 11 digits. If you see **Already claimed**, edit the number and check another.
-2. Check what the page shows for that number. Ordinary 6–8 digit IDs and all 9–11 digit IDs are free. Shorter IDs and special patterns of up to 8 digits carry a one-time charge. For a paid number, save the **Redeem link** at checkout so you can finish registering on another device. [Pricing](https://www.sailorbridge.com/#pricing)
+1. Open the [application](https://app.sailorbridge.com?utm_source=github&utm_campaign=multi-agent-guide) and choose **Register**. Enter the number you want, from 3 to 11 digits. If you see **Already claimed**, edit the number and check another.
+2. Check what the page shows for that number. Ordinary 6–8 digit IDs and all 9–11 digit IDs are free. Shorter IDs and special patterns of up to 8 digits carry a one-time charge. For a paid number, save the **Redeem link** at checkout so you can finish registering on another device. [Pricing](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 3. Set and confirm your password. You can pick a preset avatar or keep your initial. Complete the age confirmation and accept the **Terms of Service**, then choose **Register**. The application signs you in. [Pair your first machine](machines.md)
 
 ## Sign in and confirm a new browser

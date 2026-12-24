@@ -4,7 +4,7 @@
 
 ¿Quieres ejecutar otro asistente a la vez? Consulta el **Límite de concurrencia** en **Yo** → **Suscripción**.
 
-Tu plan establece cuántos agents puedes ejecutar a la vez en todos tus proyectos y máquinas. Gratis permite 3 agents simultáneos, Pro permite 15 y Max, 60. Tú aportas tus propias cuentas de modelos. También puedes comprar un ID de capitán corto o especial al registrarte. Esa compra única es independiente de tu plan. [Precios actuales](https://www.sailorbridge.com/#pricing)
+Tu plan establece cuántos agents puedes ejecutar a la vez en todos tus proyectos y máquinas. Gratis permite 3 agents simultáneos, Pro permite 15 y Max, 60. Tú aportas tus propias cuentas de modelos. También puedes comprar un ID de capitán corto o especial al registrarte. Esa compra única es independiente de tu plan. [Precios actuales](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 
 ## Suscribirte o comprar un mes
 

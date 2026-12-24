@@ -45,4 +45,4 @@ Use the same checks on both final submissions. Record unknowns as unknown.
 
 A correct patch buried in a stack of discarded attempts doesn’t count as a successful delivery. Score the patch you actually received. If both pass, compare the cost and time required. If both fail the same case, look for a missing requirement or a weak test before paying for another pass.
 
-[Read the worked example](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=playbooks)
+[Read the worked example](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-guide)

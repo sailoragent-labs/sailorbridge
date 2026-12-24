@@ -8,7 +8,7 @@ Prüfe vor dem Aufbruch, ob du vom Handy aus das richtige Projekt erreichst. Ein
 
 ## Maschine verbinden
 
-1. Nimm einen eigenen Mac oder Linux-Rechner mit Git. Wähle bei der [Registrierung](https://app.sailorbridge.com/register) eine verfügbare kostenlose numerische Kapitän-ID. Melde dich vor dem Losgehen auch am Handy damit an.
+1. Nimm einen eigenen Mac oder Linux-Rechner mit Git. Wähle bei der [Registrierung](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=phone-control-guide) eine verfügbare kostenlose numerische Kapitän-ID. Melde dich vor dem Losgehen auch am Handy damit an.
 2. Öffne am Rechner die [Kopplungsseite](https://app.sailorbridge.com/hosts/pairing). Kopiere den Installationsbefehl ins Terminal und führe ihn aus. Gib die acht Zeichen auf der Seite ein und wähle **Koppeln**.
 3. Prüfe Name und Betriebssystem. Lies den Hinweis. Assistenten können mit den Rechten des Benutzers von `sail` Dateien ändern. Wenn alles stimmt und du einverstanden bist, wähle **Rechner genehmigen**. Warte, bis sich der Client meldet. Prüfe unter **Rechner** den Status **Online**.
 

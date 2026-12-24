@@ -26,7 +26,7 @@ El chat y las **Teclas del terminal** comparten las frases en este dispositivo. 
 
 La página de inicio simula las respuestas con instrucciones de ejemplo distintas de las predeterminadas. Pulsa **P**, elige **Corregir y probar** y espera a que terminen las pruebas. Pulsa **T**. En el ejemplo se superan las 20 pruebas de inicio de sesión y no se publica nada.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=es"><img src="../images/gh-check-es.png" alt="Respuesta simulada de Codex en Linux al pulsar T, 20 pruebas de inicio de sesión superadas, ninguna fallida ni omitida" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=es&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-es.png" alt="Respuesta simulada de Codex en Linux al pulsar T, 20 pruebas de inicio de sesión superadas, ninguna fallida ni omitida" width="316" /></a></p>
 
 ## En vivo
 

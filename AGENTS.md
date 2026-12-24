@@ -8,7 +8,7 @@ Before you leave, check that your phone reaches the right project. One computer 
 
 ## Connect a Machine
 
-1. Use a Mac or Linux computer you control, with Git installed. [Register](https://app.sailorbridge.com/register) with an available free numeric Captain ID. Sign in on your phone with the same ID before you leave.
+1. Use a Mac or Linux computer you control, with Git installed. [Register](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=phone-control-guide) with an available free numeric Captain ID. Sign in on your phone with the same ID before you leave.
 2. Open [pairing](https://app.sailorbridge.com/hosts/pairing) on the computer. Copy the install command into its terminal. Enter the eight characters it prints on the pairing page and tap **Pair**.
 3. Check the name and system. Read the notice. Assistants can change files with the permissions of the user running `sail`. If the details match and you accept, tap **Approve Machine**. Wait for the client to check in. Under **Machines**, look for **Online**.
 

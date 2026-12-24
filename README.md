@@ -8,9 +8,9 @@ Codex writes a fix. Claude Code finds a bug. Why are you the one copying comment
 
 **Let one AI agent manage the others.** Give your team lead the goal. It can assign the fix, coordinate an independent review and bring a decision back to your phone.
 
-[Try the demo without signing in](https://www.sailorbridge.com/?lang=en#coding) · [Get your first real reply](AGENTS.md) · [Free AI team playbooks](playbooks/README.md) · [Read the AI team guides](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+[Try the demo without signing in](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_campaign=multi-agent-readme#coding) · [Get your first real reply](AGENTS.md) · [Free AI team playbooks](playbooks/README.md) · [Read the AI team guides](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-readme)
 
-## [Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket](https://www.sailorbridge.com/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+## [Put Claude Code, Codex, Antigravity CLI, GitHub Copilot CLI, OpenCode and Codex Desktop in your pocket](https://www.sailorbridge.com/guides/claude-code-codex-antigravity-copilot-opencode-codex-desktop.html?utm_source=github&utm_medium=referral&utm_campaign=phone-control-readme)
 
 Start with one agent. Reconnect to an existing CLI in tmux, or give new work to a signed-in headless account. On a paired Mac, connect Codex Desktop so the Leader can reach the project conversation you choose.
 
@@ -18,22 +18,22 @@ Try asking your team lead this.
 
 > Give me a brief update in plain English. What’s done? What problems did you find? Based on where we are, give me numbered options for what to do next. Recommend one and tell me why. Wait for my choice.
 
-[Try the P key in the phone demo](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=ai_team#coding)
+[Try the P key in the phone demo](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-readme#coding)
 
 **Start here**
 
-- [The AI keyboard of the future might only need one key](https://www.sailorbridge.com/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
-- [Can a weaker AI agent beat a stronger model by trying again?](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+- [The AI keyboard of the future might only need one key](https://www.sailorbridge.com/guides/ai-keyboard.html?utm_source=github&utm_medium=referral&utm_campaign=ai-keyboard-readme)
+- [Can a weaker AI agent beat a stronger model by trying again?](https://www.sailorbridge.com/guides/weaker-ai-agent-write-review.html?utm_source=github&utm_medium=referral&utm_campaign=write-review-readme)
 
 ## Try three AI team demos
 
-- [**Coding**](https://www.sailorbridge.com/?lang=en#coding) A login test fails. Ask for a fix and a retest before release. **P** → **Fix and retest** → **T**
-- [**Filmmaking**](https://www.sailorbridge.com/?lang=en#film) The trailer is eight seconds too long. See the team trim it, sync subtitles and prepare a YouTube draft in the Codex Desktop preview.
-- [**Stock research**](https://www.sailorbridge.com/?lang=en#investing) Sales rose, but cash flow fell. Compare the findings and choose whether to keep watching or review a mock order.
+- [**Coding**](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_campaign=multi-agent-readme#coding) A login test fails. Ask for a fix and a retest before release. **P** → **Fix and retest** → **T**
+- [**Filmmaking**](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_campaign=multi-agent-readme#film) The trailer is eight seconds too long. See the team trim it, sync subtitles and prepare a YouTube draft in the Codex Desktop preview.
+- [**Stock research**](https://www.sailorbridge.com/?lang=en&utm_source=github&utm_campaign=multi-agent-readme#investing) Sales rose, but cash flow fell. Compare the findings and choose whether to keep watching or review a mock order.
 
 These browser simulations use sample data. They never deploy code, publish videos or place real trades.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=en#coding"><img src="docs/images/gh-progress-en.png" alt="Simulated Codex report on Linux, 19/20 login tests passed, with an option to fix expired links and retest" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=en&utm_source=github&utm_campaign=multi-agent-readme#coding"><img src="docs/images/gh-progress-en.png" alt="Simulated Codex report on Linux, 19/20 login tests passed, with an option to fix expired links and retest" width="316" /></a></p>
 
 ## On the way home
 
@@ -45,7 +45,7 @@ Ask Codex on your Mac what changed. In the same chat, use `@` to ask a Claude Co
 
 ## Start with one computer
 
-[Register](https://app.sailorbridge.com/register) · [Install on your phone](docs/install-the-app.md) · [Help](docs/troubleshooting.md)
+[Register](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=multi-agent-readme) · [Install on your phone](docs/install-the-app.md) · [Help](docs/troubleshooting.md)
 
 1. Run the [pairing command](https://app.sailorbridge.com/hosts/pairing) on Mac or Linux. Enter the code, verify the computer and approve.
 2. Choose **Start a Project**.
@@ -59,11 +59,11 @@ Keep the computer awake and online with `sail` running.
 
 Use this repository for help or bug reports.
 
-- [Check connectivity](docs/machines.md) · [Find shortcuts](docs/commands.md) · [Watch mobile demos](https://www.sailorbridge.com/#videos)
+- [Check connectivity](docs/machines.md) · [Find shortcuts](docs/commands.md) · [Watch mobile demos](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-readme#videos)
 - [Remember a decision](docs/team-memory.md) · [Schedule a question](docs/flows-and-scheduled-events.md)
 - [Request independent review](docs/roles-and-rules.md) · [Verify delivery](docs/jobs.md)
-- [Protect your account](docs/account-and-security.md) · [Compare plans](docs/plans-and-billing.md) · [Official install](https://www.sailorbridge.com/install)
+- [Protect your account](docs/account-and-security.md) · [Compare plans](docs/plans-and-billing.md) · [Official install](https://www.sailorbridge.com/install?utm_source=github&utm_campaign=phone-control-readme)
 
-[Pricing](https://www.sailorbridge.com/#pricing) · [Terms of Service](https://www.sailorbridge.com/terms.html) · [Privacy Policy](https://www.sailorbridge.com/privacy.html) · [Refund Policy](https://www.sailorbridge.com/refund.html)
+[Pricing](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-readme#pricing) · [Terms of Service](https://www.sailorbridge.com/terms.html) · [Privacy Policy](https://www.sailorbridge.com/privacy.html) · [Refund Policy](https://www.sailorbridge.com/refund.html)
 
 [Report security issues privately](SECURITY.md) · [Private account and payment support](https://www.sailorbridge.com/contact)

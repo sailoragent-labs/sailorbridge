@@ -8,7 +8,7 @@ Sebelum berangkat, pastikan pesan dari ponsel sampai ke proyek yang benar. Cukup
 
 ## Hubungkan mesin
 
-1. Gunakan Mac atau komputer Linux yang Anda kendalikan dan sudah dipasangi Git. Saat [mendaftar](https://app.sailorbridge.com/register), pilih ID Kapten berupa angka yang tersedia gratis. Masuk juga di ponsel dengan ID yang sama sebelum pergi.
+1. Gunakan Mac atau komputer Linux yang Anda kendalikan dan sudah dipasangi Git. Saat [mendaftar](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=phone-control-guide), pilih ID Kapten berupa angka yang tersedia gratis. Masuk juga di ponsel dengan ID yang sama sebelum pergi.
 2. Buka [halaman pemasangan](https://app.sailorbridge.com/hosts/pairing) di komputer. Salin perintah instalasi dan jalankan di terminal komputer itu. Masukkan delapan karakter yang muncul ke halaman tadi, lalu ketuk **Pasangkan**.
 3. Periksa nama dan sistem operasi. Baca pemberitahuannya. Asisten bisa mengubah berkas dengan izin pengguna yang menjalankan `sail`. Jika cocok dan Anda setuju, ketuk **Setujui mesin**. Tunggu klien terhubung dan periksa status **Daring** di **Mesin**.
 

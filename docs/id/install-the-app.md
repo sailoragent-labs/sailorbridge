@@ -4,13 +4,13 @@
 
 # Instal aplikasi
 
-[Halaman instalasi](https://www.sailorbridge.com/install) menyediakan APK Android dan aplikasi web. Anda juga bisa memakai peramban. Biarkan `sail` tetap berjalan di komputer.
+[Halaman instalasi](https://www.sailorbridge.com/install?utm_source=github&utm_campaign=phone-control-guide) menyediakan APK Android dan aplikasi web. Anda juga bisa memakai peramban. Biarkan `sail` tetap berjalan di komputer.
 
 [Balasan pertama](AGENTS.md)
 
 ## iPhone atau iPad dengan Safari
 
-1. Buka [aplikasi](https://app.sailorbridge.com) di Safari.
+1. Buka [aplikasi](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) di Safari.
 2. Ketuk **Bagikan** (kotak dengan panah ke atas). Jika tombolnya tidak terlihat, buka menu halaman Safari terlebih dahulu.
 3. Pilih **Tambahkan ke Layar Utama**. Jika ada pilihan **Buka sebagai App Web**, aktifkan, lalu ketuk **Tambah**. Buka SailorBridge dari ikonnya di Layar Utama.
 
@@ -18,19 +18,19 @@ Di iPhone dengan iOS 16.4 atau lebih baru, Anda hanya dapat menerima notifikasi 
 
 ## Android dengan Chrome
 
-1. Buka [aplikasi](https://app.sailorbridge.com) di Chrome.
+1. Buka [aplikasi](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) di Chrome.
 2. Buka menu tiga titik, pilih **Instal dan buat pintasan**, lalu **Instal**. Jika menu langsung menawarkan opsi untuk menginstal aplikasi atau menambahkannya ke layar utama, Anda juga dapat menginstal dari sana.
 3. Konfirmasikan penginstalan, lalu buka SailorBridge dari ikonnya.
 
 ## Chrome atau Edge di komputer
 
-1. Buka [aplikasi](https://app.sailorbridge.com) di Chrome atau Edge.
+1. Buka [aplikasi](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) di Chrome atau Edge.
 2. Klik ikon instal di kolom alamat, atau gunakan menu browser untuk menginstal SailorBridge sebagai aplikasi.
 3. Konfirmasikan penginstalan dan buka SailorBridge dari ikon aplikasi.
 
 ## Safari di Mac
 
-1. Buka [aplikasi](https://app.sailorbridge.com) di Safari pada macOS Sonoma 14 atau lebih baru.
+1. Buka [aplikasi](https://app.sailorbridge.com?utm_source=github&utm_campaign=phone-control-guide) di Safari pada macOS Sonoma 14 atau lebih baru.
 2. Pilih **File → Tambahkan ke Dock**.
 3. Klik **Tambahkan**, lalu buka SailorBridge dari Dock.
 

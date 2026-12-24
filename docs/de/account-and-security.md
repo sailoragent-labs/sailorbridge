@@ -8,8 +8,8 @@ Deine numerische **Kapitän-ID** ist dein Anmeldename. Sie bleibt deinem Konto z
 
 ## Konto erstellen
 
-1. Öffne die [App](https://app.sailorbridge.com) und wähle **Registrieren**. Gib deine gewünschte 3- bis 11-stellige Nummer ein. Wenn **Bereits beansprucht** erscheint, ändere die Nummer und prüfe eine andere.
-2. Prüfe die Anzeige für diese Nummer. Normale 6–8-stellige IDs und alle 9–11-stelligen IDs sind kostenlos. Kürzere IDs und besondere Zahlenmuster mit bis zu 8 Stellen kosten einmalig Geld. Speichere beim Bezahlen einer Nummer den **Einlöse-Link**, damit du die Registrierung auf einem anderen Gerät abschließen kannst. [Preise](https://www.sailorbridge.com/#pricing)
+1. Öffne die [App](https://app.sailorbridge.com?utm_source=github&utm_campaign=multi-agent-guide) und wähle **Registrieren**. Gib deine gewünschte 3- bis 11-stellige Nummer ein. Wenn **Bereits beansprucht** erscheint, ändere die Nummer und prüfe eine andere.
+2. Prüfe die Anzeige für diese Nummer. Normale 6–8-stellige IDs und alle 9–11-stelligen IDs sind kostenlos. Kürzere IDs und besondere Zahlenmuster mit bis zu 8 Stellen kosten einmalig Geld. Speichere beim Bezahlen einer Nummer den **Einlöse-Link**, damit du die Registrierung auf einem anderen Gerät abschließen kannst. [Preise](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 3. Lege dein Passwort fest und bestätige es. Du kannst einen vorgegebenen Avatar wählen oder deinen Anfangsbuchstaben behalten. Bestätige dein Alter, akzeptiere die **Nutzungsbedingungen** und wähle dann **Registrieren**. Die App meldet dich an. [Ersten Rechner koppeln](machines.md)
 
 ## Anmelden und einen neuen Browser bestätigen

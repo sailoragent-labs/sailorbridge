@@ -6,19 +6,19 @@ O Codex faz uma correção. O Claude Code encontra um erro. Por que sobra para v
 
 **Deixe um agente de IA coordenar os outros.** O líder distribui o trabalho e pede uma revisão independente. Você acompanha o progresso e toma decisões pelo celular.
 
-[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR#coding) · [Receba a primeira resposta do seu computador](AGENTS.md) · [Modelos gratuitos (em inglês)](../../playbooks/README.md) · [Guias práticos (em inglês)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=ai_team)
+[Experimente sem fazer login](https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=multi-agent-readme#coding) · [Receba a primeira resposta do seu computador](AGENTS.md) · [Modelos gratuitos (em inglês)](../../playbooks/README.md) · [Guias práticos (em inglês)](https://www.sailorbridge.com/guides.html?utm_source=github&utm_medium=referral&utm_campaign=multi-agent-readme)
 
 [English](../../README.md) · [简体中文](../zh-CN/README.md) · [日本語](../ja/README.md) · [한국어](../ko/README.md) · [Deutsch](../de/README.md) · [Français](../fr/README.md) · [Español](../es/README.md) · [Português (BR)](README.md) · [Bahasa Indonesia](../id/README.md) · [हिन्दी](../hi/README.md)
 
 ## Experimente três demonstrações com uma equipe de IA
 
-- [**Programação**](https://www.sailorbridge.com/?lang=pt-BR#coding) Um teste de login falhou. Peça à equipe para corrigir o problema e repetir os testes antes do lançamento. **P** → **Corrigir e testar** → **T**
-- [**Cinema**](https://www.sailorbridge.com/?lang=pt-BR#film) O trailer passou oito segundos do limite. A equipe corta o excesso, sincroniza as legendas e prepara um rascunho do YouTube na prévia do Codex Desktop.
-- [**Análise de ações**](https://www.sailorbridge.com/?lang=pt-BR#investing) As vendas subiram, mas o fluxo de caixa caiu. Compare os resultados e decida se quer acompanhar ou revisar uma ordem simulada.
+- [**Programação**](https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=multi-agent-readme#coding) Um teste de login falhou. Peça à equipe para corrigir o problema e repetir os testes antes do lançamento. **P** → **Corrigir e testar** → **T**
+- [**Cinema**](https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=multi-agent-readme#film) O trailer passou oito segundos do limite. A equipe corta o excesso, sincroniza as legendas e prepara um rascunho do YouTube na prévia do Codex Desktop.
+- [**Análise de ações**](https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=multi-agent-readme#investing) As vendas subiram, mas o fluxo de caixa caiu. Compare os resultados e decida se quer acompanhar ou revisar uma ordem simulada.
 
 As três simulações rodam no navegador. Nenhum código é implantado, nenhum vídeo é publicado e nenhuma ordem real é enviada.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR#coding"><img src="../images/gh-progress-pt-BR.png" alt="Simulação com o Codex no Linux, 19/20 testes de login aprovados e opção de corrigir a falha nos links vencidos e testar de novo" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=multi-agent-readme#coding"><img src="../images/gh-progress-pt-BR.png" alt="Simulação com o Codex no Linux, 19/20 testes de login aprovados e opção de corrigir a falha nos links vencidos e testar de novo" width="316" /></a></p>
 
 ## O que dá para resolver pelo celular?
 
@@ -30,7 +30,7 @@ Pergunte ao Codex no Mac o que mudou. Na mesma conversa, use `@` para escolher a
 
 ## Comece com um computador
 
-[Criar conta](https://app.sailorbridge.com/register) · [Instalar no celular](install-the-app.md) · [Se algo der errado](troubleshooting.md)
+[Criar conta](https://app.sailorbridge.com/register?utm_source=github&utm_campaign=multi-agent-readme) · [Instalar no celular](install-the-app.md) · [Se algo der errado](troubleshooting.md)
 
 1. No Mac ou Linux, execute o [comando de pareamento](https://app.sailorbridge.com/hosts/pairing). Informe o código, confira o computador e aprove.
 2. Toque em **Iniciar um projeto**.
@@ -42,11 +42,11 @@ Mantenha o computador ligado, sem entrar em repouso, com acesso à rede e o `sai
 
 Este repositório reúne guias e suporte do SailorBridge.
 
-- [Verificar a conexão](machines.md) · [Encontrar atalhos](commands.md) · [Ver demonstrações no celular](https://www.sailorbridge.com/?lang=pt-BR#videos)
+- [Verificar a conexão](machines.md) · [Encontrar atalhos](commands.md) · [Ver demonstrações no celular](https://www.sailorbridge.com/?lang=pt-BR&utm_source=github&utm_campaign=multi-agent-readme#videos)
 - [Guardar uma decisão](team-memory.md) · [Agendar uma pergunta](flows-and-scheduled-events.md)
 - [Pedir revisão independente](roles-and-rules.md) · [Conferir a entrega](jobs.md)
-- [Proteger sua conta](account-and-security.md) · [Consultar planos e cobranças](plans-and-billing.md) · [Instalação oficial](https://www.sailorbridge.com/install)
+- [Proteger sua conta](account-and-security.md) · [Consultar planos e cobranças](plans-and-billing.md) · [Instalação oficial](https://www.sailorbridge.com/install?utm_source=github&utm_campaign=phone-control-readme)
 
-[Preços](https://www.sailorbridge.com/#pricing) · [Termos de Serviço](https://www.sailorbridge.com/terms.html) · [Política de Privacidade](https://www.sailorbridge.com/privacy.html) · [Política de Reembolso](https://www.sailorbridge.com/refund.html)
+[Preços](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-readme#pricing) · [Termos de Serviço](https://www.sailorbridge.com/terms.html) · [Política de Privacidade](https://www.sailorbridge.com/privacy.html) · [Política de Reembolso](https://www.sailorbridge.com/refund.html)
 
 [Relatar um problema de segurança em particular](../../SECURITY.md) · [Falar com o suporte em particular sobre contas ou pagamentos](https://www.sailorbridge.com/contact)

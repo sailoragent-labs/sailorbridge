@@ -8,8 +8,8 @@ Baru pertama kali masuk di ponsel? Gunakan nomor yang sama dengan di komputer.
 
 ## Buat akun
 
-1. Buka [aplikasi](https://app.sailorbridge.com) dan pilih **Daftar**. Masukkan nomor yang Anda inginkan, dari 3 hingga 11 digit. Jika muncul **Sudah diklaim**, ubah nomornya dan periksa nomor lain.
-2. Periksa keterangan yang ditampilkan untuk nomor itu. ID biasa dengan 6–8 digit dan semua ID dengan 9–11 digit gratis. ID yang lebih pendek dan pola khusus hingga 8 digit dikenai biaya sekali bayar. Untuk nomor berbayar, simpan **Tautan penukaran** di halaman pembayaran agar Anda bisa menyelesaikan pendaftaran di perangkat lain. [Harga](https://www.sailorbridge.com/#pricing)
+1. Buka [aplikasi](https://app.sailorbridge.com?utm_source=github&utm_campaign=multi-agent-guide) dan pilih **Daftar**. Masukkan nomor yang Anda inginkan, dari 3 hingga 11 digit. Jika muncul **Sudah diklaim**, ubah nomornya dan periksa nomor lain.
+2. Periksa keterangan yang ditampilkan untuk nomor itu. ID biasa dengan 6–8 digit dan semua ID dengan 9–11 digit gratis. ID yang lebih pendek dan pola khusus hingga 8 digit dikenai biaya sekali bayar. Untuk nomor berbayar, simpan **Tautan penukaran** di halaman pembayaran agar Anda bisa menyelesaikan pendaftaran di perangkat lain. [Harga](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 3. Buat dan konfirmasi kata sandi. Anda bisa memilih avatar yang tersedia atau tetap memakai inisial Anda. Konfirmasikan usia dan terima **Ketentuan Layanan**, lalu pilih **Daftar**. Aplikasi akan memasukkan Anda ke akun. [Pasangkan mesin pertama](machines.md)
 
 ## Masuk dan konfirmasikan browser baru

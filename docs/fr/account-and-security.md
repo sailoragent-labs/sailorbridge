@@ -8,8 +8,8 @@ Votre **ID du capitaine** numérique est votre identifiant de connexion. Il rest
 
 ## Créer votre compte
 
-1. Ouvrez l’[application](https://app.sailorbridge.com) et choisissez **S'inscrire**. Saisissez le numéro de votre choix, de 3 à 11 chiffres. Si **Déjà réclamé** s’affiche, modifiez le numéro pour en vérifier un autre.
-2. Vérifiez ce que la page affiche pour ce numéro. Les ID ordinaires de 6 à 8 chiffres et tous les ID de 9 à 11 chiffres sont gratuits. Les ID plus courts et les suites particulières de 8 chiffres maximum font l’objet d’un paiement unique. Pour un numéro payant, enregistrez le **Lien d'activation** lors du paiement afin de pouvoir terminer l’inscription sur un autre appareil. [Tarifs](https://www.sailorbridge.com/#pricing)
+1. Ouvrez l’[application](https://app.sailorbridge.com?utm_source=github&utm_campaign=multi-agent-guide) et choisissez **S'inscrire**. Saisissez le numéro de votre choix, de 3 à 11 chiffres. Si **Déjà réclamé** s’affiche, modifiez le numéro pour en vérifier un autre.
+2. Vérifiez ce que la page affiche pour ce numéro. Les ID ordinaires de 6 à 8 chiffres et tous les ID de 9 à 11 chiffres sont gratuits. Les ID plus courts et les suites particulières de 8 chiffres maximum font l’objet d’un paiement unique. Pour un numéro payant, enregistrez le **Lien d'activation** lors du paiement afin de pouvoir terminer l’inscription sur un autre appareil. [Tarifs](https://www.sailorbridge.com/?utm_source=github&utm_campaign=multi-agent-guide#pricing)
 3. Définissez et confirmez votre mot de passe. Vous pouvez choisir un avatar prédéfini ou conserver votre initiale. Confirmez votre âge, acceptez les **Conditions d’utilisation**, puis choisissez **S'inscrire**. L’application vous connecte. [Associer votre première machine](machines.md)
 
 ## Se connecter et confirmer un nouveau navigateur

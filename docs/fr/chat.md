@@ -26,7 +26,7 @@ La discussion et les **Touches du terminal** partagent les mêmes textes sur cet
 
 La page d’accueil simule des réponses avec des exemples de consignes différents des réglages par défaut. Touchez **P**, choisissez **Corriger et retester**, puis touchez **T** à la fin des tests. Dans cet exemple, les 20 tests de connexion réussissent. Rien n’a été mis en production.
 
-<p align="center"><a href="https://www.sailorbridge.com/?lang=fr"><img src="../images/gh-check-fr.png" alt="Réponse simulée de Codex sous Linux après une pression sur T, 20 tests de connexion réussis, aucun échec ni test ignoré" width="316" /></a></p>
+<p align="center"><a href="https://www.sailorbridge.com/?lang=fr&utm_source=github&utm_campaign=phone-control-guide"><img src="../images/gh-check-fr.png" alt="Réponse simulée de Codex sous Linux après une pression sur T, 20 tests de connexion réussis, aucun échec ni test ignoré" width="316" /></a></p>
 
 ## En direct
 
